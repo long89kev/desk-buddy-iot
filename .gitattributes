@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.onnx binary
+*.bin binary
+# Preserve upstream whitespace exactly in vendored reference files.
+coreiot/references/** -whitespace
+gateway/static/vendor/** -whitespace

@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+*.log
+*.kicad_prl
+*.lck
+.pio/
+firmware/include/config.local.h
+
+# Generated outputs and local references are not source deliverables.
+output/
+tmp/
+Components/
+report/build/
+firmware/releases/*.bin
+firmware/releases/manifest.json
+hardware/**/exports/
+hardware/**/out/
+hardware/**/tmp/
+hardware/**/*.zip
+*.bak
+*.sqlite3*
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+
+# Obsolete assembly sketches and historical local-only verification.
+/hardware/
+/docs/verification.md
