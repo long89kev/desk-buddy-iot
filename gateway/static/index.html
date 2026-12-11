@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Desk Buddy · Bàn làm việc của bạn</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/ui-enhancements.css"><link rel="stylesheet" href="/desk-scene.css"><script src="/i18n.js" defer></script><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="Desk Buddy trang chủ"><span class="brand-icon">db<span>↗</span></span><span>desk buddy<small>KHÔNG GIAN LÀM VIỆC</small></span></a>
+  <div class="nav-label">BÀN CỦA BẠN</div>
+  <nav><a class="active" href="#overview"><span>◫</span> Tổng quan</a><a href="#controls"><span>⌘</span> Điều khiển</a><a href="#ai"><span>◉</span> AI tại gateway</a><a href="#devices"><span>▤</span> Thiết bị</a><a href="#activity"><span>≋</span> Hoạt động</a></nav>
+  <div class="sidebar-bottom"><div class="local-dot"></div><strong>Gateway cục bộ</strong><small id="gateway-note">Đang kết nối…</small><a href="/help" target="_blank" rel="noopener">Hướng dẫn chạy thử ↗</a></div>
+</aside>
+<main id="overview">
+  <div class="topbar"><span>WORKSPACE <span class="slash">/</span> <b>Bàn làm việc</b></span><div class="topbar-actions"><div class="language-switch" role="group" aria-label="Ngôn ngữ"><button type="button" data-language="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button><button type="button" data-language="en" aria-pressed="false" aria-label="Tiếng Anh">EN</button></div><span class="simulation-badge"><i></i> CHẾ ĐỘ GIẢ LẬP</span></div></div>
+  <div id="connection-error" class="error-banner" hidden>Chưa liên lạc được với gateway. Đang thử kết nối lại…</div>
+  <header class="page-header desk-page-header"><div><p class="eyebrow">MỘT GÓC NHỎ, MỘT NGÀY TẬP TRUNG</p><h1>Bàn làm việc,<br><span>trong tầm kiểm soát.</span></h1><p class="subtitle">Theo dõi không gian. Điều khiển thiết bị. Dành chỗ cho sự tập trung.</p></div><div class="header-meta"><span id="today"></span><strong id="clock">--:--</strong><span class="live-label" id="live-status">Đang kết nối</span></div></header>
+  <section class="desk-experience" aria-labelledby="desk-title">
+    <div class="desk-heading">
+      <h2 id="desk-title">Bàn học 3D</h2>
+      <span id="desk-link" class="desk-link" data-connection="waiting">Đang kết nối…</span>
+    </div>
+    <div class="desk-layout">
+      <div class="desk-stage" id="desk-stage">
+        <canvas role="img" aria-label="Mô hình 3D của bàn học, đèn bàn và quạt bàn"></canvas>
+        <p class="desk-fallback" hidden>Không thể hiển thị bàn 3D. Bạn vẫn có thể dùng các công tắc.</p>
+        <div class="desk-view-controls" hidden>
+          <span>Vuốt ngang để xoay bàn</span>
+          <div role="group" aria-label="Góc nhìn">
+            <button type="button" data-desk-rotate="-1" aria-label="Xoay trái">←</button>
+            <button type="button" data-desk-rotate="1" aria-label="Xoay phải">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="desk-devices" aria-label="Điều khiển trên bàn" role="group">
+        <h3>Điều khiển trên bàn</h3>
+        <button type="button" class="desk-device" id="desk-relay-1" role="switch" aria-checked="false" aria-labelledby="desk-relay-name-1" aria-describedby="desk-relay-note-1" disabled>
+          <span class="desk-device-icon desk-device-lamp" aria-hidden="true">☼</span>
+          <span class="desk-device-copy"><strong id="desk-relay-name-1">Đèn bàn</strong><small id="desk-relay-note-1" aria-live="polite">Đang kết nối…</small></span>
+          <span class="relay-track" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="desk-device" id="desk-relay-2" role="switch" aria-checked="false" aria-labelledby="desk-relay-name-2" aria-describedby="desk-relay-note-2" disabled>
+          <span class="desk-device-icon desk-device-fan" aria-hidden="true">✳</span>
+          <span class="desk-device-copy"><strong id="desk-relay-name-2">Quạt bàn</strong><small id="desk-relay-note-2" aria-live="polite">Đang kết nối…</small></span>
+          <span class="relay-track" aria-hidden="true"></span>
+        </button>
+        <p class="desk-tap-hint" hidden>Chạm đèn hoặc quạt trên mô hình để bật tắt.</p>
+      </div>
+    </div>
+  </section>
+  <div class="demo-note"><span class="note-icon">i</span><span id="mode-note">Các công tắc đang điều khiển thiết bị giả lập.</span></div>
+  <section class="metrics" aria-label="Dữ liệu cảm biến giả lập">
+    <article class="metric"><div class="metric-top">Nhiệt độ <span>°C</span></div><div class="metric-value" id="temperature">--</div><div class="metric-foot" id="temperature-note">Đang chờ dữ liệu</div><div class="mini-line orange"></div></article>
+    <article class="metric"><div class="metric-top">Độ ẩm <span>%</span></div><div class="metric-value" id="humidity">--</div><div class="metric-foot" id="humidity-note">Dữ liệu cảm biến giả lập</div><div class="mini-line blue"></div></article>
+    <article class="metric"><div class="metric-top">Ánh sáng <span>%</span></div><div class="metric-value" id="light">--</div><div class="metric-foot" id="light-note">Dữ liệu cảm biến giả lập</div><div class="mini-line yellow"></div></article>
+    <article class="metric presence-card"><div class="metric-top">Hiện diện <span>◉</span></div><div class="presence-value" id="presence">--</div><div class="metric-foot" id="presence-note">Đang chờ dữ liệu</div><div class="presence-art" aria-hidden="true"><span></span><span></span><span></span></div></article>
+  </section>
+  <div class="main-grid">
+    <section class="panel trend-panel"><div class="section-head"><div><p class="eyebrow">KHÔNG GIAN QUANH BẠN</p><h2>Nhịp điệu của bàn làm việc</h2></div><select id="chart-metric" aria-label="Chỉ số biểu đồ"><option value="temperature">Nhiệt độ · °C</option><option value="humidity">Độ ẩm · %</option><option value="light">Ánh sáng · %</option></select></div><div class="chart-summary"><strong id="chart-value">--</strong><span id="chart-caption">Lịch sử gần nhất · lưu trên máy</span></div><div class="chart-wrap"><svg id="chart" viewBox="0 0 640 160" role="img" aria-label="Biểu đồ dữ liệu giả lập theo thời gian"><defs><linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b7965" stop-opacity=".17"/><stop offset="100%" stop-color="#3b7965" stop-opacity="0"/></linearGradient></defs><g id="chart-grid"></g><path id="chart-area" fill="url(#area-fill)"></path><path id="chart-line" fill="none" stroke="#3b7965" stroke-width="2.5" stroke-linejoin="round"></path></svg></div><div class="chart-times"><span id="history-start">--:--</span><span id="sample-count">Chưa có mẫu</span><span id="history-end">--:--</span></div></section>
+    <section class="panel focus-panel"><div class="section-head"><div><p class="eyebrow">THỜI GIAN CHO BẠN</p><h2>Một phiên tập trung</h2></div><span class="small-badge" id="session-count">0 phiên</span></div><div class="timer-face"><svg viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="78" fill="none" stroke="#e6ece5" stroke-width="5"/><circle id="timer-progress" cx="90" cy="90" r="78" fill="none" stroke="#48785e" stroke-width="5" stroke-linecap="round" stroke-dasharray="490.09" stroke-dashoffset="0" transform="rotate(-90 90 90)"/></svg><div><strong id="timer-time">25:00</strong><span id="timer-status">Sẵn sàng tập trung</span></div></div><div class="timer-actions"><select id="timer-duration" aria-label="Thời lượng tập trung"><option value="25">25 phút</option><option value="50">50 phút</option><option value="1">1 phút · thử nhanh</option></select><button class="button primary" id="timer-start">Bắt đầu</button><button class="button icon-button" id="timer-reset" aria-label="Đặt lại Pomodoro">↺</button></div></section>
+  </div>
+  <div class="main-grid controls-grid" id="controls">
+    <section class="panel"><div class="section-head"><div><p class="eyebrow">ĐIỀU KHIỂN TỪ GÓC BÀN</p><h2>Thiết bị của bạn</h2></div><span class="small-badge">NODE RELAY · GIẢ LẬP</span></div><div id="relay-list" class="relay-list"></div><p class="fine-print">Trạng thái chỉ đổi sau khi thiết bị giả xác nhận lệnh.</p></section>
+    <section class="panel scenario-panel"><div class="section-head"><div><p class="eyebrow">THỬ MỘT TÌNH HUỐNG</p><h2>Không gian thay đổi</h2></div><span class="scenario-symbol">↗</span></div><p class="muted">Chọn kịch bản để xem dữ liệu, cảnh báo và quy tắc hoạt động.</p><label class="field-label" for="scenario">Kịch bản mô phỏng</label><select id="scenario"><option value="normal">Một ngày bình thường</option><option value="hot">Nóng lên · vượt 30 °C</option><option value="away">Rời bàn · không có người</option></select><label class="check-row"><input type="checkbox" id="auto-off"><span><strong>Tự tắt khi rời bàn</strong><small>Tắt các relay đang bật sau 10 giây vắng mặt.</small></span></label></section>
+  </div>
+  <section class="panel ai-panel" id="ai"><div class="section-head"><div><p class="eyebrow">AI TRÊN LAPTOP</p><h2>Nhận diện người trong khung hình</h2></div><span class="small-badge" id="ai-status">Chưa bật AI</span></div>
+    <p class="muted">Camera chỉ mở khi bạn chọn Webcam và bấm Bắt đầu AI. Hình ảnh xử lý trên máy; chỉ kết quả nhận diện được gửi lên CoreIOT.</p>
+    <div class="ai-grid"><div><form id="ai-form"><div class="ai-fields"><label><span>Nguồn hình</span><select id="ai-source"><option value="video">Video thử</option><option value="camera">Webcam</option></select></label><label id="ai-video-field"><span>Video trong data/videos</span><select id="ai-video"><option value="">Chưa có video</option></select></label><label id="ai-camera-field" hidden><span>Camera số</span><input id="ai-camera" type="number" min="0" max="9" value="0"></label></div><div class="cloud-form-actions"><button class="button primary" id="ai-start" type="submit">Bắt đầu AI</button><button class="button" id="ai-stop" type="button" disabled>Dừng AI</button><button class="button" id="ai-reload" type="button">Tải lại danh sách video</button></div></form>
+    <form id="ai-policy-form"><div class="ai-fields"><label><span>Ngưỡng không phát hiện người (giây)</span><input id="ai-away-after" type="number" min="5" max="3600" value="30" required></label><label class="check-row"><input id="ai-auto-off" type="checkbox"><span>Tự tắt relay khi vượt ngưỡng</span></label></div><button class="button" id="ai-policy-save" type="submit">Lưu quy tắc AI</button></form>
+    <p class="fine-print">Video thử không kích hoạt tự tắt relay. Lỗi hoặc mất hình không được tính là vắng người. Mô hình có thể bỏ sót người ngồi gần hoặc bị che khuất.</p></div>
+    <div class="ai-preview"><img id="ai-preview" alt="Khung hình AI xử lý trên laptop" hidden><p id="ai-preview-note">Chưa có khung hình AI</p></div></div>
+    <div class="presence-summary">
+      <div><small id="ai-presence-label">Webcam</small><strong id="ai-presence">--</strong></div>
+    </div>
+    <div class="ai-readings"><div><small>Số vùng phát hiện</small><strong id="ai-count">--</strong></div><div><small>Thời gian suy luận</small><strong id="ai-latency">--</strong></div><div><small>Liên tục chưa phát hiện</small><strong id="ai-absence">--</strong></div></div>
+    <p class="fine-print" id="ai-provenance">Mô hình HOG + SVM đã huấn luyện sẵn</p><p class="error-banner" id="ai-error" hidden></p>
+    <div class="section-head"><h2>Sự kiện AI và cảm biến</h2><a class="text-link" href="/api/events" download="desk-buddy-events.json">Tải nhật ký sự kiện ↓</a></div><div id="ai-events" class="event-list"></div>
+    <p class="fine-print">Thông báo CoreIOT: chọn kênh Web trong Notification center. Cần cấu hình và xác minh nhận thông báo; alarm chưa đồng nghĩa thông báo đã đến.</p>
+  </section>
+  <section class="panel device-panel" id="devices"><div class="section-head"><div><p class="eyebrow">KẾT NỐI & TRẠNG THÁI</p><h2>Từng phần, cùng hoạt động</h2></div><span id="device-count" class="small-badge">-- / 2 online</span></div><div id="device-list" class="device-list"></div><div class="cloud-row"><div><strong>CoreIOT</strong><span id="cloud-status">Chưa cấu hình</span><small id="cloud-ack"></small></div><div class="cloud-actions"><a class="text-link" href="/api/export/mqtt" download="desk-buddy-mqtt.json">Tải mẫu MQTT ↓</a><a class="text-link" href="/help#coreiot" target="_blank" rel="noopener">Cách kết nối ↗</a></div></div></section>
+  <details class="panel cloud-config" id="cloud-config"><summary>Kết nối tài khoản CoreIOT</summary><p class="muted">Tạo thiết bị gateway trên CoreIOT, bật Is gateway và nhập access token của thiết bị đó. Đăng nhập web chưa tự kết nối gateway MQTT.</p><form id="cloud-form" autocomplete="off"><div class="cloud-fields"><label>MQTT hostname<input id="cloud-host" name="host" value="app.coreiot.io" required maxlength="253" spellcheck="false"></label><label><span>Cổng MQTT</span><input id="cloud-port" name="port" type="number" min="1" max="65535" value="1883" required></label><label><span>Access token của gateway</span><input id="cloud-token" name="token" type="password" required maxlength="4096" autocomplete="off" spellcheck="false"></label></div><label class="check-row"><input type="checkbox" id="cloud-tls"><span>Dùng TLS</span></label><p class="fine-print">Token chỉ giữ trong bộ nhớ gateway đến khi ngắt kết nối hoặc khởi động lại; không lưu vào mã nguồn hay trình duyệt. Nếu lab dùng cổng 1883, bỏ TLS và chọn đúng cổng.</p><div class="cloud-form-actions"><button class="button primary" id="cloud-connect" type="submit">Kết nối CoreIOT</button><button class="button" id="cloud-disconnect" type="button">Ngắt kết nối</button><a class="text-link" href="https://app.coreiot.io/entities/devices" target="_blank" rel="noopener">Mở Devices trên CoreIOT ↗</a></div><p id="cloud-result" role="status"></p></form></details>
+  <div class="main-grid activity-grid" id="activity"><section class="panel"><div class="section-head"><div><p class="eyebrow">TỪ GỬI LỆNH ĐẾN XÁC NHẬN</p><h2>Lịch sử điều khiển</h2></div></div><div class="table-wrap"><table><thead><tr><th>THỜI GIAN</th><th>LỆNH</th><th>TRẠNG THÁI</th></tr></thead><tbody id="command-list"></tbody></table></div></section><section class="panel"><div class="section-head"><div><p class="eyebrow">NHỮNG ĐIỀU CẦN BIẾT</p><h2>Nhật ký góc bàn</h2></div></div><div id="event-list" class="event-list"></div></section></div>
+  <footer><span>desk buddy <span class="slash">/</span> Chăm chút góc bàn, từng chút một.</span><a class="text-link" href="/api/export/csv">Xuất dữ liệu CSV ↓</a></footer>
+</main><div id="toast" role="status" hidden></div>
+</body></html>
