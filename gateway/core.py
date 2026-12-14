@@ -22,6 +22,9 @@ class Core:
         self.mode = mode
         self.clock = clock
         self.lock = threading.RLock()
+        # Paho PUBACK callbacks take this lock, never the gateway lock.
+        # Snapshot readers acquire the gateway lock before this one.
+        self.cloud_ack_lock = threading.Lock()
         Path(db_path).parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(str(db_path), check_same_thread=False)
         self.db.row_factory = sqlite3.Row
@@ -330,10 +333,12 @@ class Core:
         with self.lock:
             self._timer_tick()
             commands = [self.decode_command(r) for r in self.db.execute('SELECT * FROM commands ORDER BY created DESC LIMIT 30')]
+            with self.cloud_ack_lock:
+                cloud = dict(self.cloud)
             return {'app': 'desk-buddy', 'mode': self.mode, 'ts': self.clock(), 'started': self.started,
                     'devices': [{'id':d,'name':n,'online':self.online(d),'enabled':self.enabled[d],'last_seen':self.seen[d],'simulated':self.device_simulated[d]} for d,n in self.DEVICES.items()],
                     'sensors':{k:v for k,v in self.values.items() if self.mode=='simulation' or self.clock()-self.sensor_seen.get(k,0)<6}, 'relays':dict(self.relays), 'history':self.history(),
                     'commands':commands, 'events':[dict(r) for r in self.db.execute('SELECT * FROM events ORDER BY id DESC LIMIT 20')],
                     'simulation':{'scenario':self.scenario,'auto_off':self.auto_off},
-                    'pomodoro':dict(self.pomodoro), 'cloud':dict(self.cloud), 'transport':dict(self.transport),
+                    'pomodoro':dict(self.pomodoro), 'cloud':cloud, 'transport':dict(self.transport),
                     'ai':self.presence.snapshot(), 'detected_events':self.detected_events(20)}

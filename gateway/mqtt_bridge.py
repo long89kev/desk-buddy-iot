@@ -41,7 +41,9 @@ class Bridge:
         self.last_sent = 0
         self.last_gateway_sent = None
         self.last_monitoring_signature = None
+        # Under cloud_ack_lock. core.lock still serializes publish calls.
         self.pending_mids = {}
+        self._early_acks = None
 
     def status(self, status, message):
         with self.core.lock:
@@ -92,11 +94,12 @@ class Bridge:
             self.connected = True
             self.announced.clear()
             self.status('connected','MQTT đã kết nối')
-            self.pending_mids.clear()
             self.last_sent = 0
             self.last_gateway_sent = None
-            self.core.cloud.update(last_broker_ack=None,last_gateway_ack=None,last_telemetry_ack=None,
-                                   gateway_last_publish=None,ack_count=0)
+            with self.core.cloud_ack_lock:
+                self.pending_mids.clear()
+                self.core.cloud.update(last_broker_ack=None,last_gateway_ack=None,last_telemetry_ack=None,
+                                       gateway_last_publish=None,ack_count=0)
         client.subscribe(RPC_TOPIC,qos=1)
 
     def on_disconnect(self, client, userdata, flags, reason_code, properties=None):
@@ -104,29 +107,53 @@ class Bridge:
             self.connected = False
             self.announced.clear()
             self.status('disconnected','MQTT mất kết nối; đang thử lại')
+            with self.core.cloud_ack_lock:
+                self.pending_mids.clear()
 
     def publish(self, topic, payload):
         with self.core.lock:
-            info = self.client.publish(topic,json.dumps(payload,ensure_ascii=False),qos=1)
-            mid = getattr(info,'mid',None)
-            if info.rc == 0 and mid is not None:
-                self.pending_mids[mid] = topic
-            return info
+            data = json.dumps(payload, ensure_ascii=False)
+            with self.core.cloud_ack_lock:
+                self._early_acks = {}
+            info = None
+            try:
+                # Paho may call on_publish while holding its outbound lock.
+                # Do not hold cloud_ack_lock across a call into Paho.
+                info = self.client.publish(topic, data, qos=1)
+                return info
+            finally:
+                with self.core.cloud_ack_lock:
+                    early = self._early_acks
+                    self._early_acks = None
+                    mid = getattr(info, 'mid', None)
+                    if info is not None and info.rc == 0 and mid is not None:
+                        if mid in early:
+                            self._record_ack(topic, *early[mid])
+                        else:
+                            self.pending_mids[mid] = topic
+
+    def _record_ack(self, topic, received_at, failed):
+        # Caller holds cloud_ack_lock.
+        if failed:
+            return
+        self.core.cloud['last_broker_ack'] = received_at
+        self.core.cloud['ack_count'] = self.core.cloud.get('ack_count', 0) + 1
+        if topic == 'v1/devices/me/telemetry':
+            self.core.cloud['last_gateway_ack'] = received_at
+        elif topic == 'v1/gateway/telemetry':
+            self.core.cloud['last_telemetry_ack'] = received_at
 
     def on_publish(self, client, userdata, mid, reason_code=None, properties=None):
-        with self.core.lock:
-            topic = self.pending_mids.pop(mid,None)
-            if reason_code is not None and getattr(reason_code,'is_failure',False):
-                return
-            if topic is None:
-                return
-            now = self.core.clock()
-            self.core.cloud['last_broker_ack'] = now
-            self.core.cloud['ack_count'] = self.core.cloud.get('ack_count',0)+1
-            if topic == 'v1/devices/me/telemetry':
-                self.core.cloud['last_gateway_ack'] = now
-            elif topic == 'v1/gateway/telemetry':
-                self.core.cloud['last_telemetry_ack'] = now
+        if client is not self.client:
+            return
+        received = (self.core.clock(), bool(getattr(reason_code, 'is_failure', False)))
+        with self.core.cloud_ack_lock:
+            topic = self.pending_mids.pop(mid, None)
+            if topic is not None:
+                self._record_ack(topic, *received)
+            elif self._early_acks is not None:
+                # Publish has not returned its MID yet. Keep just this send's ACKs.
+                self._early_acks.setdefault(mid, received)
 
     def on_message(self, client, userdata, msg):
         if msg.topic != RPC_TOPIC:
