@@ -1,0 +1,14 @@
+{
+  "format": "CoreIOT / ThingsBoard JSON import",
+  "deployed": false,
+  "aliases": {
+    "desk-main": "desk-main",
+    "relay-s3": "relay-s3",
+    "DeskBuddy Gateway": "DeskBuddy Gateway"
+  },
+  "createAlarmAbove": 30,
+  "clearAlarmAtOrBelow": 29,
+  "alarmType": "DeskBuddy High Temperature",
+  "routeFrom": "Existing Root Rule Chain: Save Timeseries / Success",
+  "note": "Import and attach the new chain; do not replace Root or mark this chain as root."
+}
