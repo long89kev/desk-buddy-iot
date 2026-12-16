@@ -1,0 +1,1759 @@
+{
+  "title": "Desk Buddy — Góc bàn thông minh · RPC v2",
+  "name": "Desk Buddy — Góc bàn thông minh · RPC v2",
+  "configuration": {
+    "widgets": {
+      "9a4020b3-4d33-5c7a-9599-46678309df74": {
+        "id": "9a4020b3-4d33-5c7a-9599-46678309df74",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.html_card",
+        "bundleAlias": "cards",
+        "typeAlias": "html_card",
+        "type": "static",
+        "title": "Desk Buddy — Góc bàn thông minh",
+        "sizeX": 24,
+        "sizeY": 3,
+        "config": {
+          "datasources": [],
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "cardHtml": "<div class=\"desk-header\"><h1>Desk Buddy — Góc bàn thông minh</h1><p>Dữ liệu GIẢ LẬP · Relay chỉ đổi trạng thái sau xác nhận · Nhiệt độ >30 °C tạo alarm, ≤29 °C clear.</p></div>",
+            "cardCss": ".desk-header {padding:8px 12px;color:#294d39}.desk-header h1 {font-size:28px;margin:0 0 9px;font-weight:500}.desk-header p {font-size:13px;line-height:1.6;margin:0;color:#72836b}"
+          },
+          "title": "Desk Buddy — Góc bàn thông minh",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "actions": {},
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": false,
+          "showLegend": false
+        }
+      },
+      "ac1105c6-1667-5529-84c5-053a765cec4f": {
+        "id": "ac1105c6-1667-5529-84c5-053a765cec4f",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Nhiệt độ",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "temperature",
+                  "type": "timeseries",
+                  "label": "Nhiệt độ",
+                  "color": "#c18e60",
+                  "settings": {},
+                  "units": "°C",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Nhiệt độ",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "°C",
+          "decimals": 1,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "a7e5050e-2394-5d48-aef1-1cdb4795ec7e": {
+        "id": "a7e5050e-2394-5d48-aef1-1cdb4795ec7e",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Độ ẩm",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "humidity",
+                  "type": "timeseries",
+                  "label": "Độ ẩm",
+                  "color": "#6e9ca5",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Độ ẩm",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "%",
+          "decimals": 1,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "81506098-6d94-57ad-9eb9-1de54827ba69": {
+        "id": "81506098-6d94-57ad-9eb9-1de54827ba69",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Ánh sáng",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "light",
+                  "type": "timeseries",
+                  "label": "Ánh sáng",
+                  "color": "#ae9c54",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Ánh sáng",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "%",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "001a35f3-c9c8-51bd-998d-10a4f27bfd3e": {
+        "id": "001a35f3-c9c8-51bd-998d-10a4f27bfd3e",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Hiện diện",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "presence",
+                  "type": "timeseries",
+                  "label": "Hiện diện",
+                  "color": "#5a855c",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"Ở bàn\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"Rời bàn\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Hiện diện",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "9002d3de-0b72-5d59-82dd-4747944391e6": {
+        "id": "9002d3de-0b72-5d59-82dd-4747944391e6",
+        "isSystemType": true,
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "bundleAlias": "charts",
+        "typeAlias": "basic_timeseries",
+        "type": "timeseries",
+        "title": "Nhiệt độ · 30 phút gần nhất",
+        "sizeX": 12,
+        "sizeY": 7,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "temperature",
+                  "type": "timeseries",
+                  "label": "Nhiệt độ",
+                  "color": "#c18e60",
+                  "settings": {},
+                  "units": "°C",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "timewindowMs": 60000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": "°C",
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 1,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": false,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "Nhiệt độ · 30 phút gần nhất",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false
+        }
+      },
+      "9b36fdeb-86aa-5dd4-bcce-5b34e370efc2": {
+        "id": "9b36fdeb-86aa-5dd4-bcce-5b34e370efc2",
+        "isSystemType": true,
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "bundleAlias": "charts",
+        "typeAlias": "basic_timeseries",
+        "type": "timeseries",
+        "title": "Độ ẩm · 30 phút gần nhất",
+        "sizeX": 12,
+        "sizeY": 7,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "humidity",
+                  "type": "timeseries",
+                  "label": "Độ ẩm",
+                  "color": "#6e9ca5",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "timewindowMs": 60000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": "%",
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 1,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": false,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "Độ ẩm · 30 phút gần nhất",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false
+        }
+      },
+      "e1787b7a-ff18-56d2-9729-5d9d0bb13c2a": {
+        "id": "e1787b7a-ff18-56d2-9729-5d9d0bb13c2a",
+        "isSystemType": true,
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "bundleAlias": "charts",
+        "typeAlias": "basic_timeseries",
+        "type": "timeseries",
+        "title": "Ánh sáng · 30 phút gần nhất",
+        "sizeX": 12,
+        "sizeY": 6,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "light",
+                  "type": "timeseries",
+                  "label": "Ánh sáng",
+                  "color": "#ae9c54",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "timewindowMs": 60000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": "%",
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 0,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": false,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "Ánh sáng · 30 phút gần nhất",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false
+        }
+      },
+      "5d242e49-73fd-5ed3-b5d8-65d6d86a5060": {
+        "id": "5d242e49-73fd-5ed3-b5d8-65d6d86a5060",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Gateway đang chạy",
+        "sizeX": 6,
+        "sizeY": 6,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+              "name": "DeskBuddy Gateway",
+              "dataKeys": [
+                {
+                  "name": "gateway_online",
+                  "type": "timeseries",
+                  "label": "Gateway đang chạy",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"Đang chạy\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"Đã dừng\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Gateway đang chạy",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "6102dcce-e6c4-52d8-850a-e64fd3572792": {
+        "id": "6102dcce-e6c4-52d8-850a-e64fd3572792",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Node đang online",
+        "sizeX": 6,
+        "sizeY": 6,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+              "name": "DeskBuddy Gateway",
+              "dataKeys": [
+                {
+                  "name": "connected_devices",
+                  "type": "timeseries",
+                  "label": "Node đang online",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Node đang online",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "b8cc3783-3238-59d6-8749-97f0f158c8cd": {
+        "id": "b8cc3783-3238-59d6-8749-97f0f158c8cd",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Đèn bàn · đã xác nhận",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_1",
+                  "type": "timeseries",
+                  "label": "Đèn bàn",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"BẬT\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"TẮT\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Đèn bàn · đã xác nhận",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "db862bda-f024-5a49-9e89-c53409333361": {
+        "id": "db862bda-f024-5a49-9e89-c53409333361",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Đèn bàn — Bật",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Đèn bàn · Bật",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 1, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Đèn bàn — Bật",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "f8cf8f13-63d1-51ee-8219-fa52aad2ef02": {
+        "id": "f8cf8f13-63d1-51ee-8219-fa52aad2ef02",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Đèn bàn — Tắt",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Đèn bàn · Tắt",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 1, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Đèn bàn — Tắt",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "0fb1808e-d159-569f-ace5-409aa7d83bb8": {
+        "id": "0fb1808e-d159-569f-ace5-409aa7d83bb8",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Quạt bàn · đã xác nhận",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_2",
+                  "type": "timeseries",
+                  "label": "Quạt bàn",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"BẬT\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"TẮT\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Quạt bàn · đã xác nhận",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "02afdf4d-9cae-55a7-8aa6-4439f263db77": {
+        "id": "02afdf4d-9cae-55a7-8aa6-4439f263db77",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Quạt bàn — Bật",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Quạt bàn · Bật",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 2, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Quạt bàn — Bật",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "c6d4305c-b5c2-52d0-9f87-42d8007fde7b": {
+        "id": "c6d4305c-b5c2-52d0-9f87-42d8007fde7b",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Quạt bàn — Tắt",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Quạt bàn · Tắt",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 2, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Quạt bàn — Tắt",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "03a59125-260e-5b9c-96ca-4857c6ab31e8": {
+        "id": "03a59125-260e-5b9c-96ca-4857c6ab31e8",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Relay 3 · đã xác nhận",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_3",
+                  "type": "timeseries",
+                  "label": "Relay 3",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"BẬT\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"TẮT\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Relay 3 · đã xác nhận",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "65af53be-a011-5b8f-8995-18e59b58f1a5": {
+        "id": "65af53be-a011-5b8f-8995-18e59b58f1a5",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 3 — Bật",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 3 · Bật",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 3, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 3 — Bật",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "61dee6fe-8dbd-564e-b830-c64e689c7eb1": {
+        "id": "61dee6fe-8dbd-564e-b830-c64e689c7eb1",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 3 — Tắt",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 3 · Tắt",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 3, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 3 — Tắt",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "8bcb51af-4f44-5fbe-93c6-83cd7869977f": {
+        "id": "8bcb51af-4f44-5fbe-93c6-83cd7869977f",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Relay 4 · đã xác nhận",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_4",
+                  "type": "timeseries",
+                  "label": "Relay 4",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"BẬT\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"TẮT\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Relay 4 · đã xác nhận",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "373211e8-f731-540b-98f8-db9e8f5e52b9": {
+        "id": "373211e8-f731-540b-98f8-db9e8f5e52b9",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 4 — Bật",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 4 · Bật",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 4, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 4 — Bật",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "bda60208-4eff-578e-ad31-251fa5b6788a": {
+        "id": "bda60208-4eff-578e-ad31-251fa5b6788a",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 4 — Tắt",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 4 · Tắt",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 4, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 4 — Tắt",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "95354cdd-bf62-5f65-adae-288e259256d4": {
+        "id": "95354cdd-bf62-5f65-adae-288e259256d4",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Webcam trực tiếp",
+        "sizeX": 24,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+              "name": "DeskBuddy Gateway",
+              "dataKeys": [
+                {
+                  "name": "webcam_presence_state",
+                  "type": "timeseries",
+                  "label": "Webcam trực tiếp",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var labels = {\"present\": \"Có người\", \"absent\": \"Chưa phát hiện người\", \"unknown\": \"Chưa xác định\"};\nreturn [\"present\", \"absent\", \"unknown\"].indexOf(value) >= 0 ? labels[value] : labels.unknown;"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Webcam trực tiếp",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "17a08d36-f394-57e6-a5ba-be4c0104a08c": {
+        "isSystemType": true,
+        "bundleAlias": "alarm_widgets",
+        "typeAlias": "alarms_table",
+        "type": "alarm",
+        "title": "Cảnh báo nhiệt độ",
+        "sizeX": 24,
+        "sizeY": 13,
+        "config": {
+          "timewindow": {
+            "realtime": {
+              "interval": 1000,
+              "timewindowMs": 86400000
+            },
+            "aggregation": {
+              "type": "NONE",
+              "limit": 200
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "4px",
+          "settings": {
+            "enableSelection": true,
+            "enableSearch": true,
+            "displayDetails": true,
+            "allowAcknowledgment": true,
+            "allowClear": false,
+            "displayPagination": true,
+            "defaultPageSize": 10,
+            "defaultSortOrder": "-createdTime"
+          },
+          "title": "Cảnh báo nhiệt độ",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400,
+            "padding": "5px 10px 5px 10px"
+          },
+          "useDashboardTimewindow": false,
+          "showLegend": false,
+          "alarmSource": {
+            "type": "entity",
+            "dataKeys": [
+              {
+                "name": "createdTime",
+                "type": "alarm",
+                "label": "Created time",
+                "color": "#2196f3",
+                "settings": {},
+                "_hash": 0.6039882695780543
+              },
+              {
+                "name": "originator",
+                "type": "alarm",
+                "label": "Originator",
+                "color": "#4caf50",
+                "settings": {},
+                "_hash": 0.6932374929882379
+              },
+              {
+                "name": "type",
+                "type": "alarm",
+                "label": "Type",
+                "color": "#f44336",
+                "settings": {},
+                "_hash": 0.7067168207535319
+              },
+              {
+                "name": "severity",
+                "type": "alarm",
+                "label": "Severity",
+                "color": "#ffc107",
+                "settings": {},
+                "_hash": 0.8730886704001681
+              },
+              {
+                "name": "status",
+                "type": "alarm",
+                "label": "Status",
+                "color": "#607d8b",
+                "settings": {},
+                "_hash": 0.6517612369844434
+              },
+              {
+                "name": "details.temperature",
+                "type": "alarm",
+                "label": "Nhiệt độ sự kiện",
+                "color": "#9c27b0",
+                "settings": {
+                  "columnWidth": "0px",
+                  "useCellStyleFunction": false,
+                  "useCellContentFunction": false
+                },
+                "_hash": 0.7917790026159572
+              }
+            ],
+            "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+            "name": "alarms"
+          },
+          "alarmSearchStatus": "ANY",
+          "alarmsPollingInterval": 5,
+          "datasources": [],
+          "widgetStyle": {},
+          "actions": {}
+        },
+        "id": "17a08d36-f394-57e6-a5ba-be4c0104a08c",
+        "typeFullFqn": "system.alarm_widgets.alarms_table"
+      }
+    },
+    "states": {
+      "default": {
+        "name": "Desk Buddy — Góc bàn thông minh · RPC v2",
+        "root": true,
+        "layouts": {
+          "main": {
+            "widgets": {
+              "9a4020b3-4d33-5c7a-9599-46678309df74": {
+                "sizeX": 24,
+                "sizeY": 3,
+                "row": 0,
+                "col": 0,
+                "mobileOrder": 0
+              },
+              "ac1105c6-1667-5529-84c5-053a765cec4f": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 0,
+                "mobileOrder": 1
+              },
+              "a7e5050e-2394-5d48-aef1-1cdb4795ec7e": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 6,
+                "mobileOrder": 2
+              },
+              "81506098-6d94-57ad-9eb9-1de54827ba69": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 12,
+                "mobileOrder": 3
+              },
+              "001a35f3-c9c8-51bd-998d-10a4f27bfd3e": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 18,
+                "mobileOrder": 4
+              },
+              "9002d3de-0b72-5d59-82dd-4747944391e6": {
+                "sizeX": 12,
+                "sizeY": 7,
+                "row": 7,
+                "col": 0,
+                "mobileOrder": 5
+              },
+              "9b36fdeb-86aa-5dd4-bcce-5b34e370efc2": {
+                "sizeX": 12,
+                "sizeY": 7,
+                "row": 7,
+                "col": 12,
+                "mobileOrder": 6
+              },
+              "e1787b7a-ff18-56d2-9729-5d9d0bb13c2a": {
+                "sizeX": 12,
+                "sizeY": 6,
+                "row": 14,
+                "col": 0,
+                "mobileOrder": 7
+              },
+              "5d242e49-73fd-5ed3-b5d8-65d6d86a5060": {
+                "sizeX": 6,
+                "sizeY": 6,
+                "row": 14,
+                "col": 12,
+                "mobileOrder": 8
+              },
+              "6102dcce-e6c4-52d8-850a-e64fd3572792": {
+                "sizeX": 6,
+                "sizeY": 6,
+                "row": 14,
+                "col": 18,
+                "mobileOrder": 9
+              },
+              "b8cc3783-3238-59d6-8749-97f0f158c8cd": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 0,
+                "mobileOrder": 10
+              },
+              "db862bda-f024-5a49-9e89-c53409333361": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 0,
+                "mobileOrder": 11
+              },
+              "f8cf8f13-63d1-51ee-8219-fa52aad2ef02": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 3,
+                "mobileOrder": 12
+              },
+              "0fb1808e-d159-569f-ace5-409aa7d83bb8": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 6,
+                "mobileOrder": 13
+              },
+              "02afdf4d-9cae-55a7-8aa6-4439f263db77": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 6,
+                "mobileOrder": 14
+              },
+              "c6d4305c-b5c2-52d0-9f87-42d8007fde7b": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 9,
+                "mobileOrder": 15
+              },
+              "03a59125-260e-5b9c-96ca-4857c6ab31e8": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 12,
+                "mobileOrder": 16
+              },
+              "65af53be-a011-5b8f-8995-18e59b58f1a5": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 12,
+                "mobileOrder": 17
+              },
+              "61dee6fe-8dbd-564e-b830-c64e689c7eb1": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 15,
+                "mobileOrder": 18
+              },
+              "8bcb51af-4f44-5fbe-93c6-83cd7869977f": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 18,
+                "mobileOrder": 19
+              },
+              "373211e8-f731-540b-98f8-db9e8f5e52b9": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 18,
+                "mobileOrder": 20
+              },
+              "bda60208-4eff-578e-ad31-251fa5b6788a": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 21,
+                "mobileOrder": 21
+              },
+              "95354cdd-bf62-5f65-adae-288e259256d4": {
+                "sizeX": 24,
+                "sizeY": 4,
+                "row": 26,
+                "col": 0,
+                "mobileOrder": 22
+              },
+              "17a08d36-f394-57e6-a5ba-be4c0104a08c": {
+                "sizeX": 24,
+                "sizeY": 9,
+                "row": 30,
+                "col": 0,
+                "mobileOrder": 23
+              }
+            },
+            "gridSettings": {
+              "backgroundColor": "#f4f6ef",
+              "color": "#263b30",
+              "columns": 24,
+              "margins": [
+                10,
+                10
+              ],
+              "backgroundSizeMode": "100%"
+            }
+          }
+        }
+      }
+    },
+    "entityAliases": {
+      "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e": {
+        "id": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+        "alias": "desk-main",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "desk-main"
+        }
+      },
+      "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d": {
+        "id": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+        "alias": "relay-s3",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "relay-s3"
+        }
+      },
+      "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58": {
+        "id": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+        "alias": "DeskBuddy Gateway",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "DeskBuddy Gateway"
+        }
+      }
+    },
+    "timewindow": {
+      "displayValue": "",
+      "selectedTab": 0,
+      "realtime": {
+        "interval": 2000,
+        "timewindowMs": 1800000
+      },
+      "aggregation": {
+        "type": "AVG",
+        "limit": 1000
+      }
+    },
+    "settings": {
+      "stateControllerId": "entity",
+      "showTitle": true,
+      "showDashboardsSelect": true,
+      "showEntitiesSelect": false,
+      "showDashboardTimewindow": true,
+      "showDashboardExport": true,
+      "toolbarAlwaysOpen": true
+    }
+  }
+}

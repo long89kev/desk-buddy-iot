@@ -1,0 +1,14 @@
+{
+  "deployed": false,
+  "email_enabled": false,
+  "delivery_verified": false,
+  "alarm": "DeskBuddy No Person Detected",
+  "originator": "DeskBuddy Gateway (Device API telemetry)",
+  "route": "Attach as a separate branch after existing Root Save Timeseries / Success. Do not make root.",
+  "deduplication": "Only Created sends email; Updated has no email connection.",
+  "sources": [
+    "https://thingsboard.io/docs/reference/rule-engine/nodes/action/create-alarm/",
+    "https://thingsboard.io/docs/reference/rule-engine/nodes/transformation/to-email/",
+    "https://thingsboard.io/docs/reference/rule-engine/nodes/external/send-email/"
+  ]
+}

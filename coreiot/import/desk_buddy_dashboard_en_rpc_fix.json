@@ -1,0 +1,1759 @@
+{
+  "title": "Desk Buddy — Smart workspace · RPC v2",
+  "name": "Desk Buddy — Smart workspace · RPC v2",
+  "configuration": {
+    "widgets": {
+      "d31f0a6f-00d8-59fa-b5bc-8e9d1a6ed267": {
+        "id": "d31f0a6f-00d8-59fa-b5bc-8e9d1a6ed267",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.html_card",
+        "bundleAlias": "cards",
+        "typeAlias": "html_card",
+        "type": "static",
+        "title": "Desk Buddy — Smart workspace",
+        "sizeX": 24,
+        "sizeY": 3,
+        "config": {
+          "datasources": [],
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "cardHtml": "<div class=\"desk-header\"><h1>Desk Buddy — Smart workspace</h1><p>SIMULATED readings · Relay states update after acknowledgement · Alarm above 30 °C, clear at or below 29 °C.</p></div>",
+            "cardCss": ".desk-header {padding:8px 12px;color:#294d39}.desk-header h1 {font-size:28px;margin:0 0 9px;font-weight:500}.desk-header p {font-size:13px;line-height:1.6;margin:0;color:#72836b}"
+          },
+          "title": "Desk Buddy — Smart workspace",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "actions": {},
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "useDashboardTimewindow": false,
+          "showLegend": false
+        }
+      },
+      "21f1dbaf-8c22-5804-bc5e-68bea4c5802e": {
+        "id": "21f1dbaf-8c22-5804-bc5e-68bea4c5802e",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Temperature",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "temperature",
+                  "type": "timeseries",
+                  "label": "Temperature",
+                  "color": "#c18e60",
+                  "settings": {},
+                  "units": "°C",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Temperature",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "°C",
+          "decimals": 1,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "e9d910a0-c471-595a-a7c4-c84ef5854e05": {
+        "id": "e9d910a0-c471-595a-a7c4-c84ef5854e05",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Humidity",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "humidity",
+                  "type": "timeseries",
+                  "label": "Humidity",
+                  "color": "#6e9ca5",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Humidity",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "%",
+          "decimals": 1,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "f9db649f-6f3d-52e9-8ebb-ac774fb4bb3d": {
+        "id": "f9db649f-6f3d-52e9-8ebb-ac774fb4bb3d",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Light",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "light",
+                  "type": "timeseries",
+                  "label": "Light",
+                  "color": "#ae9c54",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Light",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "%",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "175e461b-625b-5816-88a7-858b3f01ffcb": {
+        "id": "175e461b-625b-5816-88a7-858b3f01ffcb",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Presence",
+        "sizeX": 6,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "presence",
+                  "type": "timeseries",
+                  "label": "Presence",
+                  "color": "#5a855c",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"At desk\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"Away\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Presence",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "3125839f-1dfd-5d37-8317-4892398d55dd": {
+        "id": "3125839f-1dfd-5d37-8317-4892398d55dd",
+        "isSystemType": true,
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "bundleAlias": "charts",
+        "typeAlias": "basic_timeseries",
+        "type": "timeseries",
+        "title": "Temperature · last 30 minutes",
+        "sizeX": 12,
+        "sizeY": 7,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "temperature",
+                  "type": "timeseries",
+                  "label": "Temperature",
+                  "color": "#c18e60",
+                  "settings": {},
+                  "units": "°C",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "timewindowMs": 60000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": "°C",
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 1,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": false,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "Temperature · last 30 minutes",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false
+        }
+      },
+      "91401085-0d27-51ba-8803-509ffb0bffd4": {
+        "id": "91401085-0d27-51ba-8803-509ffb0bffd4",
+        "isSystemType": true,
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "bundleAlias": "charts",
+        "typeAlias": "basic_timeseries",
+        "type": "timeseries",
+        "title": "Humidity · last 30 minutes",
+        "sizeX": 12,
+        "sizeY": 7,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "humidity",
+                  "type": "timeseries",
+                  "label": "Humidity",
+                  "color": "#6e9ca5",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "timewindowMs": 60000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": "%",
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 1,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": false,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "Humidity · last 30 minutes",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false
+        }
+      },
+      "99b6d54c-3455-5af4-9e63-7bad31a8c52a": {
+        "id": "99b6d54c-3455-5af4-9e63-7bad31a8c52a",
+        "isSystemType": true,
+        "typeFullFqn": "system.charts.basic_timeseries",
+        "bundleAlias": "charts",
+        "typeAlias": "basic_timeseries",
+        "type": "timeseries",
+        "title": "Light · last 30 minutes",
+        "sizeX": 12,
+        "sizeY": 6,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+              "name": "desk-main",
+              "dataKeys": [
+                {
+                  "name": "light",
+                  "type": "timeseries",
+                  "label": "Light",
+                  "color": "#ae9c54",
+                  "settings": {},
+                  "units": "%",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "timewindow": {
+            "realtime": {
+              "timewindowMs": 60000
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "stack": false,
+            "fontSize": 10,
+            "fontColor": "#545454",
+            "showTooltip": true,
+            "tooltipIndividual": false,
+            "tooltipCumulative": false,
+            "hideZeros": false,
+            "grid": {
+              "verticalLines": true,
+              "horizontalLines": true,
+              "outlineWidth": 1,
+              "color": "#545454",
+              "backgroundColor": null,
+              "tickColor": "#DDDDDD"
+            },
+            "xaxis": {
+              "title": null,
+              "showLabels": true,
+              "color": "#545454"
+            },
+            "yaxis": {
+              "min": null,
+              "max": null,
+              "title": "%",
+              "showLabels": true,
+              "color": "#545454",
+              "tickSize": null,
+              "tickDecimals": 0,
+              "ticksFormatter": ""
+            },
+            "shadowSize": 4,
+            "smoothLines": false,
+            "comparisonEnabled": false,
+            "xaxisSecond": {
+              "axisPosition": "top",
+              "title": null,
+              "showLabels": true
+            },
+            "showLegend": false,
+            "legendConfig": {
+              "direction": "column",
+              "position": "bottom",
+              "sortDataKeys": false,
+              "showMin": false,
+              "showMax": false,
+              "showAvg": true,
+              "showTotal": false,
+              "showLatest": false
+            },
+            "customLegendEnabled": false
+          },
+          "title": "Light · last 30 minutes",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "mobileHeight": null,
+          "configMode": "basic",
+          "actions": {},
+          "showTitleIcon": false,
+          "titleIcon": "thermostat",
+          "iconColor": "#1F6BDD",
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "useDashboardTimewindow": true,
+          "showLegend": false
+        }
+      },
+      "7737e7c5-b488-5c19-9cf3-c65286b6179e": {
+        "id": "7737e7c5-b488-5c19-9cf3-c65286b6179e",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Gateway running",
+        "sizeX": 6,
+        "sizeY": 6,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+              "name": "DeskBuddy Gateway",
+              "dataKeys": [
+                {
+                  "name": "gateway_online",
+                  "type": "timeseries",
+                  "label": "Gateway running",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"Running\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"Stopped\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Gateway running",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "2e6914fa-9445-5f56-8168-a319f856e173": {
+        "id": "2e6914fa-9445-5f56-8168-a319f856e173",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Online nodes",
+        "sizeX": 6,
+        "sizeY": 6,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+              "name": "DeskBuddy Gateway",
+              "dataKeys": [
+                {
+                  "name": "connected_devices",
+                  "type": "timeseries",
+                  "label": "Online nodes",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Online nodes",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "0130c135-dea7-5eee-8c48-5212294133de": {
+        "id": "0130c135-dea7-5eee-8c48-5212294133de",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Desk lamp · reported",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_1",
+                  "type": "timeseries",
+                  "label": "Desk lamp",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"ON\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"OFF\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Desk lamp · reported",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "be05c804-fc63-5527-b88d-e391a0e4123b": {
+        "id": "be05c804-fc63-5527-b88d-e391a0e4123b",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Desk lamp — On",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Desk lamp · On",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 1, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Desk lamp — On",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "28f0bef8-b37e-5790-a577-0020b6b080f1": {
+        "id": "28f0bef8-b37e-5790-a577-0020b6b080f1",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Desk lamp — Off",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Desk lamp · Off",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 1, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Desk lamp — Off",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "2e6fb80d-e8fd-506a-b35c-b87ac09f0ed9": {
+        "id": "2e6fb80d-e8fd-506a-b35c-b87ac09f0ed9",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Desk fan · reported",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_2",
+                  "type": "timeseries",
+                  "label": "Desk fan",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"ON\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"OFF\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Desk fan · reported",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "2fc23d30-751b-59ef-9fdc-0fd93f1e0c87": {
+        "id": "2fc23d30-751b-59ef-9fdc-0fd93f1e0c87",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Desk fan — On",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Desk fan · On",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 2, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Desk fan — On",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "dc7e903c-b31b-5fb9-9fac-aabf63781704": {
+        "id": "dc7e903c-b31b-5fb9-9fac-aabf63781704",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Desk fan — Off",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Desk fan · Off",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 2, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Desk fan — Off",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "b1d27f70-4aab-5a93-9306-87fb0edffbeb": {
+        "id": "b1d27f70-4aab-5a93-9306-87fb0edffbeb",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Relay 3 · reported",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_3",
+                  "type": "timeseries",
+                  "label": "Relay 3",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"ON\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"OFF\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Relay 3 · reported",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "94e8ce7a-c502-54a3-829d-06a4aa0ca563": {
+        "id": "94e8ce7a-c502-54a3-829d-06a4aa0ca563",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 3 — On",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 3 · On",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 3, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 3 — On",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "cded10c2-216c-5c3e-841a-6c80d51707c5": {
+        "id": "cded10c2-216c-5c3e-841a-6c80d51707c5",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 3 — Off",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 3 · Off",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 3, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 3 — Off",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "88afc7e9-2d94-5fd5-9de6-ed283eda2ec5": {
+        "id": "88afc7e9-2d94-5fd5-9de6-ed283eda2ec5",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Relay 4 · reported",
+        "sizeX": 6,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+              "name": "relay-s3",
+              "dataKeys": [
+                {
+                  "name": "relay_4",
+                  "type": "timeseries",
+                  "label": "Relay 4",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var v = typeof value === \"string\" ? value.trim().toLowerCase() : value;\nif (v === true || v === 1 || v === \"true\" || (typeof v === \"string\" && /^1(?:\\.0+)?$/.test(v))) return \"ON\";\nif (v === false || v === 0 || v === \"false\" || (typeof v === \"string\" && /^0(?:\\.0+)?$/.test(v))) return \"OFF\";\nreturn \"—\";"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Relay 4 · reported",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "06bd22c8-4596-5040-83b7-fc368902a953": {
+        "id": "06bd22c8-4596-5040-83b7-fc368902a953",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 4 — On",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 4 · On",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#3e6c53",
+              "textColor": "#ffffff"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 4, \"value\": true}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 4 — On",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "c90685e2-11fd-5c57-a0f9-a98c30cf8736": {
+        "id": "c90685e2-11fd-5c57-a0f9-a98c30cf8736",
+        "isSystemType": true,
+        "typeFullFqn": "system.control_widgets.rpcbutton",
+        "bundleAlias": "control_widgets",
+        "typeAlias": "rpcbutton",
+        "type": "rpc",
+        "title": "Relay 4 — Off",
+        "sizeX": 3,
+        "sizeY": 3,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "requestTimeout": 10000,
+            "oneWayElseTwoWay": false,
+            "buttonText": "Relay 4 · Off",
+            "styleButton": {
+              "isRaised": true,
+              "isPrimary": false,
+              "bgColor": "#edf1e7",
+              "textColor": "#3e6c53"
+            },
+            "methodName": "setRelay",
+            "methodParams": "{\"channel\": 4, \"value\": false}",
+            "requestPersistent": false,
+            "showError": true
+          },
+          "title": "Relay 4 — Off",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "showLegend": false,
+          "actions": {},
+          "datasources": [],
+          "useDashboardTimewindow": false,
+          "targetDevice": {
+            "type": "entity",
+            "entityAliasId": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          },
+          "targetDeviceAliasIds": [
+            "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d"
+          ]
+        }
+      },
+      "14dfdc71-2cc7-5d48-891c-24241709efac": {
+        "id": "14dfdc71-2cc7-5d48-891c-24241709efac",
+        "isSystemType": true,
+        "typeFullFqn": "system.cards.simple_card",
+        "bundleAlias": "cards",
+        "typeAlias": "simple_card",
+        "type": "latest",
+        "title": "Live webcam",
+        "sizeX": 24,
+        "sizeY": 4,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "entityAliasId": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+              "name": "DeskBuddy Gateway",
+              "dataKeys": [
+                {
+                  "name": "webcam_presence_state",
+                  "type": "timeseries",
+                  "label": "Live webcam",
+                  "color": "#3e6c53",
+                  "settings": {},
+                  "units": "",
+                  "decimals": 1,
+                  "usePostProcessing": true,
+                  "postFuncBody": "var labels = {\"present\": \"Present\", \"absent\": \"No person detected\", \"unknown\": \"Unknown\"};\nreturn [\"present\", \"absent\", \"unknown\"].indexOf(value) >= 0 ? labels[value] : labels.unknown;"
+                }
+              ]
+            }
+          ],
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "#263b30",
+          "padding": "12px",
+          "settings": {
+            "labelPosition": "top"
+          },
+          "title": "Live webcam",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "15px",
+            "fontWeight": 500
+          },
+          "units": "",
+          "decimals": 0,
+          "showLegend": false,
+          "widgetStyle": {
+            "border-radius": "10px"
+          },
+          "actions": {},
+          "configMode": "basic",
+          "useDashboardTimewindow": false
+        }
+      },
+      "d0f9eab7-21dd-5482-98c4-cb2d916d66dd": {
+        "isSystemType": true,
+        "bundleAlias": "alarm_widgets",
+        "typeAlias": "alarms_table",
+        "type": "alarm",
+        "title": "Temperature alarms",
+        "sizeX": 24,
+        "sizeY": 13,
+        "config": {
+          "timewindow": {
+            "realtime": {
+              "interval": 1000,
+              "timewindowMs": 86400000
+            },
+            "aggregation": {
+              "type": "NONE",
+              "limit": 200
+            }
+          },
+          "showTitle": true,
+          "backgroundColor": "#ffffff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "4px",
+          "settings": {
+            "enableSelection": true,
+            "enableSearch": true,
+            "displayDetails": true,
+            "allowAcknowledgment": true,
+            "allowClear": false,
+            "displayPagination": true,
+            "defaultPageSize": 10,
+            "defaultSortOrder": "-createdTime"
+          },
+          "title": "Temperature alarms",
+          "dropShadow": false,
+          "enableFullscreen": true,
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400,
+            "padding": "5px 10px 5px 10px"
+          },
+          "useDashboardTimewindow": false,
+          "showLegend": false,
+          "alarmSource": {
+            "type": "entity",
+            "dataKeys": [
+              {
+                "name": "createdTime",
+                "type": "alarm",
+                "label": "Created time",
+                "color": "#2196f3",
+                "settings": {},
+                "_hash": 0.6039882695780543
+              },
+              {
+                "name": "originator",
+                "type": "alarm",
+                "label": "Originator",
+                "color": "#4caf50",
+                "settings": {},
+                "_hash": 0.6932374929882379
+              },
+              {
+                "name": "type",
+                "type": "alarm",
+                "label": "Type",
+                "color": "#f44336",
+                "settings": {},
+                "_hash": 0.7067168207535319
+              },
+              {
+                "name": "severity",
+                "type": "alarm",
+                "label": "Severity",
+                "color": "#ffc107",
+                "settings": {},
+                "_hash": 0.8730886704001681
+              },
+              {
+                "name": "status",
+                "type": "alarm",
+                "label": "Status",
+                "color": "#607d8b",
+                "settings": {},
+                "_hash": 0.6517612369844434
+              },
+              {
+                "name": "details.temperature",
+                "type": "alarm",
+                "label": "Event temperature",
+                "color": "#9c27b0",
+                "settings": {
+                  "columnWidth": "0px",
+                  "useCellStyleFunction": false,
+                  "useCellContentFunction": false
+                },
+                "_hash": 0.7917790026159572
+              }
+            ],
+            "entityAliasId": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+            "name": "alarms"
+          },
+          "alarmSearchStatus": "ANY",
+          "alarmsPollingInterval": 5,
+          "datasources": [],
+          "widgetStyle": {},
+          "actions": {}
+        },
+        "id": "d0f9eab7-21dd-5482-98c4-cb2d916d66dd",
+        "typeFullFqn": "system.alarm_widgets.alarms_table"
+      }
+    },
+    "states": {
+      "default": {
+        "name": "Desk Buddy — Smart workspace · RPC v2",
+        "root": true,
+        "layouts": {
+          "main": {
+            "widgets": {
+              "d31f0a6f-00d8-59fa-b5bc-8e9d1a6ed267": {
+                "sizeX": 24,
+                "sizeY": 3,
+                "row": 0,
+                "col": 0,
+                "mobileOrder": 0
+              },
+              "21f1dbaf-8c22-5804-bc5e-68bea4c5802e": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 0,
+                "mobileOrder": 1
+              },
+              "e9d910a0-c471-595a-a7c4-c84ef5854e05": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 6,
+                "mobileOrder": 2
+              },
+              "f9db649f-6f3d-52e9-8ebb-ac774fb4bb3d": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 12,
+                "mobileOrder": 3
+              },
+              "175e461b-625b-5816-88a7-858b3f01ffcb": {
+                "sizeX": 6,
+                "sizeY": 4,
+                "row": 3,
+                "col": 18,
+                "mobileOrder": 4
+              },
+              "3125839f-1dfd-5d37-8317-4892398d55dd": {
+                "sizeX": 12,
+                "sizeY": 7,
+                "row": 7,
+                "col": 0,
+                "mobileOrder": 5
+              },
+              "91401085-0d27-51ba-8803-509ffb0bffd4": {
+                "sizeX": 12,
+                "sizeY": 7,
+                "row": 7,
+                "col": 12,
+                "mobileOrder": 6
+              },
+              "99b6d54c-3455-5af4-9e63-7bad31a8c52a": {
+                "sizeX": 12,
+                "sizeY": 6,
+                "row": 14,
+                "col": 0,
+                "mobileOrder": 7
+              },
+              "7737e7c5-b488-5c19-9cf3-c65286b6179e": {
+                "sizeX": 6,
+                "sizeY": 6,
+                "row": 14,
+                "col": 12,
+                "mobileOrder": 8
+              },
+              "2e6914fa-9445-5f56-8168-a319f856e173": {
+                "sizeX": 6,
+                "sizeY": 6,
+                "row": 14,
+                "col": 18,
+                "mobileOrder": 9
+              },
+              "0130c135-dea7-5eee-8c48-5212294133de": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 0,
+                "mobileOrder": 10
+              },
+              "be05c804-fc63-5527-b88d-e391a0e4123b": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 0,
+                "mobileOrder": 11
+              },
+              "28f0bef8-b37e-5790-a577-0020b6b080f1": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 3,
+                "mobileOrder": 12
+              },
+              "2e6fb80d-e8fd-506a-b35c-b87ac09f0ed9": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 6,
+                "mobileOrder": 13
+              },
+              "2fc23d30-751b-59ef-9fdc-0fd93f1e0c87": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 6,
+                "mobileOrder": 14
+              },
+              "dc7e903c-b31b-5fb9-9fac-aabf63781704": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 9,
+                "mobileOrder": 15
+              },
+              "b1d27f70-4aab-5a93-9306-87fb0edffbeb": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 12,
+                "mobileOrder": 16
+              },
+              "94e8ce7a-c502-54a3-829d-06a4aa0ca563": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 12,
+                "mobileOrder": 17
+              },
+              "cded10c2-216c-5c3e-841a-6c80d51707c5": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 15,
+                "mobileOrder": 18
+              },
+              "88afc7e9-2d94-5fd5-9de6-ed283eda2ec5": {
+                "sizeX": 6,
+                "sizeY": 3,
+                "row": 20,
+                "col": 18,
+                "mobileOrder": 19
+              },
+              "06bd22c8-4596-5040-83b7-fc368902a953": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 18,
+                "mobileOrder": 20
+              },
+              "c90685e2-11fd-5c57-a0f9-a98c30cf8736": {
+                "sizeX": 3,
+                "sizeY": 3,
+                "row": 23,
+                "col": 21,
+                "mobileOrder": 21
+              },
+              "14dfdc71-2cc7-5d48-891c-24241709efac": {
+                "sizeX": 24,
+                "sizeY": 4,
+                "row": 26,
+                "col": 0,
+                "mobileOrder": 22
+              },
+              "d0f9eab7-21dd-5482-98c4-cb2d916d66dd": {
+                "sizeX": 24,
+                "sizeY": 9,
+                "row": 30,
+                "col": 0,
+                "mobileOrder": 23
+              }
+            },
+            "gridSettings": {
+              "backgroundColor": "#f4f6ef",
+              "color": "#263b30",
+              "columns": 24,
+              "margins": [
+                10,
+                10
+              ],
+              "backgroundSizeMode": "100%"
+            }
+          }
+        }
+      }
+    },
+    "entityAliases": {
+      "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e": {
+        "id": "a2ddde8c-5e3d-5270-b6b1-e6f6936dee0e",
+        "alias": "desk-main",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "desk-main"
+        }
+      },
+      "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d": {
+        "id": "b9bab1aa-ec41-5a45-af3f-c07bc0dc202d",
+        "alias": "relay-s3",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "relay-s3"
+        }
+      },
+      "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58": {
+        "id": "0c57ec07-d0cd-530e-bb3b-a4ad2bb87e58",
+        "alias": "DeskBuddy Gateway",
+        "filter": {
+          "type": "entityName",
+          "resolveMultiple": false,
+          "entityType": "DEVICE",
+          "entityNameFilter": "DeskBuddy Gateway"
+        }
+      }
+    },
+    "timewindow": {
+      "displayValue": "",
+      "selectedTab": 0,
+      "realtime": {
+        "interval": 2000,
+        "timewindowMs": 1800000
+      },
+      "aggregation": {
+        "type": "AVG",
+        "limit": 1000
+      }
+    },
+    "settings": {
+      "stateControllerId": "entity",
+      "showTitle": true,
+      "showDashboardsSelect": true,
+      "showEntitiesSelect": false,
+      "showDashboardTimewindow": true,
+      "showDashboardExport": true,
+      "toolbarAlwaysOpen": true
+    }
+  }
+}
