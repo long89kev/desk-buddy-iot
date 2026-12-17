@@ -1,0 +1,35 @@
+\section{System Implementation}
+\subsection{Sensor and Relay Firmware}
+The sensor driver in \code{firmware/src/environment_sensors.cpp} supports an ASAIR DHT20 at I\textsuperscript{2}C address \code{0x38}. The S3 sensor configuration uses GPIO11/12 for I\textsuperscript{2}C and GPIO4 for the analog light input. The driver checks device state, triggers a measurement, waits for conversion, checks the busy condition and validates CRC-8 before decoding the 20-bit fields. Invalid responses do not become valid environmental samples.
+
+The CdS-module analog input is averaged over eight samples and mapped to a relative percentage. Its polarity is configurable because the voltage/light relationship depends on the module. Calibration against a light meter has not been performed, so the dashboard uses a relative-light label rather than illuminance in lux.
+
+The S3 relay-node firmware uses GPIO4/5/6/7 and reports its output state in acknowledgements. A five-second communication watchdog is included in that design. Peer MAC addresses and a common radio channel are configured explicitly. All-zero example MAC addresses disable radio command handling; the release binaries must not be interpreted as paired devices. The external relay module is specified as 5 V with jumper H; electrical behavior and actual contact switching still require lab verification.
+
+\subsection{Gateway State, Persistence and Commands}
+\code{gateway/core.py} owns state, rules, simulation and SQLite persistence. \code{gateway/server.py} provides the local HTTP API and worker loop. \code{gateway/serial_transport.py} handles newline-delimited serial messages, fragmentation, malformed input and reconnect behavior.
+
+Relay control first creates a pending command. The dashboard retains the previous reported value until an acknowledgement with the expected ID and state arrives. In simulation, acknowledgements are delayed by at least 650 ms. The normal gateway command timeout is eight seconds. Hardware mode never substitutes a simulator acknowledgement when the serial link is absent. Repeated requests with the same request ID and payload return the existing command while its record remains retained; conflicting reuse is rejected.
+
+After a process restart, unfinished commands are expired instead of replayed. SQLite preserves telemetry, terminal command records and events. Retention bounds are 20,000 telemetry records, 1,000 terminal commands, 1,000 general events and 5,000 detected events, with periodic cleanup. These bounds limit disk growth and also limit the duration of historical deduplication and analysis.
+
+\subsection{Gateway AI and Temporal Interpretation}
+\code{gateway/ai.py} uses OpenCV HOG with its pretrained linear SVM detector. Input frames are resized to a maximum dimension of 640 pixels before inference, subject to the detector's minimum dimensions. The webcam detector first tries HOG and uses YuNet when no full-body box is found. YuNet boxes smaller than the configured minimum are ignored. The models are reused; the group-developed work is the integration, source management, policy, temporal state, storage and interface.
+
+\code{gateway/presence.py} requires three consecutive observations by default to confirm a state. The default away threshold is 30 seconds. No fresh sample for three seconds, an input error or a stopped source produces unknown presence. A new positive observation cancels a pending absence action window. The relevant states are therefore present, absent and unknown, with away representing a duration threshold reached during confirmed absence.
+
+Automatic relay shutdown is disabled by default. When explicitly enabled for a live webcam, the policy requests OFF through the same command/acknowledgement path used by manual control. Replay sources are blocked from actuation. Model detections can fail because of viewpoint, occlusion or background images; the detector count represents returned regions, not a validated count of people. A HOG SVM margin is not a probability.
+
+\subsection{Local Dashboard and API}
+The dashboard in \code{gateway/static/} provides VI/EN labels, device availability, current values, history, relay controls, command status, a Pomodoro timer and CSV export. The AI view includes source selection, explicit start/stop, an annotated preview, policy controls and an event timeline. The browser polls gateway state approximately once per second.
+
+The HTTP service binds to loopback by default. POST requests require JSON and are subject to validation, body limits and Origin checks. Hardware mode locks simulator controls and displays unknown values when measurements are missing. This prevents the presentation layer from making an unconnected hardware setup appear measured or confirmed.
+
+\subsection{CoreIOT Integration}
+\code{gateway/mqtt_bridge.py} maps the current child IDs \code{desk-main} and \code{relay-s3} to the Gateway API. Child telemetry uses \code{v1/gateway/telemetry}; RPC uses \code{v1/gateway/rpc}. Gateway heartbeat and AI results use \code{v1/devices/me/telemetry}. The separate Device API heartbeat makes gateway activity observable even when no child is online.
+
+Cloud-originated \code{setRelay} commands are validated and routed through the gateway command lifecycle; successful RPC completion waits for acknowledgement. Reconnection reannounces child devices and resumes current telemetry. The adapter distinguishes a publication queued by the MQTT library from a QoS 1 PUBACK. Server-side persistence still requires cloud readback.
+
+AI telemetry includes \code{ai_online}, \code{ai_status}, \code{ai_frame_ts_ms}, \code{ai_presence}, \code{ai_absence_s}, \code{ai_replay} and \code{ai_simulated}. Thus \code{simulated=true} for board mode can coexist with \code{ai_simulated=false} and \code{ai_replay=true}: the boards are simulated, but the model actually ran on replayed images. Consumers must check freshness and status alongside retained latest values.
+
+Temperature alarms are created above 30~$^\circ$C and cleared at or below 29~$^\circ$C, providing hysteresis. Web notifications use an alarm-created trigger for the intended recipient. The optional AI/email chain remains a separate unverified path with its email gate disabled. No email delivery is claimed.

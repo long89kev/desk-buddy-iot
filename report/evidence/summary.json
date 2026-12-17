@@ -1,0 +1,86 @@
+{
+  "scope": "Existing historical records; not a new experiment",
+  "sources": {
+    "ai_trial": {
+      "path": "data/ai-evidence/t09-live-20261107T112457Z.json",
+      "sha256": "4bd940fa2d5863b23f23be242194c4828f7b60563c44640e273230a361c4c8af"
+    },
+    "cloud_readback": {
+      "path": "data/ai-evidence/t09-live-20261107T112457Z-coreiot-readback.json",
+      "sha256": "301fbcc9b36d579e56f0a73d69c3c031d8e9b82eb9de5c611f61c19a137f30ad"
+    },
+    "notification": {
+      "path": "data/notification-evidence/20261107T111836Z.json",
+      "sha256": "6c70f1966f825e1323f6775fafce6e2c7af8cbd91498c399f4a95d95c8b0b072"
+    }
+  },
+  "ai_trial": {
+    "run": "20261107T112457Z",
+    "fixture": {
+      "source": "https://raw.githubusercontent.com/opencv/opencv/4.12.0/samples/data/basketball1.png",
+      "source_sha256": "ba06f6701f7260998b430c39b6557f775497e6ce7b1a74f0b7ea6af371bf54a6",
+      "duration_s": 90,
+      "segments_s": {
+        "people_first": 20,
+        "blank": 40,
+        "people_last": 30
+      },
+      "constructed_diagnostic_sequence": true,
+      "opencv": "4.12.0"
+    },
+    "fresh_sample_count": 180,
+    "inference_min_ms": 12.21,
+    "inference_max_ms": 25.79,
+    "distinct_gateway_ack_count": 48,
+    "presence_event_order": [
+      "ai_started",
+      "ai_present",
+      "ai_absent",
+      "ai_away",
+      "ai_present",
+      "ai_completed"
+    ],
+    "replay": true,
+    "camera_opened": false,
+    "policy_restored": true
+  },
+  "cloud_readback": {
+    "source": "User copied CoreIOT > Devices > DeskBuddy Gateway > Latest telemetry into chat",
+    "matched_field_count": 11,
+    "matched_fields": [
+      "ai_absence_s",
+      "ai_away",
+      "ai_count",
+      "ai_frame_ts_ms",
+      "ai_inference_ms",
+      "ai_model",
+      "ai_presence",
+      "ai_replay",
+      "ai_simulated",
+      "ai_source",
+      "ai_svm_score"
+    ],
+    "matched_frame_ts_ms": 1794050792645,
+    "matched_values": {
+      "ai_absence_s": 0,
+      "ai_away": false,
+      "ai_count": 2,
+      "ai_frame_ts_ms": 1794050792645,
+      "ai_inference_ms": 16.91,
+      "ai_model": "opencv-hog-svm-inria-64x128",
+      "ai_presence": true,
+      "ai_replay": true,
+      "ai_simulated": false,
+      "ai_source": "video",
+      "ai_svm_score": 1.7985040133353323
+    },
+    "cloud_transition_history_verified": false
+  },
+  "notification": {
+    "run": "20261107T111836Z",
+    "mode": "simulation",
+    "alarm_type": "DeskBuddy High Temperature",
+    "expected_notification_channel": "WEB",
+    "notification_delivery": "user confirmed exactly one DeskBuddy Web notification"
+  }
+}
