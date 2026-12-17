@@ -1,0 +1,73 @@
+{
+  "started_utc": "2026-12-17T11:04:47.907700+00:00",
+  "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+  "target": "yolo_lab_sensors",
+  "binary_sha256": "0a6ebc25a3f9cb6c6902d79cc7ef8a8159a2deaac6c83f3f2cd40ead559c02ac",
+  "records": [
+    {
+      "utc": "2026-12-17T11:04:47.909654+00:00",
+      "line": "DHT22 DATA=GPIO11, VCC=3V3, GND=GND; pull DATA up to 3V3 with 10k ohm if absent on module."
+    },
+    {
+      "utc": "2026-12-17T11:04:47.909885+00:00",
+      "line": "CdS AO=GPIO4, VCC=3V3, GND=GND."
+    },
+    {
+      "utc": "2026-12-17T11:04:47.910201+00:00",
+      "line": "DHT22 is NOT I2C. First read after 2 s, then every 2.5 s."
+    },
+    {
+      "utc": "2026-12-17T11:04:47.910418+00:00",
+      "line": "Wi-Fi STA MAC: 7C:E8:B1:B2:6C:CC"
+    },
+    {
+      "utc": "2026-12-17T11:04:50.223421+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 134 mV -> 96 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:04:52.724188+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 123 mV -> 96 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:04:55.222589+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 107 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:04:57.725034+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 124 mV -> 96 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:00.223540+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 87 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:02.724305+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 92 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:05.225227+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 91 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:07.725988+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 93 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:10.227604+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 94 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:12.726469+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 90 mV -> 97 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:15.225216+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 55 mV -> 98 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:05:17.726954+00:00",
+      "line": "DHT22: read failed (check DATA, 3V3, GND and pull-up) | Light AO GPIO4: 87 mV -> 97 % bright"
+    }
+  ],
+  "notes": "DHT22 lab Serial capture. Light input not validated; CdS connection not confirmed."
+}

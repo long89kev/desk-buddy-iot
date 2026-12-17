@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-12-17T14:15:37.265164+00:00",
+  "mode": "hardware",
+  "devices": [
+    {
+      "id": "desk-main",
+      "name": "ESP32-S3 · cảm biến",
+      "online": true,
+      "enabled": true,
+      "last_seen": 1797516936.5104775,
+      "simulated": false
+    },
+    {
+      "id": "relay-s3",
+      "name": "ESP32-S3 · điều khiển",
+      "online": true,
+      "enabled": true,
+      "last_seen": 1797516936.5104523,
+      "simulated": false
+    }
+  ],
+  "sensors": {
+    "temperature": 31.5,
+    "humidity": 52.5,
+    "light": 69
+  },
+  "relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "cloud": {
+    "status": "connected",
+    "message": "MQTT đã kết nối",
+    "last_publish": 1797516936.1064286,
+    "host": "app.coreiot.io",
+    "port": 8883,
+    "tls": true,
+    "last_broker_ack": 1797516936.1539965,
+    "last_gateway_ack": 1797516934.9397404,
+    "last_telemetry_ack": 1797516936.1539965,
+    "gateway_last_publish": 1797516934.8898427,
+    "ack_count": 688
+  },
+  "inbox_ui_readback": {
+    "created_time_local": "2026-12-17 20:56:38",
+    "messages": [
+      {
+        "subject": "New alarm 'DeskBuddy High Temperature'",
+        "message": "Severity: major, originator: Device 'desk-main'"
+      },
+      {
+        "subject": "DeskBuddy: cảnh báo nhiệt độ",
+        "message": "Nhiệt độ bàn vượt 30 °C. Mở dashboard local để kiểm tra"
+      }
+    ]
+  },
+  "rule_ui_readback": {
+    "name": "DeskBuddy Temperature Notify",
+    "enabled": true,
+    "template": "DeskBuddy Temperature Web",
+    "recipient": "DeskBuddy Self",
+    "stages": 1,
+    "alarm_type": "DeskBuddy High Temperature",
+    "severity": "Major",
+    "notify_on": "Alarm created"
+  },
+  "changes_made": false,
+  "new_physical_temperature_cycle": "pending cooling method and user action",
+  "inbox_seen_by_agent": true,
+  "user_read_confirmation": false
+}

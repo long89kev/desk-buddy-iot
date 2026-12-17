@@ -2,7 +2,9 @@ __pycache__/
 *.py[cod]
 .venv/
 .env
-data/
+data/*
+# Sanitized hardware acceptance records (no tokens or credentials) cited by docs/hardware-acceptance.md.
+!data/hardware-evidence/
 *.log
 *.kicad_prl
 *.lck

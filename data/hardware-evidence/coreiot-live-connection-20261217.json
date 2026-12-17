@@ -1,0 +1,44 @@
+{
+  "checked_utc": "2026-12-17T14:04:57.352510+00:00",
+  "cloud": {
+    "status": "connected",
+    "message": "MQTT đã kết nối",
+    "last_publish": 1797516295.9132133,
+    "host": "app.coreiot.io",
+    "port": 8883,
+    "tls": true,
+    "last_broker_ack": 1797516296.017986,
+    "last_gateway_ack": 1797516295.965265,
+    "last_telemetry_ack": 1797516296.017986,
+    "gateway_last_publish": 1797516295.9132133,
+    "ack_count": 300
+  },
+  "hardware_sensors": {
+    "temperature": 31.2,
+    "humidity": 53.7,
+    "light": 68
+  },
+  "relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "ui_readback": {
+    "devices": "DeskBuddy Gateway, desk-main and newly created relay-s3 all Active",
+    "desk_main_latest": {
+      "displayed_time_local": "2026-12-17 21:01:00",
+      "temperature": 31.3,
+      "humidity": 53.8,
+      "light": 67,
+      "simulated": false
+    },
+    "legacy_fields_not_current": "illuminance and presence retain November 28 values; not treated as current measurements"
+  },
+  "new_dashboard_prepared": "coreiot/import/desk_buddy_dashboard_s3_hardware_vi.json",
+  "dashboard_sha256": "b0fc0ba38969fb5be19e1d91981b39a4044a89d1de8d5ccf4331220735a14e69",
+  "dashboard_test": "24 widgets, current aliases, light %, provenance rendering and 8 RPC controls validated",
+  "dashboard_imported": false,
+  "waiting_for": "Explicit file-upload permission in pending user question",
+  "credentials": "Not included in this evidence; gateway token stays in running gateway memory."
+}

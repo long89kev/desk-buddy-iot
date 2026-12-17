@@ -1,3 +1,24 @@
+> Cập nhật phần cứng 17/12/2026: gateway thực tế đã kết nối app.coreiot.io bằng
+> MQTT TLS cổng 8883, hai node desk-main/relay-s3 Active và telemetry DHT22/CdS
+> được đối chiếu trên UI. Dashboard phần cứng mới đã import và kiểm chứng:
+> `import/desk_buddy_dashboard_s3_hardware_vi.json`, tạo lại bằng
+> `python3 coreiot/build_hardware_dashboard.py` sau gói cơ sở.
+> Bản này dùng light (%), relay-s3 và thẻ nguồn dữ liệu thay presence child lịch sử.
+> [Mở dashboard cloud](https://app.coreiot.io/dashboards/fdade4a0-fa22-11f1-a16f-f7ceb5b36005).
+> LED kênh 1/quạt kênh 2 đã bật/tắt từ cloud, người dùng xác nhận tải chạy đúng;
+> thẻ reported state và biểu đồ đã cập nhật trực tiếp sau reload.
+> Cửa sổ 30 phút dùng aggregation NONE (20000 mẫu); cấu hình AVG kế thừa gây
+> biểu đồ trống/aggMap trên instance này. Root Rule Chain được đọc, không sửa.
+> Giữ gateway Linux chạy và hai bo có nguồn. Token chỉ ở RAM, cần nhập lại
+> tại http://127.0.0.1:8766 khi khởi động lại gateway. Không lưu token vào repo.
+> Chi tiết và giới hạn nghiệm thu: docs/verification.md.
+>
+> Cảnh báo cảm biến thật 17/12: tạm thử >33/≤32°C vì phòng ~31°C. Làm ấm bằng
+> bàn tay tới 33,4°C tạo alarm/thông báo lúc 21:28:01, người dùng xác nhận nhận;
+> nguội tự nhiên về ≤32°C tự clear lúc 21:31:32. Đã khôi phục filter/tên gốc
+> >30/≤29°C; room vẫn >30°C nên alarm mới lúc 21:32:53 là đúng cấu hình gốc.
+> Chưa thử hạ vật lý xuống ≤29°C; xem docs/PROGRESS-2026-12-17.md.
+
 > Cập nhật 09/12/2026: chỉ dùng hai ESP32-S3, child ID `desk-main` và `relay-s3`.
 > Import dashboard mới và kiểm tra alias/RPC/realtime. Minh chứng cloud lịch sử ở ID cũ
 > không thay thế kiểm chứng lại cấu hình này. Không tự sửa/xóa thiết bị cũ trên cloud.

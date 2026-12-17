@@ -1,0 +1,86 @@
+{
+  "condition": "User confirms quang tro fully covered and held still; follows baseline 1048-1249 mV",
+  "port": "/dev/ttyACM0",
+  "records": [
+    {
+      "utc": "2026-12-17T12:33:20.564309+00:00",
+      "line": "GPIO4: 2422 mV -> 27 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:20.564592+00:00",
+      "line": "DHT22: 31.30 C, 54.00 %RH | Light AO GPIO4: 2499 mV -> 24 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:22.744827+00:00",
+      "line": "DHT22: 31.30 C, 54.70 %RH | Light AO GPIO4: 2509 mV -> 24 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:25.245575+00:00",
+      "line": "DHT22: 31.30 C, 55.70 %RH | Light AO GPIO4: 2517 mV -> 24 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:27.746447+00:00",
+      "line": "DHT22: 31.30 C, 55.80 %RH | Light AO GPIO4: 2482 mV -> 25 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:30.247836+00:00",
+      "line": "DHT22: 31.30 C, 55.60 %RH | Light AO GPIO4: 2465 mV -> 25 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:32.748432+00:00",
+      "line": "DHT22: 31.30 C, 55.60 %RH | Light AO GPIO4: 2463 mV -> 25 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:33:35.249473+00:00",
+      "line": "DHT22: 31.30 C, 55.60 %RH | Light AO GPIO4: 2451 mV -> 26 % bright"
+    }
+  ],
+  "samples": [
+    {
+      "utc": "2026-12-17T12:33:20.564592+00:00",
+      "mv": 2499,
+      "brightness_percent_rounded": 24
+    },
+    {
+      "utc": "2026-12-17T12:33:22.744827+00:00",
+      "mv": 2509,
+      "brightness_percent_rounded": 24
+    },
+    {
+      "utc": "2026-12-17T12:33:25.245575+00:00",
+      "mv": 2517,
+      "brightness_percent_rounded": 24
+    },
+    {
+      "utc": "2026-12-17T12:33:27.746447+00:00",
+      "mv": 2482,
+      "brightness_percent_rounded": 25
+    },
+    {
+      "utc": "2026-12-17T12:33:30.247836+00:00",
+      "mv": 2465,
+      "brightness_percent_rounded": 25
+    },
+    {
+      "utc": "2026-12-17T12:33:32.748432+00:00",
+      "mv": 2463,
+      "brightness_percent_rounded": 25
+    },
+    {
+      "utc": "2026-12-17T12:33:35.249473+00:00",
+      "mv": 2451,
+      "brightness_percent_rounded": 26
+    }
+  ],
+  "dht_read_failures": 0,
+  "summary": {
+    "count": 7,
+    "min_mv": 2451,
+    "max_mv": 2517,
+    "display_percent": [
+      24,
+      25,
+      26
+    ]
+  }
+}

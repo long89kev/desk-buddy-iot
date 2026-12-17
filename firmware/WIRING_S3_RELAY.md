@@ -4,7 +4,7 @@ Cấu hình hai bo ESP32-S3, chốt ngày 08/12 và cập nhật ID ngày 09/12/
 
 | Bo | Vai trò | Firmware | Nối với |
 | --- | --- | --- | --- |
-| **Bo 1** – YD-ESP32-S3 | Đọc DHT20 + CdS, làm cầu ESP-NOW | `yolo_uno` | Laptop qua USB (gateway) |
+| **Bo 1** – YD-ESP32-S3 | Đọc DHT22 + CdS, làm cầu ESP-NOW | `yolo_uno` | Laptop qua USB (gateway) |
 | **Bo 2** – YD-ESP32-S3 | Điều khiển relay | `s3_relay` | Module relay 4 kênh 5 V, nguồn USB riêng |
 
 Module relay: **cuộn hút 5 V (SRD-05VDC)**, có **jumper chọn H/L**. Tải: **DC thấp áp**, ví dụ quạt hoặc dải LED 12 V.
@@ -12,17 +12,17 @@ Module relay: **cuộn hút 5 V (SRD-05VDC)**, có **jumper chọn H/L**. Tải:
 Trên gateway, firmware và CoreIOT, bo 2 dùng ID **`relay-s3`**. Import gói dashboard mới để cập nhật alias.
 
 ```text
-Laptop ──USB── Bo 1 (S3: DHT20 + CdS) ⇅ ESP-NOW ⇅ Bo 2 (S3) ──GPIO4-7──▶ IN1-IN4 relay 5 V
+Laptop ──USB── Bo 1 (S3: DHT22 + CdS) ⇅ ESP-NOW ⇅ Bo 2 (S3) ──GPIO4-7──▶ IN1-IN4 relay 5 V
                                                                           COM/NO ──▶ tải 12 V DC
 ```
 
-## 1. Bo 1 – cảm biến (không đổi)
+## 1. Bo 1 – cảm biến DHT22 (cập nhật 17/12/2026)
 
-Đấu dây giống [LAB.md mục 2](LAB.md#2-test-riêng-dht20-và-module-quang-trở). Mọi chân cảm biến đều cấp **3,3 V**.
+Đấu dây giống [LAB.md mục 2](LAB.md#2-test-riêng-dht22-và-module-quang-trở). Mọi chân cảm biến đều cấp **3,3 V**.
 
 | Linh kiện | Nối vào bo 1 |
 | --- | --- |
-| DHT20 | VDD → 3V3, GND → GND, SDA → GPIO11, SCL → GPIO12 (thêm 4,7 kΩ kéo SDA, SCL lên 3V3 nếu là DHT20 chân rời) |
+| DHT22 module 3 chân | `+ / VCC → 3V3`, `DATA / OUT / S → GPIO11`, `− / GND → GND`. Theo nhãn trên module, không đoán vị trí chân. GPIO12 để trống. Nếu module chưa có pull-up, thêm 10 kΩ giữa DATA và 3V3. |
 | Module CdS | VCC → **3V3** (không cấp 5 V), GND → GND, AO → GPIO4; DO bỏ trống |
 
 Bo YD-ESP32-S3 có 2 cổng USB-C. Firmware gửi dữ liệu qua cổng **USB native** (chữ `USB`), không qua cổng `COM`. Hãy cắm laptop vào cổng `USB` và dùng số COM của cổng này cho gateway.
@@ -94,4 +94,4 @@ Lệnh PowerShell chạy ở thư mục IOT. Thay `COMx`, `COMy` bằng cổng t
 5. Rút USB bo 1 hoặc tắt gateway: cả 4 relay phải nhả trong khoảng 5 giây.
 6. Chỉ sau khi các bước trên đều đạt mới nối tải 12 V theo mục 4, và thử lại bước 4–5 khi có tải.
 
-Cả 5 target (`yolo_uno`, `s3_relay`, `yolo_uno_demo`, `yolo_lab_sensors`, `s3_lab_relays`) đã biên dịch thành công ngày 12/12/2026, nhưng **chưa nạp và chưa đo trên bo thật**.
+Cập nhật 17/12/2026: đã nạp bản lab và bản chính trên hai S3 thật. Người dùng xác nhận bốn relay sáng/click rồi tắt ở test lab không tải. Hai bo đã online qua ESP-NOW trên gateway hardware; bốn lệnh OFF nhận ACK. Đã kiểm ON/OFF đủ bốn kênh qua dashboard (người dùng quan sát) và watchdog kênh 1 khi dừng gateway: OFF sau khoảng 4,97 giây; restart giữ OFF. Đã đo COM–NO đủ bốn kênh bằng đồng hồ không tải: ON thông, OFF hở. Còn kiểm nguồn/reset bo, rút USB bridge và thử tải theo bảng nghiệm thu.

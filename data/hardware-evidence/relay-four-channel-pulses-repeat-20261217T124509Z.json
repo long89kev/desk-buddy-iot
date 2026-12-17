@@ -1,0 +1,152 @@
+{
+  "started_utc": "2026-12-17T12:45:09.359318+00:00",
+  "completed_utc": "2026-12-17T12:45:30.374318+00:00",
+  "port": "/dev/ttyACM0",
+  "board_mac": "14:63:93:24:28:80",
+  "target": "s3_lab_relays",
+  "reason": "User requested repeat because relay module had not been powered during preceding test. User instructed to power module, no loads, 5-second preparation delay before first ON.",
+  "serial_sequence_completed": true,
+  "channels": [
+    {
+      "channel": 1,
+      "gpio": 4,
+      "on_utc": "2026-12-17T12:45:14.364856+00:00",
+      "off_utc": "2026-12-17T12:45:16.364539+00:00",
+      "serial_on_to_off_s": 2.0
+    },
+    {
+      "channel": 2,
+      "gpio": 5,
+      "on_utc": "2026-12-17T12:45:18.366529+00:00",
+      "off_utc": "2026-12-17T12:45:20.366454+00:00",
+      "serial_on_to_off_s": 2.0
+    },
+    {
+      "channel": 3,
+      "gpio": 6,
+      "on_utc": "2026-12-17T12:45:22.368486+00:00",
+      "off_utc": "2026-12-17T12:45:24.368329+00:00",
+      "serial_on_to_off_s": 2.0
+    },
+    {
+      "channel": 4,
+      "gpio": 7,
+      "on_utc": "2026-12-17T12:45:26.370095+00:00",
+      "off_utc": "2026-12-17T12:45:28.370162+00:00",
+      "serial_on_to_off_s": 2.0
+    }
+  ],
+  "records": [
+    {
+      "utc": "2026-12-17T12:45:09.359608+00:00",
+      "monotonic_s": 5876.352858,
+      "kind": "command",
+      "value": "0"
+    },
+    {
+      "utc": "2026-12-17T12:45:09.360499+00:00",
+      "monotonic_s": 5876.353755,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:45:09.360534+00:00",
+      "monotonic_s": 5876.353779,
+      "kind": "command",
+      "value": "m"
+    },
+    {
+      "utc": "2026-12-17T12:45:09.362597+00:00",
+      "monotonic_s": 5876.355863,
+      "kind": "serial",
+      "line": "Wi-Fi STA MAC: 14:63:93:24:28:80"
+    },
+    {
+      "utc": "2026-12-17T12:45:14.362835+00:00",
+      "monotonic_s": 5881.356112,
+      "kind": "command",
+      "value": "1"
+    },
+    {
+      "utc": "2026-12-17T12:45:14.364856+00:00",
+      "monotonic_s": 5881.358137,
+      "kind": "serial",
+      "line": "OUT1 (GPIO4) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:45:16.364539+00:00",
+      "monotonic_s": 5883.357819,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:45:18.364875+00:00",
+      "monotonic_s": 5885.358171,
+      "kind": "command",
+      "value": "2"
+    },
+    {
+      "utc": "2026-12-17T12:45:18.366529+00:00",
+      "monotonic_s": 5885.359794,
+      "kind": "serial",
+      "line": "OUT2 (GPIO5) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:45:20.366454+00:00",
+      "monotonic_s": 5887.359753,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:45:22.366793+00:00",
+      "monotonic_s": 5889.360072,
+      "kind": "command",
+      "value": "3"
+    },
+    {
+      "utc": "2026-12-17T12:45:22.368486+00:00",
+      "monotonic_s": 5889.361756,
+      "kind": "serial",
+      "line": "OUT3 (GPIO6) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:45:24.368329+00:00",
+      "monotonic_s": 5891.361605,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:45:26.368541+00:00",
+      "monotonic_s": 5893.361802,
+      "kind": "command",
+      "value": "4"
+    },
+    {
+      "utc": "2026-12-17T12:45:26.370095+00:00",
+      "monotonic_s": 5893.363357,
+      "kind": "serial",
+      "line": "OUT4 (GPIO7) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:45:28.370162+00:00",
+      "monotonic_s": 5895.363431,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:45:30.370427+00:00",
+      "monotonic_s": 5897.363699,
+      "kind": "command",
+      "value": "0"
+    },
+    {
+      "utc": "2026-12-17T12:45:30.372216+00:00",
+      "monotonic_s": 5897.365481,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    }
+  ],
+  "physical_observation": "User explicitly confirmed all four channel LEDs lit, each relay clicked in order, then all turned off. No loads connected. Contacts not measured.",
+  "final_state_requested": "all OFF",
+  "user_confirmed_led_click_all_four": true
+}

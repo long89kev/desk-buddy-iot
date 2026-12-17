@@ -6,7 +6,7 @@
 \toprule
 Layer & Responsibility & Implemented components\\
 \midrule
-Sensors / actuators & Acquire measurements and apply relay commands & DHT20 and CdS drivers; relay-node firmware; simulator\\
+Sensors / actuators & Acquire measurements and apply relay commands & DHT22 and CdS drivers; relay-node firmware; simulator\\
 Communication & Carry telemetry, commands and acknowledgements & USB Serial, ESP-NOW firmware, MQTT adapter\\
 Gateway & Validate data, manage state, store history and evaluate rules & Python core, HTTP server, SQLite\\
 AI & Infer detections and interpret their temporal sequence & HOG/SVM, webcam YuNet fallback, presence state machine\\
@@ -22,7 +22,7 @@ Application & Display monitoring, controls and event history & Local VI/EN dashb
 \node[box] (cloud) {CoreIOT\\Telemetry, RPC, alarms, Web notifications};
 \node[box,below=of cloud] (pc) {PC gateway\\Python, SQLite, HTTP dashboard};
 \node[box,left=8mm of pc,text width=3cm] (ai) {Local video / webcam\\OpenCV inference};
-\node[box,below=of pc] (yolo) {S3 sensor / USB bridge\\DHT20, relative light, USB bridge};
+\node[box,below=of pc] (yolo) {S3 sensor / USB bridge\\DHT22, relative light, USB bridge};
 \node[box,below=of yolo] (relay) {S3 relay node\\Four relay channels};
 \draw[flow,<->] (cloud)--node[right,font=\footnotesize]{MQTT} (pc);
 \draw[flow] (ai)--(pc);

@@ -27,7 +27,7 @@ Lecturer & Dr. Nguyễn Hòa Hưng\\
 Class / Group & \ClassCode{} / \GroupCode{}\\
 Repository & \url{https://github.com/long89kev/desk-buddy-iot}\\
 Demo & \pending{Demo video URL}\\
-Hardware baseline & Two YD-ESP32-S3 boards; DHT20 and CdS sensor/USB bridge, external 5 V four-channel relay module on GPIO4--7 (jumper H). Physical acceptance pending.\\
+Hardware baseline & Two YD-ESP32-S3 boards; DHT22 and CdS sensor/USB bridge, external 5 V four-channel relay module on GPIO4--7 (jumper H). Physical acceptance pending.\\
 \bottomrule
 \end{tabularx}
 
@@ -49,7 +49,7 @@ AI assistance has been used for programming support, documentation, report draft
 \clearpage
 \section*{Abstract}
 \addcontentsline{toc}{section}{Abstract}
-Desk Buddy is an Internet of Things prototype for monitoring a desk environment and controlling four relay channels through a local gateway and CoreIOT. A Python gateway combines telemetry storage, command acknowledgement, a bilingual dashboard, event recording and CPU-based person detection. The current embedded design uses two YD-ESP32-S3 boards connected through ESP-NOW: a sensor/USB bridge and a node controlling an external 5 V four-channel relay module. Sensor firmware supports DHT20 temperature and humidity measurements and a relative light signal from a CdS module. Firmware builds and host tests do not replace physical acceptance, which remains pending.
+Desk Buddy is an Internet of Things prototype for monitoring a desk environment and controlling four relay channels through a local gateway and CoreIOT. A Python gateway combines telemetry storage, command acknowledgement, a bilingual dashboard, event recording and CPU-based person detection. The current embedded design uses two YD-ESP32-S3 boards connected through ESP-NOW: a sensor/USB bridge and a node controlling an external 5 V four-channel relay module. Sensor firmware supports DHT22 temperature and humidity measurements and a relative light signal from a CdS module. Firmware builds and host tests do not replace physical acceptance, which remains pending.
 
 Software simulation, recorded-video inference and live cloud integration have been demonstrated within the limits of the recorded evidence. A 90-second diagnostic replay produced 180 fresh inference samples with recorded inference times of 12.21--25.79 ms. Eleven result fields matched a user-provided CoreIOT latest-telemetry snapshot. A separate simulated-temperature trial produced one user-confirmed DeskBuddy Web notification. These results establish functional integration for the tested sources. They do not establish physical relay operation, field detection accuracy, calibrated environmental measurements or energy savings. The report describes the implementation, identifies the evidence supporting each technology element and sets out the remaining hardware and evaluation work.
 \clearpage

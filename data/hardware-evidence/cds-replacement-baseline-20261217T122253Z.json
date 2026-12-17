@@ -1,0 +1,78 @@
+{
+  "condition": "User replaced light sensor; ambient baseline, illumination not otherwise confirmed",
+  "port": "/dev/ttyACM0",
+  "records": [
+    {
+      "utc": "2026-12-17T12:22:37.776166+00:00",
+      "line": "Wi-Fi STA MAC: 7C:E8:B1:B2:6C:CC"
+    },
+    {
+      "utc": "2026-12-17T12:22:37.780793+00:00",
+      "line": "DHT22 DATA=GPIO11, VCC=3V3, GND=GND; pull DATA up to 3V3 with 10k ohm if absent on module."
+    },
+    {
+      "utc": "2026-12-17T12:22:37.781156+00:00",
+      "line": "CdS AO=GPIO4, VCC=3V3, GND=GND."
+    },
+    {
+      "utc": "2026-12-17T12:22:37.781880+00:00",
+      "line": "DHT22 is NOT I2C. First read after 2 s, then every 2.5 s."
+    },
+    {
+      "utc": "2026-12-17T12:22:39.995160+00:00",
+      "line": "DHT22: 30.90 C, 54.80 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:22:42.495967+00:00",
+      "line": "DHT22: 30.80 C, 54.90 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:22:44.997440+00:00",
+      "line": "DHT22: 30.90 C, 55.30 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:22:47.498102+00:00",
+      "line": "DHT22: 30.90 C, 55.80 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:22:49.999337+00:00",
+      "line": "DHT22: 30.90 C, 56.40 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:22:52.500031+00:00",
+      "line": "DHT22: 30.90 C, 55.80 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    }
+  ],
+  "samples": [
+    {
+      "utc": "2026-12-17T12:22:39.995160+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T12:22:42.495967+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T12:22:44.997440+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T12:22:47.498102+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T12:22:49.999337+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T12:22:52.500031+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    }
+  ]
+}

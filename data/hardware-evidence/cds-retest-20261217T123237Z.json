@@ -1,0 +1,106 @@
+{
+  "condition": "User requested retest; current illumination and any wiring changes not specified",
+  "port": "/dev/ttyACM0",
+  "records": [
+    {
+      "utc": "2026-12-17T12:32:22.323625+00:00",
+      "line": "4: 1214 mV -> 63 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:22.324068+00:00",
+      "line": "DHT22: 31.20 C, 56.80 %RH | Light AO GPIO4: 1151 mV -> 65 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:22.324462+00:00",
+      "line": "DHT22: 31.20 C, 56.70 %RH | Light AO GPIO4: 1192 mV -> 64 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:22.721585+00:00",
+      "line": "DHT22: 31.20 C, 56.30 %RH | Light AO GPIO4: 1194 mV -> 64 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:25.222680+00:00",
+      "line": "DHT22: 31.20 C, 57.30 %RH | Light AO GPIO4: 1190 mV -> 64 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:27.723322+00:00",
+      "line": "DHT22: 31.20 C, 57.50 %RH | Light AO GPIO4: 1167 mV -> 65 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:30.224374+00:00",
+      "line": "DHT22: 31.20 C, 57.30 %RH | Light AO GPIO4: 1185 mV -> 64 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:32.725494+00:00",
+      "line": "DHT22: 31.30 C, 57.70 %RH | Light AO GPIO4: 1249 mV -> 62 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:35.226197+00:00",
+      "line": "DHT22: 31.20 C, 57.90 %RH | Light AO GPIO4: 1110 mV -> 66 % bright"
+    },
+    {
+      "utc": "2026-12-17T12:32:37.727201+00:00",
+      "line": "DHT22: 31.20 C, 57.40 %RH | Light AO GPIO4: 1048 mV -> 68 % bright"
+    }
+  ],
+  "samples": [
+    {
+      "utc": "2026-12-17T12:32:22.324068+00:00",
+      "mv": 1151,
+      "brightness_percent_rounded": 65
+    },
+    {
+      "utc": "2026-12-17T12:32:22.324462+00:00",
+      "mv": 1192,
+      "brightness_percent_rounded": 64
+    },
+    {
+      "utc": "2026-12-17T12:32:22.721585+00:00",
+      "mv": 1194,
+      "brightness_percent_rounded": 64
+    },
+    {
+      "utc": "2026-12-17T12:32:25.222680+00:00",
+      "mv": 1190,
+      "brightness_percent_rounded": 64
+    },
+    {
+      "utc": "2026-12-17T12:32:27.723322+00:00",
+      "mv": 1167,
+      "brightness_percent_rounded": 65
+    },
+    {
+      "utc": "2026-12-17T12:32:30.224374+00:00",
+      "mv": 1185,
+      "brightness_percent_rounded": 64
+    },
+    {
+      "utc": "2026-12-17T12:32:32.725494+00:00",
+      "mv": 1249,
+      "brightness_percent_rounded": 62
+    },
+    {
+      "utc": "2026-12-17T12:32:35.226197+00:00",
+      "mv": 1110,
+      "brightness_percent_rounded": 66
+    },
+    {
+      "utc": "2026-12-17T12:32:37.727201+00:00",
+      "mv": 1048,
+      "brightness_percent_rounded": 68
+    }
+  ],
+  "dht_read_failures": 0,
+  "summary": {
+    "count": 9,
+    "min_mv": 1048,
+    "max_mv": 1249,
+    "display_percent": [
+      62,
+      64,
+      65,
+      66,
+      68
+    ]
+  }
+}

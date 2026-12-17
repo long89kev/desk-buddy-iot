@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-12-17T13:38:55.031875+00:00",
+  "supply_user_reported": "12V DC 2A",
+  "loads": {
+    "1": {
+      "type": "bare LED with 2200ohm series resistor",
+      "functional_on_off_passed": true,
+      "evidence": "data/hardware-evidence/led-ch1-loaded-test-20261217T133036Z.json"
+    },
+    "2": {
+      "type": "12V 0.15A two-wire fan",
+      "functional_on_off_passed": true,
+      "external_flyback_diode_present": false,
+      "evidence": "data/hardware-evidence/fan-ch2-loaded-test-20261217T133742Z.json"
+    }
+  },
+  "final_relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "nodes_online_after": true,
+  "limits": "Short supervised functional and gateway-stop watchdog trials only. No measured current/voltage waveform, inrush, surge, supply droop or endurance; fan has no external suppression diode.",
+  "loaded_watchdog": {
+    "passed": true,
+    "gpio_off_after_gateway_stop_s": 4.602277,
+    "physical_observation_user_confirmed": true,
+    "restart_off_passed": true,
+    "evidence": "data/hardware-evidence/watchdog-loaded-ch1-ch2-20261217T134214Z.json"
+  },
+  "current_issue": {
+    "reported_utc": "2026-12-17T13:47:54.938826+00:00",
+    "description": "User reports LED no longer lights although relay still clicks, after prior successful functional and loaded watchdog trials",
+    "status": "Resolved by user report: LED working again after wiring correction",
+    "diagnostic_evidence": "data/hardware-evidence/led-dark-diagnostic-20261217T134644Z.json",
+    "resolved_utc": "2026-12-17T13:51:52.906545+00:00"
+  },
+  "overall_loaded_acceptance_status": "Functional trials and loaded watchdog recorded; subsequent LED wiring fault resolved by user report. Supply measurements/endurance/other link cases remain unverified."
+}

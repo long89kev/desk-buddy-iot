@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-17T14:37:31.650931+00:00",
+  "fix_commit": "b9c5f6f762b72eaf6b6f90a74fd7049028ec7b6c",
+  "previous_ci_run": 50075839929,
+  "previous_ci_failure": "Windows python-tests timed out after 180s at real Paho loopback; Ubuntu/AI/firmware passed",
+  "before_fix_reproduction": "Linux faulthandler: network thread on_publish/core.lock vs main thread Paho.publish/_out_message_mutex, stopped by diagnostic timeout",
+  "fix": "Queue PUBACKs to gateway worker; reset queue on reconnect",
+  "regression_old_implementation": "expected assertion failure: callback cannot finish while publish holds core.lock",
+  "regression_new_implementation": "passed",
+  "loopback_repetitions_passed": 25,
+  "full_python_tests": 73,
+  "project_checks": {
+    "checked_utc": "2026-12-17T14:36:02.432277+00:00",
+    "hardware_tested": false,
+    "cloud_live_tested": false,
+    "checks": [
+      {
+        "name": "python-tests",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 14.21,
+        "log": "output/checks/python-tests.log"
+      },
+      {
+        "name": "syntax-app",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.03,
+        "log": "output/checks/syntax-app.log"
+      },
+      {
+        "name": "syntax-desk-scene",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.03,
+        "log": "output/checks/syntax-desk-scene.log"
+      },
+      {
+        "name": "syntax-i18n",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.03,
+        "log": "output/checks/syntax-i18n.log"
+      },
+      {
+        "name": "test_ai_alert_package",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.03,
+        "log": "output/checks/test_ai_alert_package.log"
+      },
+      {
+        "name": "test_coreiot_package",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.03,
+        "log": "output/checks/test_coreiot_package.log"
+      },
+      {
+        "name": "test_dashboard_hardware",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.06,
+        "log": "output/checks/test_dashboard_hardware.log"
+      },
+      {
+        "name": "test_i18n",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 0.06,
+        "log": "output/checks/test_i18n.log"
+      },
+      {
+        "name": "firmware-host",
+        "status": "passed",
+        "exit_code": 0,
+        "seconds": 1.57,
+        "log": "output/checks/firmware-host.log"
+      }
+    ],
+    "status": "passed"
+  },
+  "live_hardware_gateway_restarted": false,
+  "new_fix_cloud_readback": false
+}

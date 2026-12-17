@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-17T12:47:24.405974+00:00",
+  "target": "s3_relay",
+  "board_mac": "14:63:93:24:28:80",
+  "upload_success": true,
+  "flash_hash_verified": true,
+  "binary_sha256": "a82563d8212a69a3642d91708870c1292d79a2d1eb1705705e57ac178f045d7f",
+  "config_local_present": true,
+  "radio_channel": 1,
+  "peer_mac": "7C:E8:B1:B2:6C:CC",
+  "upload_log": "data/hardware-evidence/relay-main-upload-20261217T124724Z.log",
+  "limits": "Pairing/link not yet verified; awaiting sensor firmware upload and simultaneous power."
+}

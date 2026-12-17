@@ -1,0 +1,138 @@
+{
+  "port": "/dev/ttyACM0",
+  "supply": "User confirmed VCC moved from 5V to 3V3, power cycled",
+  "records": [
+    {
+      "utc": "2026-12-17T11:07:24.354129+00:00",
+      "line": "Wi-Fi STA MAC: 7C:E8:B1:B2:6C:CC"
+    },
+    {
+      "utc": "2026-12-17T11:07:24.356433+00:00",
+      "line": "DHT22 DATA=GPIO11, VCC=3V3, GND=GND; pull DATA up to 3V3 with 10k ohm if absent on module."
+    },
+    {
+      "utc": "2026-12-17T11:07:24.356677+00:00",
+      "line": "CdS AO=GPIO4, VCC=3V3, GND=GND."
+    },
+    {
+      "utc": "2026-12-17T11:07:24.357076+00:00",
+      "line": "DHT22 is NOT I2C. First read after 2 s, then every 2.5 s."
+    },
+    {
+      "utc": "2026-12-17T11:07:24.357253+00:00",
+      "line": "Wi-Fi STA MAC: 7C:E8:B1:B2:6C:CC"
+    },
+    {
+      "utc": "2026-12-17T11:07:25.261383+00:00",
+      "line": "DHT22: 31.10 C, 56.70 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:27.762611+00:00",
+      "line": "DHT22: 31.10 C, 56.70 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:30.263539+00:00",
+      "line": "DHT22: 31.10 C, 56.50 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:32.764249+00:00",
+      "line": "DHT22: 31.20 C, 56.80 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:35.265261+00:00",
+      "line": "DHT22: 31.20 C, 56.80 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:37.766276+00:00",
+      "line": "DHT22: 31.10 C, 57.00 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:40.266800+00:00",
+      "line": "DHT22: 31.10 C, 57.00 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:42.768160+00:00",
+      "line": "DHT22: 31.10 C, 57.30 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:45.269156+00:00",
+      "line": "DHT22: 31.20 C, 57.40 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:47.770370+00:00",
+      "line": "DHT22: 31.10 C, 57.30 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:50.272090+00:00",
+      "line": "DHT22: 31.10 C, 57.30 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:07:52.772122+00:00",
+      "line": "DHT22: 31.10 C, 57.40 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    }
+  ],
+  "valid_samples": [
+    {
+      "utc": "2026-12-17T11:07:25.261383+00:00",
+      "temperature": 31.1,
+      "humidity": 56.7
+    },
+    {
+      "utc": "2026-12-17T11:07:27.762611+00:00",
+      "temperature": 31.1,
+      "humidity": 56.7
+    },
+    {
+      "utc": "2026-12-17T11:07:30.263539+00:00",
+      "temperature": 31.1,
+      "humidity": 56.5
+    },
+    {
+      "utc": "2026-12-17T11:07:32.764249+00:00",
+      "temperature": 31.2,
+      "humidity": 56.8
+    },
+    {
+      "utc": "2026-12-17T11:07:35.265261+00:00",
+      "temperature": 31.2,
+      "humidity": 56.8
+    },
+    {
+      "utc": "2026-12-17T11:07:37.766276+00:00",
+      "temperature": 31.1,
+      "humidity": 57.0
+    },
+    {
+      "utc": "2026-12-17T11:07:40.266800+00:00",
+      "temperature": 31.1,
+      "humidity": 57.0
+    },
+    {
+      "utc": "2026-12-17T11:07:42.768160+00:00",
+      "temperature": 31.1,
+      "humidity": 57.3
+    },
+    {
+      "utc": "2026-12-17T11:07:45.269156+00:00",
+      "temperature": 31.2,
+      "humidity": 57.4
+    },
+    {
+      "utc": "2026-12-17T11:07:47.770370+00:00",
+      "temperature": 31.1,
+      "humidity": 57.3
+    },
+    {
+      "utc": "2026-12-17T11:07:50.272090+00:00",
+      "temperature": 31.1,
+      "humidity": 57.3
+    },
+    {
+      "utc": "2026-12-17T11:07:52.772122+00:00",
+      "temperature": 31.1,
+      "humidity": 57.4
+    }
+  ],
+  "read_failures": 0,
+  "notes": "Physical DHT22 retest. CdS not validated. Board flashed previously with yolo_lab_sensors; debug upload attempt did not complete."
+}

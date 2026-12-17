@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-17T14:27:51.570754+00:00",
+  "firmware_builds": {
+    "yolo_uno": "passed",
+    "s3_relay": "passed",
+    "s3_lab_relays": "passed",
+    "yolo_uno_demo": "passed",
+    "yolo_lab_sensors": "passed"
+  },
+  "firmware_host": "passed: DHT22 three light modes, relay both polarities",
+  "python_tests": {
+    "serial": 15,
+    "gateway": 30,
+    "realtime_inspector": 5,
+    "status": "passed"
+  },
+  "node_checks": [
+    "CoreIOT package",
+    "hardware dashboard",
+    "i18n"
+  ],
+  "mqtt_loopback": "not rerun; previous timeout remains documented",
+  "git_diff_check": "passed",
+  "evidence_secret_scan": "passed; credential-shaped values absent; configurationVersion/ruleChainConnections are schema keys, not secrets",
+  "private_repository_verified": true,
+  "hardware_and_cloud_evidence": "Separate evidence files; not inferred from unit tests",
+  "ci_status": "not yet observed for upcoming commit"
+}
