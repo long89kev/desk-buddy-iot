@@ -1,5 +1,6 @@
 """Build a non-root AI alarm/email chain. No account access, credentials or email sending."""
 import json
+import copy
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -52,9 +53,22 @@ def build():
                         'ruleChainConnections':None}}
 
 
+def build_web():
+    """Alarm lifecycle for the existing Web notification rules, without SMTP."""
+    chain = copy.deepcopy(build())
+    chain['ruleChain']['name'] = 'Desk Buddy - Live AI absence (Web)'
+    chain['metadata']['nodes'] = chain['metadata']['nodes'][:5]
+    chain['metadata']['connections'] = [
+        edge for edge in chain['metadata']['connections']
+        if edge['fromIndex'] < 5 and edge['toIndex'] < 5
+    ]
+    return chain
+
+
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     (OUT/'desk_buddy_ai_absence_email_rule_chain.json').write_text(json.dumps(build(), ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    (OUT/'desk_buddy_ai_absence_web_rule_chain.json').write_text(json.dumps(build_web(), ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     (OUT/'ai_alert_manifest.json').write_text(json.dumps({
         'deployed':False, 'email_enabled':False, 'delivery_verified':False,
         'alarm':'DeskBuddy No Person Detected', 'originator':'DeskBuddy Gateway (Device API telemetry)',
