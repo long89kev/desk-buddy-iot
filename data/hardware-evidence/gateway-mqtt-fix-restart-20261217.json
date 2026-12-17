@@ -1,0 +1,304 @@
+{
+  "restart_requested_at": "2026-12-17T15:05:57.322643+00:00",
+  "commit": "4339a53b1576f2c0392190cbf6f96ec53dc60f37",
+  "mqtt_source_sha256": "f3afde527abb69d5165aa8ef1162d6f915a85610f2080f4824f37b3a32d3b59f",
+  "old_pid": 210157,
+  "old_started": 1797514947.719695,
+  "before": {
+    "mode": "hardware",
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797519956.4478717,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797519956.447834,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 30.9,
+      "humidity": 53.2,
+      "light": 69
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "cloud": {
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797519955.4348223,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797519955.4880447,
+      "last_gateway_ack": 1797519947.770051,
+      "last_telemetry_ack": 1797519955.4880447,
+      "gateway_last_publish": 1797519947.7174997,
+      "ack_count": 2472
+    }
+  },
+  "ci": {
+    "run_id": 50077927938,
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": {
+      "software (ubuntu-latest)": "success",
+      "software (windows-latest)": "success",
+      "ai": "success",
+      "firmware": "success"
+    }
+  },
+  "credential_storage": "Existing credential reused through UI; not included in evidence or process arguments",
+  "new_pid": 323003,
+  "new_started": 1797519957.511959,
+  "after_restart": {
+    "mode": "hardware",
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": false,
+        "enabled": true,
+        "last_seen": null,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": false,
+        "enabled": true,
+        "last_seen": null,
+        "simulated": false
+      }
+    ],
+    "sensors": {},
+    "relays": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    }
+  },
+  "restart_completed_at": "2026-12-17T15:05:57.529861+00:00",
+  "reconnected": {
+    "mode": "hardware",
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797520059.4969773,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797520059.4969594,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 31,
+      "humidity": 54.3,
+      "light": 65
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "cloud": {
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797520059.7010796,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797520059.9033875,
+      "last_gateway_ack": 1797520057.8773282,
+      "last_telemetry_ack": 1797520059.9033875,
+      "gateway_last_publish": 1797520057.6699092,
+      "ack_count": 57
+    }
+  },
+  "reconnect_checked_at": "2026-12-17T15:07:40.215017+00:00",
+  "recent_cloud_commands": [
+    {
+      "id": "549a4d7e-8185-424e-b6da-2443f189c446",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 2,
+        "value": false
+      },
+      "status": "acknowledged",
+      "created": 1797520045.30091,
+      "updated": 1797520045.6749976,
+      "source": "coreiot",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": 11
+    },
+    {
+      "id": "c2b4f946-1269-449a-a321-a16d812ecae9",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 1,
+        "value": false
+      },
+      "status": "acknowledged",
+      "created": 1797520043.2924535,
+      "updated": 1797520043.6346679,
+      "source": "coreiot",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": 10
+    }
+  ],
+  "cloud_ui_readback": {
+    "gateway": {
+      "updated_local": "2026-12-17 22:06:46",
+      "uptime_s": 49,
+      "connected_devices": 2,
+      "gateway_online": true,
+      "simulated": false
+    },
+    "desk_main": {
+      "updated_local": "2026-12-17 22:07:07",
+      "temperature": 30.9,
+      "humidity": 54.5,
+      "light": 65,
+      "simulated": false
+    },
+    "dashboard": "Real provenance, both nodes online, all reported relays TẮT; OFF1/OFF2 sent from cloud after restart"
+  },
+  "ack_observations": [
+    {
+      "observed_at": "2026-12-17T15:07:40.215038+00:00",
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797520059.7010796,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797520059.9033875,
+      "last_gateway_ack": 1797520057.8773282,
+      "last_telemetry_ack": 1797520059.9033875,
+      "gateway_last_publish": 1797520057.6699092,
+      "ack_count": 57
+    },
+    {
+      "observed_at": "2026-12-17T15:07:50.218688+00:00",
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797520069.8586342,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797520070.0625958,
+      "last_gateway_ack": 1797520068.0321844,
+      "last_telemetry_ack": 1797520070.0625958,
+      "gateway_last_publish": 1797520067.828555,
+      "ack_count": 63
+    },
+    {
+      "observed_at": "2026-12-17T15:08:00.223152+00:00",
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797520080.0253696,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797520078.2031767,
+      "last_gateway_ack": 1797520078.2031748,
+      "last_telemetry_ack": 1797520078.2031767,
+      "gateway_last_publish": 1797520078.0020378,
+      "ack_count": 68
+    },
+    {
+      "observed_at": "2026-12-17T15:08:10.229486+00:00",
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797520090.1783078,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797520088.3565762,
+      "last_gateway_ack": 1797520088.3565745,
+      "last_telemetry_ack": 1797520088.3565762,
+      "gateway_last_publish": 1797520088.1549888,
+      "ack_count": 74
+    }
+  ],
+  "post_restart_verification": "passed: real cloud readback and repeated gateway/child PUBACK progression",
+  "final": {
+    "mode": "hardware",
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797520089.5690653,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797520089.5690541,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 31.1,
+      "humidity": 53.5,
+      "light": 65
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "cloud": {
+      "status": "connected",
+      "message": "MQTT đã kết nối",
+      "last_publish": 1797520090.1783078,
+      "host": "app.coreiot.io",
+      "port": 8883,
+      "tls": true,
+      "last_broker_ack": 1797520088.3565762,
+      "last_gateway_ack": 1797520088.3565745,
+      "last_telemetry_ack": 1797520088.3565762,
+      "gateway_last_publish": 1797520088.1549888,
+      "ack_count": 74
+    }
+  },
+  "completed_at": "2026-12-17T15:08:10.230143+00:00",
+  "cloud_rpc_off_channels_verified": [
+    1,
+    2
+  ]
+}

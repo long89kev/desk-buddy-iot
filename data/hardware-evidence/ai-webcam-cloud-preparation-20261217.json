@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-12-17T15:30:51.057225+00:00",
+  "ai": {
+    "status": "running",
+    "source": "camera",
+    "replay": false,
+    "model": "opencv-hog-svm+yunet-2023mar",
+    "session": "511b3e89-f98a-43f8-a49c-87b0cdc1d3fc",
+    "presence": null,
+    "count": 1,
+    "svm_score": null,
+    "inference_ms": 70.52,
+    "last_seen": 1797521450.643307,
+    "frame": 27435,
+    "absence_s": 0,
+    "away": false,
+    "error": null,
+    "policy": {
+      "confirm_samples": 3,
+      "away_after_s": 10,
+      "auto_off": false
+    },
+    "telemetry": {
+      "ai_online": true,
+      "ai_status": "running",
+      "ai_model": "opencv-hog-svm+yunet-2023mar",
+      "ai_replay": false,
+      "ai_simulated": false,
+      "ai_source": "camera",
+      "ai_away_threshold_s": 10,
+      "ai_frame_ts_ms": 1797521450643,
+      "ai_count": 1,
+      "ai_inference_ms": 70.52
+    }
+  },
+  "cloud": {
+    "status": "connected",
+    "message": "MQTT đã kết nối",
+    "last_publish": 1797521451.0052547,
+    "host": "app.coreiot.io",
+    "port": 8883,
+    "tls": true,
+    "last_broker_ack": 1797521451.0049355,
+    "last_gateway_ack": 1797521451.0049355,
+    "last_telemetry_ack": 1797521449.1785755,
+    "gateway_last_publish": 1797521450.8035927,
+    "ack_count": 1341
+  },
+  "relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "user_camera_ready": true,
+  "user_approved_chain_upload_and_root_branch": true,
+  "chain_created": {
+    "name": "Desk Buddy - Live AI absence (Web)",
+    "id": "3c4ed3a0-fa2c-11f1-a16f-f7ceb5b36005",
+    "root": false,
+    "nodes": 5
+  },
+  "root_branch_status": "AI rule-chain call node added in Root editor; connection from Save Timeseries not yet verified or saved. Last screenshots showed no AI edge.",
+  "root_backup": "~/Downloads/root_rule_chain (1).json",
+  "notification_rule_readback": {
+    "name": "New alarm",
+    "enabled": true,
+    "type_filter": "Any type",
+    "severity_filter": "Any severity",
+    "event": "Alarm created",
+    "recipient": "Tenant administrators"
+  },
+  "browser_blocker": "Local browser access unavailable for this chat; handles lost; takeover call could not execute.",
+  "absence_cycle_tested": false,
+  "no_images_saved": true
+}

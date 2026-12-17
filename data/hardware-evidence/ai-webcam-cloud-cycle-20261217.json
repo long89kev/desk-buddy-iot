@@ -1,0 +1,119 @@
+{
+  "started_at": "2026-12-17T15:39:08.285487+00:00",
+  "root_branch_verified": true,
+  "existing_root_edges_preserved": true,
+  "root_added_node": {
+    "type": "org.thingsboard.rule.engine.flow.TbRuleChainInputNode",
+    "name": "Desk Buddy live AI absence",
+    "debugSettings": null,
+    "singletonMode": false,
+    "queueName": null,
+    "configurationVersion": 1,
+    "configuration": {
+      "forwardMsgToDefaultRuleChain": false,
+      "ruleChainId": "3c4ed3a0-fa2c-11f1-a16f-f7ceb5b36005"
+    },
+    "additionalInfo": {
+      "description": "",
+      "layoutX": 1256,
+      "layoutY": 390
+    }
+  },
+  "baseline_ai": {
+    "status": "running",
+    "source": "camera",
+    "replay": false,
+    "model": "opencv-hog-svm+yunet-2023mar",
+    "session": "511b3e89-f98a-43f8-a49c-87b0cdc1d3fc",
+    "presence": true,
+    "count": 1,
+    "svm_score": null,
+    "inference_ms": 70.28,
+    "last_seen": 1797521947.9365203,
+    "frame": 40120,
+    "absence_s": 0,
+    "away": false,
+    "error": null,
+    "policy": {
+      "confirm_samples": 3,
+      "away_after_s": 10,
+      "auto_off": false
+    },
+    "telemetry": {
+      "ai_online": true,
+      "ai_status": "running",
+      "ai_model": "opencv-hog-svm+yunet-2023mar",
+      "ai_replay": false,
+      "ai_simulated": false,
+      "ai_source": "camera",
+      "ai_away_threshold_s": 10,
+      "ai_frame_ts_ms": 1797521947936,
+      "ai_count": 1,
+      "ai_inference_ms": 70.28,
+      "ai_presence": true,
+      "ai_absence_s": 0,
+      "ai_away": false
+    }
+  },
+  "baseline_cloud": {
+    "status": "connected",
+    "message": "MQTT đã kết nối",
+    "last_publish": 1797521947.014012,
+    "host": "app.coreiot.io",
+    "port": 8883,
+    "tls": true,
+    "last_broker_ack": 1797521947.2170331,
+    "last_gateway_ack": 1797521947.013224,
+    "last_telemetry_ack": 1797521947.2170331,
+    "gateway_last_publish": 1797521946.8092766,
+    "ack_count": 1850
+  },
+  "baseline_relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "baseline_inbox_unread_count": 8,
+  "test_status": "passed: person -> away >=10s -> alarm+inbox -> person back -> auto clear+inbox",
+  "images_saved": false,
+  "cloud_result": {
+    "verified_at": "2026-12-17T15:47:00+00:00",
+    "verified_via": "CoreIOT REST read (alarms, notifications) from logged-in UI session",
+    "alarm": {
+      "type": "DeskBuddy No Person Detected",
+      "originator": "DeskBuddy Gateway",
+      "severity": "WARNING",
+      "created_local": "2026-12-17 22:40:01 +07",
+      "cleared_local": "2026-12-17 22:40:13 +07",
+      "status": "CLEARED_UNACK",
+      "details": {
+        "absence_s": 16,
+        "threshold_s": 10,
+        "clearedBy": "confirmed person detection",
+        "model": "opencv-hog-svm+yunet-2023mar",
+        "replay": false,
+        "frame_ts_ms": 1797522005118
+      }
+    },
+    "inbox": [
+      {
+        "at_local": "22:40:01",
+        "subject": "New alarm 'DeskBuddy No Person Detected'",
+        "status": "SENT"
+      },
+      {
+        "at_local": "22:40:13",
+        "subject": "Alarm 'DeskBuddy No Person Detected' - cleared",
+        "status": "SENT"
+      }
+    ],
+    "local_ai_sample_away": {
+      "observed_at": "2026-12-17T15:39:59Z",
+      "absence_s": 10.3,
+      "away": true
+    },
+    "relays_during_test": "all OFF, auto_off=false",
+    "manual_clear": false
+  }
+}
