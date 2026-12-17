@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-17T13:33:31.869738+00:00",
+  "request": "User asks to briefly test 12V 0.15A two-wire fan without external diode",
+  "supply": "12V 2A",
+  "wiring_proposed": "COM2-NO2, independent 12V load loop",
+  "relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "on_command_sent": false,
+  "limits": "Fan model/internal suppression unknown; short functional trial only, not long-term reliability acceptance."
+}

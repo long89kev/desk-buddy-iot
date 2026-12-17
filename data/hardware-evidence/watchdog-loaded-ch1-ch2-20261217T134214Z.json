@@ -1,0 +1,8044 @@
+{
+  "started_utc": "2026-12-17T13:42:14.735197+00:00",
+  "method": "LED ch1 and fan ch2 ON with ACK, stop gateway, read-only USB observer captures relay heartbeats without pings, restart gateway",
+  "user_confirmed": "Both loads wired and previously functional; all supplies maintained, ready to observe",
+  "external_fan_diode_present": false,
+  "commands": [
+    {
+      "kind": "test",
+      "id": "effabf2f-e3a4-4687-837d-01359fadfc08",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 1,
+        "value": true
+      },
+      "status": "acknowledged",
+      "created": 1797514934.7642417,
+      "updated": 1797514935.1650677,
+      "source": "dashboard",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": null
+    },
+    {
+      "kind": "test",
+      "id": "d71d153a-2b93-49a2-9f51-f8f4987bc1a9",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 2,
+        "value": true
+      },
+      "status": "acknowledged",
+      "created": 1797514935.180038,
+      "updated": 1797514935.5730119,
+      "source": "dashboard",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": null
+    }
+  ],
+  "records": [
+    {
+      "utc": "2026-12-17T13:42:15.178217+00:00",
+      "elapsed_s": 0.443036,
+      "kind": "command",
+      "channel": 1,
+      "value": true,
+      "status": "acknowledged",
+      "id": "effabf2f-e3a4-4687-837d-01359fadfc08"
+    },
+    {
+      "utc": "2026-12-17T13:42:15.590296+00:00",
+      "elapsed_s": 0.855118,
+      "kind": "command",
+      "channel": 2,
+      "value": true,
+      "status": "acknowledged",
+      "id": "d71d153a-2b93-49a2-9f51-f8f4987bc1a9"
+    },
+    {
+      "utc": "2026-12-17T13:42:17.597441+00:00",
+      "elapsed_s": 2.862242,
+      "kind": "gateway_sigint",
+      "pid": 143300
+    },
+    {
+      "utc": "2026-12-17T13:42:18.089263+00:00",
+      "elapsed_s": 3.354075,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 0.491844,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:18.206393+00:00",
+      "elapsed_s": 3.471209,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 0.608971,
+      "frame": {
+        "v": 1,
+        "type": "telemetry",
+        "device": "desk-main",
+        "simulated": false,
+        "values": {
+          "temperature": 31.5,
+          "humidity": 54.6,
+          "light": 69
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:18.424576+00:00",
+      "elapsed_s": 3.689393,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 0.827155,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": true,
+          "2": true,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:19.090318+00:00",
+      "elapsed_s": 4.355139,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 1.492894,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:19.426617+00:00",
+      "elapsed_s": 4.691439,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 1.829193,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": true,
+          "2": true,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:20.090333+00:00",
+      "elapsed_s": 5.355149,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 2.492911,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:20.426647+00:00",
+      "elapsed_s": 5.691465,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 2.829225,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": true,
+          "2": true,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:20.707362+00:00",
+      "elapsed_s": 5.972178,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 3.109942,
+      "frame": {
+        "v": 1,
+        "type": "telemetry",
+        "device": "desk-main",
+        "simulated": false,
+        "values": {
+          "temperature": 31.5,
+          "humidity": 53.7,
+          "light": 66
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:21.091440+00:00",
+      "elapsed_s": 6.356257,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 3.494017,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:21.427533+00:00",
+      "elapsed_s": 6.692346,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 3.830113,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": true,
+          "2": true,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:22.091331+00:00",
+      "elapsed_s": 7.356146,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 4.493908,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:22.199700+00:00",
+      "elapsed_s": 7.464518,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 4.602277,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:22.427493+00:00",
+      "elapsed_s": 7.692312,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 4.830071,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:23.091338+00:00",
+      "elapsed_s": 8.356152,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 5.493918,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:23.208376+00:00",
+      "elapsed_s": 8.473184,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 5.61096,
+      "frame": {
+        "v": 1,
+        "type": "telemetry",
+        "device": "desk-main",
+        "simulated": false,
+        "values": {
+          "temperature": 31.5,
+          "humidity": 53.9,
+          "light": 64
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:23.428485+00:00",
+      "elapsed_s": 8.693295,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 5.831068,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:24.092200+00:00",
+      "elapsed_s": 9.357021,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 6.494781,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:24.430920+00:00",
+      "elapsed_s": 9.695746,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 6.833494,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:25.092500+00:00",
+      "elapsed_s": 10.357319,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 7.495075,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:25.430963+00:00",
+      "elapsed_s": 10.695783,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 7.833536,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:25.709253+00:00",
+      "elapsed_s": 10.974069,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 8.111832,
+      "frame": {
+        "v": 1,
+        "type": "telemetry",
+        "device": "desk-main",
+        "simulated": false,
+        "values": {
+          "temperature": 31.5,
+          "humidity": 53.8,
+          "light": 69
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:26.093369+00:00",
+      "elapsed_s": 11.358189,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 8.495942,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:26.431615+00:00",
+      "elapsed_s": 11.69643,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 8.834193,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:27.093367+00:00",
+      "elapsed_s": 12.35819,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 9.495941,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "desk-main",
+        "simulated": false,
+        "mac": "7C:E8:B1:B2:6C:CC",
+        "radio_ready": true
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:27.435428+00:00",
+      "elapsed_s": 12.700235,
+      "kind": "serial_frame",
+      "since_gateway_stop_s": 9.838012,
+      "frame": {
+        "v": 1,
+        "type": "heartbeat",
+        "device": "relay-s3",
+        "simulated": false,
+        "mac": "14:63:93:24:28:80",
+        "state": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false
+        }
+      }
+    },
+    {
+      "utc": "2026-12-17T13:42:27.640393+00:00",
+      "elapsed_s": 12.905216,
+      "kind": "gateway_restarted",
+      "pid": 210157
+    }
+  ],
+  "physical_observation": "User confirmed LED turned off after about 5 seconds and fan slowed then stopped, supplies stayed on, and neither load turned back on after gateway restart.",
+  "limits": "One supervised loaded watchdog cycle. Timing from gateway SIGINT; firmware GPIO heartbeat, not direct contact/voltage waveform or blade-stop measurement.",
+  "before": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797514934.7608025,
+    "started": 1797512019.50409,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514934.1622462,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514934.5633473,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 31.5,
+      "humidity": 54.3,
+      "light": 69
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797514485.5553596,
+        "temperature": 31.2,
+        "humidity": 57.6,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514488.1665268,
+        "temperature": 31.2,
+        "humidity": 58.1,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514490.5772214,
+        "temperature": 31.2,
+        "humidity": 58.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514493.1886866,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514495.5999038,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514498.2106419,
+        "temperature": 31.2,
+        "humidity": 59.8,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514500.6216278,
+        "temperature": 31.2,
+        "humidity": 59.4,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514503.232893,
+        "temperature": 31.3,
+        "humidity": 60.4,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514505.6434648,
+        "temperature": 31.3,
+        "humidity": 60.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514508.0541553,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514510.6652782,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514513.076091,
+        "temperature": 31.3,
+        "humidity": 58.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514515.6874545,
+        "temperature": 31.3,
+        "humidity": 56.4,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514518.0983741,
+        "temperature": 31.3,
+        "humidity": 56,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514520.709756,
+        "temperature": 31.3,
+        "humidity": 57.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514523.1204658,
+        "temperature": 31.3,
+        "humidity": 58.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514525.7315314,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514528.1428008,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514530.5535078,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514533.1648698,
+        "temperature": 31.3,
+        "humidity": 56.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514535.5755804,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514538.1862504,
+        "temperature": 31.3,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514540.5967042,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514543.2087073,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514545.619987,
+        "temperature": 31.3,
+        "humidity": 54.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514548.2308297,
+        "temperature": 31.2,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514550.641679,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514553.2532496,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514555.6640983,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514558.0748758,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514560.6862051,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514563.0965269,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514565.7074225,
+        "temperature": 31.3,
+        "humidity": 57.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514568.118324,
+        "temperature": 31.3,
+        "humidity": 58.3,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514570.7292507,
+        "temperature": 31.3,
+        "humidity": 58,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514573.139777,
+        "temperature": 31.2,
+        "humidity": 58.3,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514575.751585,
+        "temperature": 31.3,
+        "humidity": 58.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514578.1626265,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514580.5730467,
+        "temperature": 31.3,
+        "humidity": 60.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514583.1845222,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514585.5952103,
+        "temperature": 31.3,
+        "humidity": 62.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514588.2068222,
+        "temperature": 31.3,
+        "humidity": 63.3,
+        "light": 52,
+        "simulated": false
+      },
+      {
+        "ts": 1797514590.614246,
+        "temperature": 31.3,
+        "humidity": 63.9,
+        "light": 53,
+        "simulated": false
+      },
+      {
+        "ts": 1797514593.2256553,
+        "temperature": 31.3,
+        "humidity": 63.5,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514595.6364975,
+        "temperature": 31.3,
+        "humidity": 63.2,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514598.2559373,
+        "temperature": 31.3,
+        "humidity": 62.1,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514600.6664293,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 45,
+        "simulated": false
+      },
+      {
+        "ts": 1797514603.0774014,
+        "temperature": 31.3,
+        "humidity": 61.4,
+        "light": 42,
+        "simulated": false
+      },
+      {
+        "ts": 1797514605.6888692,
+        "temperature": 31.3,
+        "humidity": 62.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514608.100087,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 29,
+        "simulated": false
+      },
+      {
+        "ts": 1797514610.7112074,
+        "temperature": 31.3,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514613.1257496,
+        "temperature": 31.4,
+        "humidity": 60.4,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514615.7367296,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514618.1473813,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514620.7581532,
+        "temperature": 31.4,
+        "humidity": 58,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514623.1697927,
+        "temperature": 31.4,
+        "humidity": 58.5,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514625.7806063,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514628.1911342,
+        "temperature": 31.4,
+        "humidity": 58.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514630.6015935,
+        "temperature": 31.4,
+        "humidity": 58.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514633.2123184,
+        "temperature": 31.4,
+        "humidity": 57.9,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514635.6234553,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514638.2356467,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514640.6472285,
+        "temperature": 31.4,
+        "humidity": 58.6,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514643.258595,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514645.669257,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514648.281042,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514650.6880434,
+        "temperature": 31.4,
+        "humidity": 57.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514653.0983715,
+        "temperature": 31.4,
+        "humidity": 56.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514655.7059472,
+        "temperature": 31.4,
+        "humidity": 55.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514658.116621,
+        "temperature": 31.4,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514660.7285063,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514663.1463697,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514665.753594,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514668.1648762,
+        "temperature": 31.4,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514670.7758188,
+        "temperature": 31.4,
+        "humidity": 53.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514673.1941926,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514675.6043122,
+        "temperature": 31.4,
+        "humidity": 53.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514678.2151744,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514680.626535,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514683.2379692,
+        "temperature": 31.4,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514685.6491213,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514688.2612,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514690.6716812,
+        "temperature": 31.4,
+        "humidity": 54.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514693.2829616,
+        "temperature": 31.3,
+        "humidity": 54.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514695.6946867,
+        "temperature": 31.4,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514698.3072417,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514700.714481,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514703.12964,
+        "temperature": 31.4,
+        "humidity": 54.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514705.7406461,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514708.1516378,
+        "temperature": 31.4,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514710.7621865,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514713.173312,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514715.7845812,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514718.1952312,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514720.8069637,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514723.2170496,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514725.6280801,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514728.2391052,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514730.6502364,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514733.261629,
+        "temperature": 31.3,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514735.6720603,
+        "temperature": 31.3,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514738.2817004,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514740.69331,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514743.3038754,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514745.7112806,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514748.3235083,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514750.7347186,
+        "temperature": 31.3,
+        "humidity": 54.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514753.1453989,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514755.7566252,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514758.167136,
+        "temperature": 31.2,
+        "humidity": 56.6,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514760.7784948,
+        "temperature": 31.3,
+        "humidity": 56.8,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514763.1889389,
+        "temperature": 31.3,
+        "humidity": 57.6,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514765.80041,
+        "temperature": 31.2,
+        "humidity": 57.7,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514768.2115119,
+        "temperature": 31.2,
+        "humidity": 57.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514770.823074,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514773.2300909,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514775.8374517,
+        "temperature": 31.3,
+        "humidity": 57.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514778.2485669,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514780.6597142,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514783.2719443,
+        "temperature": 31.2,
+        "humidity": 57.2,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514785.6832454,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514788.2949998,
+        "temperature": 31.2,
+        "humidity": 59.6,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514790.705542,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514793.317024,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514795.7308638,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514798.341835,
+        "temperature": 31.3,
+        "humidity": 57.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514800.7490902,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514803.1599934,
+        "temperature": 31.3,
+        "humidity": 56.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514805.7712238,
+        "temperature": 31.3,
+        "humidity": 55.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514808.1820512,
+        "temperature": 31.3,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514810.7934551,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514813.2042143,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514815.8155284,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514818.2263823,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514820.8380492,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514823.2490911,
+        "temperature": 31.3,
+        "humidity": 56.7,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514825.8607454,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514828.2717435,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514830.6826427,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514833.2942662,
+        "temperature": 31.3,
+        "humidity": 62.4,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514835.7053437,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514838.317003,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514840.7301385,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514843.342656,
+        "temperature": 31.4,
+        "humidity": 62.3,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514845.7537448,
+        "temperature": 31.4,
+        "humidity": 60.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514848.3654978,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514850.7760608,
+        "temperature": 31.4,
+        "humidity": 58.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514853.1889,
+        "temperature": 31.4,
+        "humidity": 57.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514855.8000686,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514858.2113867,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514860.8229039,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514863.2339954,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514865.8445694,
+        "temperature": 31.4,
+        "humidity": 63.1,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514868.2561314,
+        "temperature": 31.4,
+        "humidity": 61.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514870.8669305,
+        "temperature": 31.4,
+        "humidity": 60.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514873.2782648,
+        "temperature": 31.4,
+        "humidity": 60,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514875.6895525,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514878.3018994,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514880.7128198,
+        "temperature": 31.5,
+        "humidity": 59.7,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514883.3286922,
+        "temperature": 31.5,
+        "humidity": 61.3,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514885.7389956,
+        "temperature": 31.5,
+        "humidity": 61.5,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514888.3542526,
+        "temperature": 31.5,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514890.7655103,
+        "temperature": 31.5,
+        "humidity": 60,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514893.3767204,
+        "temperature": 31.5,
+        "humidity": 60.4,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514895.7842398,
+        "temperature": 31.4,
+        "humidity": 60.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514898.1953704,
+        "temperature": 31.5,
+        "humidity": 59.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514900.80682,
+        "temperature": 31.5,
+        "humidity": 59.4,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514903.218361,
+        "temperature": 31.5,
+        "humidity": 58.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514905.8293965,
+        "temperature": 31.5,
+        "humidity": 57.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514908.2412071,
+        "temperature": 31.5,
+        "humidity": 57.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514910.852985,
+        "temperature": 31.5,
+        "humidity": 56.3,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514913.2602103,
+        "temperature": 31.5,
+        "humidity": 55.9,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514915.871555,
+        "temperature": 31.5,
+        "humidity": 55.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514918.282994,
+        "temperature": 31.5,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514920.8944156,
+        "temperature": 31.5,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514923.305991,
+        "temperature": 31.5,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514925.716849,
+        "temperature": 31.5,
+        "humidity": 53.7,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514928.3331785,
+        "temperature": 31.5,
+        "humidity": 53.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514930.7438395,
+        "temperature": 31.5,
+        "humidity": 54.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514933.3549616,
+        "temperature": 31.5,
+        "humidity": 54.3,
+        "light": 69,
+        "simulated": false
+      }
+    ],
+    "commands": [
+      {
+        "id": "63cfe3d1-5131-4f4f-9aad-d7193907e6b6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514671.1972198,
+        "updated": 1797514671.5849736,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "64879925-7ae9-4cc7-befe-52bf2050687c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514662.8863075,
+        "updated": 1797514663.1409783,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e426c95a-e8f5-4636-be65-0403cdd9aaa1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514373.9428544,
+        "updated": 1797514374.2606654,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "2c0dcd40-e6af-4b20-8f66-31a8b4bdbfc5",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514372.193313,
+        "updated": 1797514372.4490626,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7e0c604a-7b6a-42c2-94fc-e7518f6bc8f8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514371.1735704,
+        "updated": 1797514371.4406579,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "84c02618-8467-4f11-9a07-233324682209",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514368.5931125,
+        "updated": 1797514368.8275356,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3d7792c1-30e3-47a4-93d5-16332f875137",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514244.8715465,
+        "updated": 1797514245.2581007,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "67e33cd4-9c90-4b73-9489-db6bd93e10fc",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514236.0468497,
+        "updated": 1797514236.8199093,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8433bea2-dd9d-4f0a-83fc-b80d4d5e5169",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512512.369098,
+        "updated": 1797512512.7608254,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "16ee59eb-7ced-4cdd-b66f-d5c48696651a",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512504.0560007,
+        "updated": 1797512504.3152761,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "1a756983-9d5c-4e24-bc3c-d349eb42e4a1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512449.069487,
+        "updated": 1797512449.4462292,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "19f7fd0f-4313-4063-af83-20a85988e2f2",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512440.7570422,
+        "updated": 1797512440.999477,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "9ae622c3-7c60-4865-a511-4be54488e888",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512393.2282271,
+        "updated": 1797512393.5953891,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e80339c1-f278-4c11-9f34-b680725ed645",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512384.8122735,
+        "updated": 1797512385.1616604,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "c411fb22-5ace-4422-85a8-35693b1e770d",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512346.3710551,
+        "updated": 1797512346.5947175,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b2ab38d0-9650-4709-8826-b471055160e0",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512337.957954,
+        "updated": 1797512338.3525395,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "5986c7fe-cb60-4b0f-a19e-04dd6153efac",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512260.5563428,
+        "updated": 1797512260.7889686,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "cd5cd850-b0d3-43ec-b653-95261fed1a6c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512252.2416742,
+        "updated": 1797512252.5468926,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "edb00412-b0b0-4de1-890a-513eb07e5b37",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512007.9581308,
+        "updated": 1797512008.3155434,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3a6d5401-3fea-416b-b5cc-941b4e613b06",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511916.1741807,
+        "updated": 1797511916.5225532,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8b4f34e9-0633-4d04-8aa2-1c80df0d45c6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511913.994359,
+        "updated": 1797511914.3060923,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "89111ad2-0258-4908-bcd3-70374adfd635",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511911.9873302,
+        "updated": 1797511912.29063,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "48dc7c93-b507-4c65-b9a3-fc63e148f4c8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511910.333006,
+        "updated": 1797511910.674135,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "926d7fc9-0fd8-428f-b8fc-924d190f05f9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511907.90615,
+        "updated": 1797511908.2570038,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7f4032cb-8e2d-435e-b5f2-1fee8990f4d4",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511905.9958806,
+        "updated": 1797511906.2466109,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b07d6448-f96b-46ce-ba12-1c7f60efeba1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511904.5511773,
+        "updated": 1797511904.8394246,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "332e73ea-f462-4c4c-aaeb-f2da43c70ee9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511902.6490595,
+        "updated": 1797511903.0275848,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "0eded096-8ee1-4f46-a137-0d5ba75bb1ef",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511897.861081,
+        "updated": 1797511898.2020516,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "a1967e2a-1aa8-4fb3-92b9-7b5dc0ff8973",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511896.1231942,
+        "updated": 1797511896.3919544,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "9b43c62d-48fc-4b09-b459-9cf2d09ca9ce",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511713.0449529,
+        "updated": 1797511713.3881795,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      }
+    ],
+    "events": [
+      {
+        "id": 4,
+        "ts": 1797512021.123415,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 3,
+        "ts": 1797512019.5041587,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      },
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 0
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 2,
+        "ts": 1797512021.1233354,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.9,
+          "simulated": false
+        }
+      },
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "both_on_state": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797514935.592393,
+    "started": 1797512019.50409,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514935.1713398,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514935.5784478,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 31.5,
+      "humidity": 54.3,
+      "light": 69
+    },
+    "relays": {
+      "1": true,
+      "2": true,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797514485.5553596,
+        "temperature": 31.2,
+        "humidity": 57.6,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514488.1665268,
+        "temperature": 31.2,
+        "humidity": 58.1,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514490.5772214,
+        "temperature": 31.2,
+        "humidity": 58.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514493.1886866,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514495.5999038,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514498.2106419,
+        "temperature": 31.2,
+        "humidity": 59.8,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514500.6216278,
+        "temperature": 31.2,
+        "humidity": 59.4,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514503.232893,
+        "temperature": 31.3,
+        "humidity": 60.4,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514505.6434648,
+        "temperature": 31.3,
+        "humidity": 60.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514508.0541553,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514510.6652782,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514513.076091,
+        "temperature": 31.3,
+        "humidity": 58.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514515.6874545,
+        "temperature": 31.3,
+        "humidity": 56.4,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514518.0983741,
+        "temperature": 31.3,
+        "humidity": 56,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514520.709756,
+        "temperature": 31.3,
+        "humidity": 57.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514523.1204658,
+        "temperature": 31.3,
+        "humidity": 58.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514525.7315314,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514528.1428008,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514530.5535078,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514533.1648698,
+        "temperature": 31.3,
+        "humidity": 56.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514535.5755804,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514538.1862504,
+        "temperature": 31.3,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514540.5967042,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514543.2087073,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514545.619987,
+        "temperature": 31.3,
+        "humidity": 54.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514548.2308297,
+        "temperature": 31.2,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514550.641679,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514553.2532496,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514555.6640983,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514558.0748758,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514560.6862051,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514563.0965269,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514565.7074225,
+        "temperature": 31.3,
+        "humidity": 57.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514568.118324,
+        "temperature": 31.3,
+        "humidity": 58.3,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514570.7292507,
+        "temperature": 31.3,
+        "humidity": 58,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514573.139777,
+        "temperature": 31.2,
+        "humidity": 58.3,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514575.751585,
+        "temperature": 31.3,
+        "humidity": 58.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514578.1626265,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514580.5730467,
+        "temperature": 31.3,
+        "humidity": 60.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514583.1845222,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514585.5952103,
+        "temperature": 31.3,
+        "humidity": 62.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514588.2068222,
+        "temperature": 31.3,
+        "humidity": 63.3,
+        "light": 52,
+        "simulated": false
+      },
+      {
+        "ts": 1797514590.614246,
+        "temperature": 31.3,
+        "humidity": 63.9,
+        "light": 53,
+        "simulated": false
+      },
+      {
+        "ts": 1797514593.2256553,
+        "temperature": 31.3,
+        "humidity": 63.5,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514595.6364975,
+        "temperature": 31.3,
+        "humidity": 63.2,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514598.2559373,
+        "temperature": 31.3,
+        "humidity": 62.1,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514600.6664293,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 45,
+        "simulated": false
+      },
+      {
+        "ts": 1797514603.0774014,
+        "temperature": 31.3,
+        "humidity": 61.4,
+        "light": 42,
+        "simulated": false
+      },
+      {
+        "ts": 1797514605.6888692,
+        "temperature": 31.3,
+        "humidity": 62.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514608.100087,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 29,
+        "simulated": false
+      },
+      {
+        "ts": 1797514610.7112074,
+        "temperature": 31.3,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514613.1257496,
+        "temperature": 31.4,
+        "humidity": 60.4,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514615.7367296,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514618.1473813,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514620.7581532,
+        "temperature": 31.4,
+        "humidity": 58,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514623.1697927,
+        "temperature": 31.4,
+        "humidity": 58.5,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514625.7806063,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514628.1911342,
+        "temperature": 31.4,
+        "humidity": 58.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514630.6015935,
+        "temperature": 31.4,
+        "humidity": 58.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514633.2123184,
+        "temperature": 31.4,
+        "humidity": 57.9,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514635.6234553,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514638.2356467,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514640.6472285,
+        "temperature": 31.4,
+        "humidity": 58.6,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514643.258595,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514645.669257,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514648.281042,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514650.6880434,
+        "temperature": 31.4,
+        "humidity": 57.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514653.0983715,
+        "temperature": 31.4,
+        "humidity": 56.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514655.7059472,
+        "temperature": 31.4,
+        "humidity": 55.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514658.116621,
+        "temperature": 31.4,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514660.7285063,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514663.1463697,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514665.753594,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514668.1648762,
+        "temperature": 31.4,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514670.7758188,
+        "temperature": 31.4,
+        "humidity": 53.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514673.1941926,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514675.6043122,
+        "temperature": 31.4,
+        "humidity": 53.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514678.2151744,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514680.626535,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514683.2379692,
+        "temperature": 31.4,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514685.6491213,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514688.2612,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514690.6716812,
+        "temperature": 31.4,
+        "humidity": 54.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514693.2829616,
+        "temperature": 31.3,
+        "humidity": 54.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514695.6946867,
+        "temperature": 31.4,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514698.3072417,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514700.714481,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514703.12964,
+        "temperature": 31.4,
+        "humidity": 54.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514705.7406461,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514708.1516378,
+        "temperature": 31.4,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514710.7621865,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514713.173312,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514715.7845812,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514718.1952312,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514720.8069637,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514723.2170496,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514725.6280801,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514728.2391052,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514730.6502364,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514733.261629,
+        "temperature": 31.3,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514735.6720603,
+        "temperature": 31.3,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514738.2817004,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514740.69331,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514743.3038754,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514745.7112806,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514748.3235083,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514750.7347186,
+        "temperature": 31.3,
+        "humidity": 54.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514753.1453989,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514755.7566252,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514758.167136,
+        "temperature": 31.2,
+        "humidity": 56.6,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514760.7784948,
+        "temperature": 31.3,
+        "humidity": 56.8,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514763.1889389,
+        "temperature": 31.3,
+        "humidity": 57.6,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514765.80041,
+        "temperature": 31.2,
+        "humidity": 57.7,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514768.2115119,
+        "temperature": 31.2,
+        "humidity": 57.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514770.823074,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514773.2300909,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514775.8374517,
+        "temperature": 31.3,
+        "humidity": 57.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514778.2485669,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514780.6597142,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514783.2719443,
+        "temperature": 31.2,
+        "humidity": 57.2,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514785.6832454,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514788.2949998,
+        "temperature": 31.2,
+        "humidity": 59.6,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514790.705542,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514793.317024,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514795.7308638,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514798.341835,
+        "temperature": 31.3,
+        "humidity": 57.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514800.7490902,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514803.1599934,
+        "temperature": 31.3,
+        "humidity": 56.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514805.7712238,
+        "temperature": 31.3,
+        "humidity": 55.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514808.1820512,
+        "temperature": 31.3,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514810.7934551,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514813.2042143,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514815.8155284,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514818.2263823,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514820.8380492,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514823.2490911,
+        "temperature": 31.3,
+        "humidity": 56.7,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514825.8607454,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514828.2717435,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514830.6826427,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514833.2942662,
+        "temperature": 31.3,
+        "humidity": 62.4,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514835.7053437,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514838.317003,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514840.7301385,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514843.342656,
+        "temperature": 31.4,
+        "humidity": 62.3,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514845.7537448,
+        "temperature": 31.4,
+        "humidity": 60.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514848.3654978,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514850.7760608,
+        "temperature": 31.4,
+        "humidity": 58.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514853.1889,
+        "temperature": 31.4,
+        "humidity": 57.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514855.8000686,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514858.2113867,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514860.8229039,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514863.2339954,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514865.8445694,
+        "temperature": 31.4,
+        "humidity": 63.1,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514868.2561314,
+        "temperature": 31.4,
+        "humidity": 61.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514870.8669305,
+        "temperature": 31.4,
+        "humidity": 60.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514873.2782648,
+        "temperature": 31.4,
+        "humidity": 60,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514875.6895525,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514878.3018994,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514880.7128198,
+        "temperature": 31.5,
+        "humidity": 59.7,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514883.3286922,
+        "temperature": 31.5,
+        "humidity": 61.3,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514885.7389956,
+        "temperature": 31.5,
+        "humidity": 61.5,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514888.3542526,
+        "temperature": 31.5,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514890.7655103,
+        "temperature": 31.5,
+        "humidity": 60,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514893.3767204,
+        "temperature": 31.5,
+        "humidity": 60.4,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514895.7842398,
+        "temperature": 31.4,
+        "humidity": 60.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514898.1953704,
+        "temperature": 31.5,
+        "humidity": 59.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514900.80682,
+        "temperature": 31.5,
+        "humidity": 59.4,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514903.218361,
+        "temperature": 31.5,
+        "humidity": 58.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514905.8293965,
+        "temperature": 31.5,
+        "humidity": 57.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514908.2412071,
+        "temperature": 31.5,
+        "humidity": 57.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514910.852985,
+        "temperature": 31.5,
+        "humidity": 56.3,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514913.2602103,
+        "temperature": 31.5,
+        "humidity": 55.9,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514915.871555,
+        "temperature": 31.5,
+        "humidity": 55.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514918.282994,
+        "temperature": 31.5,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514920.8944156,
+        "temperature": 31.5,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514923.305991,
+        "temperature": 31.5,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514925.716849,
+        "temperature": 31.5,
+        "humidity": 53.7,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514928.3331785,
+        "temperature": 31.5,
+        "humidity": 53.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514930.7438395,
+        "temperature": 31.5,
+        "humidity": 54.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514933.3549616,
+        "temperature": 31.5,
+        "humidity": 54.3,
+        "light": 69,
+        "simulated": false
+      }
+    ],
+    "commands": [
+      {
+        "id": "d71d153a-2b93-49a2-9f51-f8f4987bc1a9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514935.180038,
+        "updated": 1797514935.5730119,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "effabf2f-e3a4-4687-837d-01359fadfc08",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514934.7642417,
+        "updated": 1797514935.1650677,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "63cfe3d1-5131-4f4f-9aad-d7193907e6b6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514671.1972198,
+        "updated": 1797514671.5849736,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "64879925-7ae9-4cc7-befe-52bf2050687c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514662.8863075,
+        "updated": 1797514663.1409783,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e426c95a-e8f5-4636-be65-0403cdd9aaa1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514373.9428544,
+        "updated": 1797514374.2606654,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "2c0dcd40-e6af-4b20-8f66-31a8b4bdbfc5",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514372.193313,
+        "updated": 1797514372.4490626,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7e0c604a-7b6a-42c2-94fc-e7518f6bc8f8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514371.1735704,
+        "updated": 1797514371.4406579,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "84c02618-8467-4f11-9a07-233324682209",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514368.5931125,
+        "updated": 1797514368.8275356,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3d7792c1-30e3-47a4-93d5-16332f875137",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514244.8715465,
+        "updated": 1797514245.2581007,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "67e33cd4-9c90-4b73-9489-db6bd93e10fc",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514236.0468497,
+        "updated": 1797514236.8199093,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8433bea2-dd9d-4f0a-83fc-b80d4d5e5169",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512512.369098,
+        "updated": 1797512512.7608254,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "16ee59eb-7ced-4cdd-b66f-d5c48696651a",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512504.0560007,
+        "updated": 1797512504.3152761,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "1a756983-9d5c-4e24-bc3c-d349eb42e4a1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512449.069487,
+        "updated": 1797512449.4462292,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "19f7fd0f-4313-4063-af83-20a85988e2f2",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512440.7570422,
+        "updated": 1797512440.999477,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "9ae622c3-7c60-4865-a511-4be54488e888",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512393.2282271,
+        "updated": 1797512393.5953891,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e80339c1-f278-4c11-9f34-b680725ed645",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512384.8122735,
+        "updated": 1797512385.1616604,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "c411fb22-5ace-4422-85a8-35693b1e770d",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512346.3710551,
+        "updated": 1797512346.5947175,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b2ab38d0-9650-4709-8826-b471055160e0",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512337.957954,
+        "updated": 1797512338.3525395,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "5986c7fe-cb60-4b0f-a19e-04dd6153efac",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512260.5563428,
+        "updated": 1797512260.7889686,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "cd5cd850-b0d3-43ec-b653-95261fed1a6c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512252.2416742,
+        "updated": 1797512252.5468926,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "edb00412-b0b0-4de1-890a-513eb07e5b37",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512007.9581308,
+        "updated": 1797512008.3155434,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3a6d5401-3fea-416b-b5cc-941b4e613b06",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511916.1741807,
+        "updated": 1797511916.5225532,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8b4f34e9-0633-4d04-8aa2-1c80df0d45c6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511913.994359,
+        "updated": 1797511914.3060923,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "89111ad2-0258-4908-bcd3-70374adfd635",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511911.9873302,
+        "updated": 1797511912.29063,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "48dc7c93-b507-4c65-b9a3-fc63e148f4c8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511910.333006,
+        "updated": 1797511910.674135,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "926d7fc9-0fd8-428f-b8fc-924d190f05f9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511907.90615,
+        "updated": 1797511908.2570038,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7f4032cb-8e2d-435e-b5f2-1fee8990f4d4",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511905.9958806,
+        "updated": 1797511906.2466109,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b07d6448-f96b-46ce-ba12-1c7f60efeba1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511904.5511773,
+        "updated": 1797511904.8394246,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "332e73ea-f462-4c4c-aaeb-f2da43c70ee9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511902.6490595,
+        "updated": 1797511903.0275848,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "0eded096-8ee1-4f46-a137-0d5ba75bb1ef",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511897.861081,
+        "updated": 1797511898.2020516,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      }
+    ],
+    "events": [
+      {
+        "id": 4,
+        "ts": 1797512021.123415,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 3,
+        "ts": 1797512019.5041587,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      },
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 0
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 2,
+        "ts": 1797512021.1233354,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.9,
+          "simulated": false
+        }
+      },
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "gateway_stop_utc": "2026-12-17T13:42:17.597411+00:00",
+  "observed_both_on_before_off": true,
+  "both_gpio_off_after_stop_s": 4.602277,
+  "watchdog_gpio_response_passed": true,
+  "relay_heartbeat_count_during_stop": 11,
+  "reconnected_state": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797514948.555097,
+    "started": 1797514947.719695,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514948.3300228,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514948.5415173,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 31.4,
+      "humidity": 53.9,
+      "light": 69
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797514490.5772214,
+        "temperature": 31.2,
+        "humidity": 58.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514493.1886866,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514495.5999038,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514498.2106419,
+        "temperature": 31.2,
+        "humidity": 59.8,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514500.6216278,
+        "temperature": 31.2,
+        "humidity": 59.4,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514503.232893,
+        "temperature": 31.3,
+        "humidity": 60.4,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514505.6434648,
+        "temperature": 31.3,
+        "humidity": 60.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514508.0541553,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514510.6652782,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514513.076091,
+        "temperature": 31.3,
+        "humidity": 58.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514515.6874545,
+        "temperature": 31.3,
+        "humidity": 56.4,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514518.0983741,
+        "temperature": 31.3,
+        "humidity": 56,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514520.709756,
+        "temperature": 31.3,
+        "humidity": 57.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514523.1204658,
+        "temperature": 31.3,
+        "humidity": 58.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514525.7315314,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514528.1428008,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514530.5535078,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514533.1648698,
+        "temperature": 31.3,
+        "humidity": 56.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514535.5755804,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514538.1862504,
+        "temperature": 31.3,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514540.5967042,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514543.2087073,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514545.619987,
+        "temperature": 31.3,
+        "humidity": 54.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514548.2308297,
+        "temperature": 31.2,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514550.641679,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514553.2532496,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514555.6640983,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514558.0748758,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514560.6862051,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514563.0965269,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514565.7074225,
+        "temperature": 31.3,
+        "humidity": 57.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514568.118324,
+        "temperature": 31.3,
+        "humidity": 58.3,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514570.7292507,
+        "temperature": 31.3,
+        "humidity": 58,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514573.139777,
+        "temperature": 31.2,
+        "humidity": 58.3,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514575.751585,
+        "temperature": 31.3,
+        "humidity": 58.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514578.1626265,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514580.5730467,
+        "temperature": 31.3,
+        "humidity": 60.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514583.1845222,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514585.5952103,
+        "temperature": 31.3,
+        "humidity": 62.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514588.2068222,
+        "temperature": 31.3,
+        "humidity": 63.3,
+        "light": 52,
+        "simulated": false
+      },
+      {
+        "ts": 1797514590.614246,
+        "temperature": 31.3,
+        "humidity": 63.9,
+        "light": 53,
+        "simulated": false
+      },
+      {
+        "ts": 1797514593.2256553,
+        "temperature": 31.3,
+        "humidity": 63.5,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514595.6364975,
+        "temperature": 31.3,
+        "humidity": 63.2,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514598.2559373,
+        "temperature": 31.3,
+        "humidity": 62.1,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514600.6664293,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 45,
+        "simulated": false
+      },
+      {
+        "ts": 1797514603.0774014,
+        "temperature": 31.3,
+        "humidity": 61.4,
+        "light": 42,
+        "simulated": false
+      },
+      {
+        "ts": 1797514605.6888692,
+        "temperature": 31.3,
+        "humidity": 62.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514608.100087,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 29,
+        "simulated": false
+      },
+      {
+        "ts": 1797514610.7112074,
+        "temperature": 31.3,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514613.1257496,
+        "temperature": 31.4,
+        "humidity": 60.4,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514615.7367296,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514618.1473813,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514620.7581532,
+        "temperature": 31.4,
+        "humidity": 58,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514623.1697927,
+        "temperature": 31.4,
+        "humidity": 58.5,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514625.7806063,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514628.1911342,
+        "temperature": 31.4,
+        "humidity": 58.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514630.6015935,
+        "temperature": 31.4,
+        "humidity": 58.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514633.2123184,
+        "temperature": 31.4,
+        "humidity": 57.9,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514635.6234553,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514638.2356467,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514640.6472285,
+        "temperature": 31.4,
+        "humidity": 58.6,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514643.258595,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514645.669257,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514648.281042,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514650.6880434,
+        "temperature": 31.4,
+        "humidity": 57.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514653.0983715,
+        "temperature": 31.4,
+        "humidity": 56.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514655.7059472,
+        "temperature": 31.4,
+        "humidity": 55.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514658.116621,
+        "temperature": 31.4,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514660.7285063,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514663.1463697,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514665.753594,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514668.1648762,
+        "temperature": 31.4,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514670.7758188,
+        "temperature": 31.4,
+        "humidity": 53.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514673.1941926,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514675.6043122,
+        "temperature": 31.4,
+        "humidity": 53.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514678.2151744,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514680.626535,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514683.2379692,
+        "temperature": 31.4,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514685.6491213,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514688.2612,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514690.6716812,
+        "temperature": 31.4,
+        "humidity": 54.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514693.2829616,
+        "temperature": 31.3,
+        "humidity": 54.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514695.6946867,
+        "temperature": 31.4,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514698.3072417,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514700.714481,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514703.12964,
+        "temperature": 31.4,
+        "humidity": 54.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514705.7406461,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514708.1516378,
+        "temperature": 31.4,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514710.7621865,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514713.173312,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514715.7845812,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514718.1952312,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514720.8069637,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514723.2170496,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514725.6280801,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514728.2391052,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514730.6502364,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514733.261629,
+        "temperature": 31.3,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514735.6720603,
+        "temperature": 31.3,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514738.2817004,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514740.69331,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514743.3038754,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514745.7112806,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514748.3235083,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514750.7347186,
+        "temperature": 31.3,
+        "humidity": 54.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514753.1453989,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514755.7566252,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514758.167136,
+        "temperature": 31.2,
+        "humidity": 56.6,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514760.7784948,
+        "temperature": 31.3,
+        "humidity": 56.8,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514763.1889389,
+        "temperature": 31.3,
+        "humidity": 57.6,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514765.80041,
+        "temperature": 31.2,
+        "humidity": 57.7,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514768.2115119,
+        "temperature": 31.2,
+        "humidity": 57.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514770.823074,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514773.2300909,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514775.8374517,
+        "temperature": 31.3,
+        "humidity": 57.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514778.2485669,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514780.6597142,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514783.2719443,
+        "temperature": 31.2,
+        "humidity": 57.2,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514785.6832454,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514788.2949998,
+        "temperature": 31.2,
+        "humidity": 59.6,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514790.705542,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514793.317024,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514795.7308638,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514798.341835,
+        "temperature": 31.3,
+        "humidity": 57.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514800.7490902,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514803.1599934,
+        "temperature": 31.3,
+        "humidity": 56.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514805.7712238,
+        "temperature": 31.3,
+        "humidity": 55.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514808.1820512,
+        "temperature": 31.3,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514810.7934551,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514813.2042143,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514815.8155284,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514818.2263823,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514820.8380492,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514823.2490911,
+        "temperature": 31.3,
+        "humidity": 56.7,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514825.8607454,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514828.2717435,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514830.6826427,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514833.2942662,
+        "temperature": 31.3,
+        "humidity": 62.4,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514835.7053437,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514838.317003,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514840.7301385,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514843.342656,
+        "temperature": 31.4,
+        "humidity": 62.3,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514845.7537448,
+        "temperature": 31.4,
+        "humidity": 60.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514848.3654978,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514850.7760608,
+        "temperature": 31.4,
+        "humidity": 58.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514853.1889,
+        "temperature": 31.4,
+        "humidity": 57.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514855.8000686,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514858.2113867,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514860.8229039,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514863.2339954,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514865.8445694,
+        "temperature": 31.4,
+        "humidity": 63.1,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514868.2561314,
+        "temperature": 31.4,
+        "humidity": 61.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514870.8669305,
+        "temperature": 31.4,
+        "humidity": 60.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514873.2782648,
+        "temperature": 31.4,
+        "humidity": 60,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514875.6895525,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514878.3018994,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514880.7128198,
+        "temperature": 31.5,
+        "humidity": 59.7,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514883.3286922,
+        "temperature": 31.5,
+        "humidity": 61.3,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514885.7389956,
+        "temperature": 31.5,
+        "humidity": 61.5,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514888.3542526,
+        "temperature": 31.5,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514890.7655103,
+        "temperature": 31.5,
+        "humidity": 60,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514893.3767204,
+        "temperature": 31.5,
+        "humidity": 60.4,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514895.7842398,
+        "temperature": 31.4,
+        "humidity": 60.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514898.1953704,
+        "temperature": 31.5,
+        "humidity": 59.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514900.80682,
+        "temperature": 31.5,
+        "humidity": 59.4,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514903.218361,
+        "temperature": 31.5,
+        "humidity": 58.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514905.8293965,
+        "temperature": 31.5,
+        "humidity": 57.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514908.2412071,
+        "temperature": 31.5,
+        "humidity": 57.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514910.852985,
+        "temperature": 31.5,
+        "humidity": 56.3,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514913.2602103,
+        "temperature": 31.5,
+        "humidity": 55.9,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514915.871555,
+        "temperature": 31.5,
+        "humidity": 55.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514918.282994,
+        "temperature": 31.5,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514920.8944156,
+        "temperature": 31.5,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514923.305991,
+        "temperature": 31.5,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514925.716849,
+        "temperature": 31.5,
+        "humidity": 53.7,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514928.3331785,
+        "temperature": 31.5,
+        "humidity": 53.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514930.7438395,
+        "temperature": 31.5,
+        "humidity": 54.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514933.3549616,
+        "temperature": 31.5,
+        "humidity": 54.3,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514935.779059,
+        "temperature": 31.5,
+        "humidity": 54.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514948.3300228,
+        "temperature": 31.4,
+        "humidity": 53.9,
+        "light": 69,
+        "simulated": false
+      }
+    ],
+    "commands": [
+      {
+        "id": "d71d153a-2b93-49a2-9f51-f8f4987bc1a9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514935.180038,
+        "updated": 1797514935.5730119,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "effabf2f-e3a4-4687-837d-01359fadfc08",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514934.7642417,
+        "updated": 1797514935.1650677,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "63cfe3d1-5131-4f4f-9aad-d7193907e6b6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514671.1972198,
+        "updated": 1797514671.5849736,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "64879925-7ae9-4cc7-befe-52bf2050687c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514662.8863075,
+        "updated": 1797514663.1409783,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e426c95a-e8f5-4636-be65-0403cdd9aaa1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514373.9428544,
+        "updated": 1797514374.2606654,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "2c0dcd40-e6af-4b20-8f66-31a8b4bdbfc5",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514372.193313,
+        "updated": 1797514372.4490626,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7e0c604a-7b6a-42c2-94fc-e7518f6bc8f8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514371.1735704,
+        "updated": 1797514371.4406579,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "84c02618-8467-4f11-9a07-233324682209",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514368.5931125,
+        "updated": 1797514368.8275356,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3d7792c1-30e3-47a4-93d5-16332f875137",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514244.8715465,
+        "updated": 1797514245.2581007,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "67e33cd4-9c90-4b73-9489-db6bd93e10fc",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514236.0468497,
+        "updated": 1797514236.8199093,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8433bea2-dd9d-4f0a-83fc-b80d4d5e5169",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512512.369098,
+        "updated": 1797512512.7608254,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "16ee59eb-7ced-4cdd-b66f-d5c48696651a",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512504.0560007,
+        "updated": 1797512504.3152761,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "1a756983-9d5c-4e24-bc3c-d349eb42e4a1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512449.069487,
+        "updated": 1797512449.4462292,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "19f7fd0f-4313-4063-af83-20a85988e2f2",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512440.7570422,
+        "updated": 1797512440.999477,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "9ae622c3-7c60-4865-a511-4be54488e888",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512393.2282271,
+        "updated": 1797512393.5953891,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e80339c1-f278-4c11-9f34-b680725ed645",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512384.8122735,
+        "updated": 1797512385.1616604,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "c411fb22-5ace-4422-85a8-35693b1e770d",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512346.3710551,
+        "updated": 1797512346.5947175,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b2ab38d0-9650-4709-8826-b471055160e0",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512337.957954,
+        "updated": 1797512338.3525395,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "5986c7fe-cb60-4b0f-a19e-04dd6153efac",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512260.5563428,
+        "updated": 1797512260.7889686,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "cd5cd850-b0d3-43ec-b653-95261fed1a6c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512252.2416742,
+        "updated": 1797512252.5468926,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "edb00412-b0b0-4de1-890a-513eb07e5b37",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512007.9581308,
+        "updated": 1797512008.3155434,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3a6d5401-3fea-416b-b5cc-941b4e613b06",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511916.1741807,
+        "updated": 1797511916.5225532,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8b4f34e9-0633-4d04-8aa2-1c80df0d45c6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511913.994359,
+        "updated": 1797511914.3060923,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "89111ad2-0258-4908-bcd3-70374adfd635",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511911.9873302,
+        "updated": 1797511912.29063,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "48dc7c93-b507-4c65-b9a3-fc63e148f4c8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511910.333006,
+        "updated": 1797511910.674135,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "926d7fc9-0fd8-428f-b8fc-924d190f05f9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511907.90615,
+        "updated": 1797511908.2570038,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7f4032cb-8e2d-435e-b5f2-1fee8990f4d4",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511905.9958806,
+        "updated": 1797511906.2466109,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b07d6448-f96b-46ce-ba12-1c7f60efeba1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511904.5511773,
+        "updated": 1797511904.8394246,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "332e73ea-f462-4c4c-aaeb-f2da43c70ee9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511902.6490595,
+        "updated": 1797511903.0275848,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "0eded096-8ee1-4f46-a137-0d5ba75bb1ef",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511897.861081,
+        "updated": 1797511898.2020516,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      }
+    ],
+    "events": [
+      {
+        "id": 6,
+        "ts": 1797514948.5358956,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 5,
+        "ts": 1797514947.7197573,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      },
+      {
+        "id": 4,
+        "ts": 1797512021.123415,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 3,
+        "ts": 1797512019.5041587,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      },
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 0
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 3,
+        "ts": 1797514948.5356832,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 31.4,
+          "simulated": false
+        }
+      },
+      {
+        "id": 2,
+        "ts": 1797512021.1233354,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.9,
+          "simulated": false
+        }
+      },
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "emergency_off_needed": false,
+  "restart_off_state_passed": true,
+  "after": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797514951.5679426,
+    "started": 1797514947.719695,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514951.151834,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797514951.5525663,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 31.4,
+      "humidity": 53.8,
+      "light": 69
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797514493.1886866,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514495.5999038,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514498.2106419,
+        "temperature": 31.2,
+        "humidity": 59.8,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514500.6216278,
+        "temperature": 31.2,
+        "humidity": 59.4,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514503.232893,
+        "temperature": 31.3,
+        "humidity": 60.4,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514505.6434648,
+        "temperature": 31.3,
+        "humidity": 60.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514508.0541553,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514510.6652782,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514513.076091,
+        "temperature": 31.3,
+        "humidity": 58.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514515.6874545,
+        "temperature": 31.3,
+        "humidity": 56.4,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514518.0983741,
+        "temperature": 31.3,
+        "humidity": 56,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514520.709756,
+        "temperature": 31.3,
+        "humidity": 57.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514523.1204658,
+        "temperature": 31.3,
+        "humidity": 58.5,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514525.7315314,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514528.1428008,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514530.5535078,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514533.1648698,
+        "temperature": 31.3,
+        "humidity": 56.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514535.5755804,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514538.1862504,
+        "temperature": 31.3,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514540.5967042,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514543.2087073,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514545.619987,
+        "temperature": 31.3,
+        "humidity": 54.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514548.2308297,
+        "temperature": 31.2,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514550.641679,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514553.2532496,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514555.6640983,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514558.0748758,
+        "temperature": 31.3,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514560.6862051,
+        "temperature": 31.3,
+        "humidity": 55,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514563.0965269,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514565.7074225,
+        "temperature": 31.3,
+        "humidity": 57.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514568.118324,
+        "temperature": 31.3,
+        "humidity": 58.3,
+        "light": 47,
+        "simulated": false
+      },
+      {
+        "ts": 1797514570.7292507,
+        "temperature": 31.3,
+        "humidity": 58,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514573.139777,
+        "temperature": 31.2,
+        "humidity": 58.3,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514575.751585,
+        "temperature": 31.3,
+        "humidity": 58.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514578.1626265,
+        "temperature": 31.3,
+        "humidity": 59.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514580.5730467,
+        "temperature": 31.3,
+        "humidity": 60.6,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514583.1845222,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514585.5952103,
+        "temperature": 31.3,
+        "humidity": 62.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514588.2068222,
+        "temperature": 31.3,
+        "humidity": 63.3,
+        "light": 52,
+        "simulated": false
+      },
+      {
+        "ts": 1797514590.614246,
+        "temperature": 31.3,
+        "humidity": 63.9,
+        "light": 53,
+        "simulated": false
+      },
+      {
+        "ts": 1797514593.2256553,
+        "temperature": 31.3,
+        "humidity": 63.5,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514595.6364975,
+        "temperature": 31.3,
+        "humidity": 63.2,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514598.2559373,
+        "temperature": 31.3,
+        "humidity": 62.1,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514600.6664293,
+        "temperature": 31.3,
+        "humidity": 61.5,
+        "light": 45,
+        "simulated": false
+      },
+      {
+        "ts": 1797514603.0774014,
+        "temperature": 31.3,
+        "humidity": 61.4,
+        "light": 42,
+        "simulated": false
+      },
+      {
+        "ts": 1797514605.6888692,
+        "temperature": 31.3,
+        "humidity": 62.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514608.100087,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 29,
+        "simulated": false
+      },
+      {
+        "ts": 1797514610.7112074,
+        "temperature": 31.3,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514613.1257496,
+        "temperature": 31.4,
+        "humidity": 60.4,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514615.7367296,
+        "temperature": 31.3,
+        "humidity": 59.5,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514618.1473813,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514620.7581532,
+        "temperature": 31.4,
+        "humidity": 58,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514623.1697927,
+        "temperature": 31.4,
+        "humidity": 58.5,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514625.7806063,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514628.1911342,
+        "temperature": 31.4,
+        "humidity": 58.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514630.6015935,
+        "temperature": 31.4,
+        "humidity": 58.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514633.2123184,
+        "temperature": 31.4,
+        "humidity": 57.9,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514635.6234553,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514638.2356467,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514640.6472285,
+        "temperature": 31.4,
+        "humidity": 58.6,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514643.258595,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514645.669257,
+        "temperature": 31.4,
+        "humidity": 58.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514648.281042,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514650.6880434,
+        "temperature": 31.4,
+        "humidity": 57.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514653.0983715,
+        "temperature": 31.4,
+        "humidity": 56.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514655.7059472,
+        "temperature": 31.4,
+        "humidity": 55.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514658.116621,
+        "temperature": 31.4,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514660.7285063,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514663.1463697,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514665.753594,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514668.1648762,
+        "temperature": 31.4,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514670.7758188,
+        "temperature": 31.4,
+        "humidity": 53.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514673.1941926,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514675.6043122,
+        "temperature": 31.4,
+        "humidity": 53.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514678.2151744,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514680.626535,
+        "temperature": 31.4,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514683.2379692,
+        "temperature": 31.4,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514685.6491213,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514688.2612,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514690.6716812,
+        "temperature": 31.4,
+        "humidity": 54.5,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514693.2829616,
+        "temperature": 31.3,
+        "humidity": 54.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514695.6946867,
+        "temperature": 31.4,
+        "humidity": 55.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514698.3072417,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514700.714481,
+        "temperature": 31.4,
+        "humidity": 55.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514703.12964,
+        "temperature": 31.4,
+        "humidity": 54.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514705.7406461,
+        "temperature": 31.4,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514708.1516378,
+        "temperature": 31.4,
+        "humidity": 54,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514710.7621865,
+        "temperature": 31.4,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514713.173312,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514715.7845812,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514718.1952312,
+        "temperature": 31.3,
+        "humidity": 53.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514720.8069637,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514723.2170496,
+        "temperature": 31.3,
+        "humidity": 53.7,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514725.6280801,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514728.2391052,
+        "temperature": 31.4,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514730.6502364,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514733.261629,
+        "temperature": 31.3,
+        "humidity": 54.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514735.6720603,
+        "temperature": 31.3,
+        "humidity": 54.4,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514738.2817004,
+        "temperature": 31.3,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514740.69331,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514743.3038754,
+        "temperature": 31.3,
+        "humidity": 54.1,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514745.7112806,
+        "temperature": 31.3,
+        "humidity": 54.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514748.3235083,
+        "temperature": 31.3,
+        "humidity": 54.6,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514750.7347186,
+        "temperature": 31.3,
+        "humidity": 54.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514753.1453989,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514755.7566252,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514758.167136,
+        "temperature": 31.2,
+        "humidity": 56.6,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514760.7784948,
+        "temperature": 31.3,
+        "humidity": 56.8,
+        "light": 51,
+        "simulated": false
+      },
+      {
+        "ts": 1797514763.1889389,
+        "temperature": 31.3,
+        "humidity": 57.6,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514765.80041,
+        "temperature": 31.2,
+        "humidity": 57.7,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514768.2115119,
+        "temperature": 31.2,
+        "humidity": 57.6,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514770.823074,
+        "temperature": 31.2,
+        "humidity": 57,
+        "light": 62,
+        "simulated": false
+      },
+      {
+        "ts": 1797514773.2300909,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514775.8374517,
+        "temperature": 31.3,
+        "humidity": 57.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514778.2485669,
+        "temperature": 31.3,
+        "humidity": 57.1,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514780.6597142,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 46,
+        "simulated": false
+      },
+      {
+        "ts": 1797514783.2719443,
+        "temperature": 31.2,
+        "humidity": 57.2,
+        "light": 48,
+        "simulated": false
+      },
+      {
+        "ts": 1797514785.6832454,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514788.2949998,
+        "temperature": 31.2,
+        "humidity": 59.6,
+        "light": 64,
+        "simulated": false
+      },
+      {
+        "ts": 1797514790.705542,
+        "temperature": 31.3,
+        "humidity": 59.2,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514793.317024,
+        "temperature": 31.3,
+        "humidity": 58.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514795.7308638,
+        "temperature": 31.3,
+        "humidity": 57.8,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514798.341835,
+        "temperature": 31.3,
+        "humidity": 57.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514800.7490902,
+        "temperature": 31.3,
+        "humidity": 57,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514803.1599934,
+        "temperature": 31.3,
+        "humidity": 56.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514805.7712238,
+        "temperature": 31.3,
+        "humidity": 55.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514808.1820512,
+        "temperature": 31.3,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514810.7934551,
+        "temperature": 31.3,
+        "humidity": 55.2,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514813.2042143,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514815.8155284,
+        "temperature": 31.3,
+        "humidity": 54.9,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514818.2263823,
+        "temperature": 31.3,
+        "humidity": 55.6,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514820.8380492,
+        "temperature": 31.3,
+        "humidity": 56.1,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514823.2490911,
+        "temperature": 31.3,
+        "humidity": 56.7,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514825.8607454,
+        "temperature": 31.3,
+        "humidity": 58.8,
+        "light": 59,
+        "simulated": false
+      },
+      {
+        "ts": 1797514828.2717435,
+        "temperature": 31.3,
+        "humidity": 59.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514830.6826427,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 49,
+        "simulated": false
+      },
+      {
+        "ts": 1797514833.2942662,
+        "temperature": 31.3,
+        "humidity": 62.4,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514835.7053437,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 43,
+        "simulated": false
+      },
+      {
+        "ts": 1797514838.317003,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514840.7301385,
+        "temperature": 31.4,
+        "humidity": 62,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514843.342656,
+        "temperature": 31.4,
+        "humidity": 62.3,
+        "light": 57,
+        "simulated": false
+      },
+      {
+        "ts": 1797514845.7537448,
+        "temperature": 31.4,
+        "humidity": 60.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514848.3654978,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514850.7760608,
+        "temperature": 31.4,
+        "humidity": 58.3,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514853.1889,
+        "temperature": 31.4,
+        "humidity": 57.6,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514855.8000686,
+        "temperature": 31.4,
+        "humidity": 57.7,
+        "light": 65,
+        "simulated": false
+      },
+      {
+        "ts": 1797514858.2113867,
+        "temperature": 31.4,
+        "humidity": 57.8,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514860.8229039,
+        "temperature": 31.4,
+        "humidity": 59.5,
+        "light": 60,
+        "simulated": false
+      },
+      {
+        "ts": 1797514863.2339954,
+        "temperature": 31.4,
+        "humidity": 62.2,
+        "light": 58,
+        "simulated": false
+      },
+      {
+        "ts": 1797514865.8445694,
+        "temperature": 31.4,
+        "humidity": 63.1,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514868.2561314,
+        "temperature": 31.4,
+        "humidity": 61.5,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514870.8669305,
+        "temperature": 31.4,
+        "humidity": 60.2,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514873.2782648,
+        "temperature": 31.4,
+        "humidity": 60,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514875.6895525,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 66,
+        "simulated": false
+      },
+      {
+        "ts": 1797514878.3018994,
+        "temperature": 31.4,
+        "humidity": 59,
+        "light": 40,
+        "simulated": false
+      },
+      {
+        "ts": 1797514880.7128198,
+        "temperature": 31.5,
+        "humidity": 59.7,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514883.3286922,
+        "temperature": 31.5,
+        "humidity": 61.3,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514885.7389956,
+        "temperature": 31.5,
+        "humidity": 61.5,
+        "light": 44,
+        "simulated": false
+      },
+      {
+        "ts": 1797514888.3542526,
+        "temperature": 31.5,
+        "humidity": 61,
+        "light": 39,
+        "simulated": false
+      },
+      {
+        "ts": 1797514890.7655103,
+        "temperature": 31.5,
+        "humidity": 60,
+        "light": 50,
+        "simulated": false
+      },
+      {
+        "ts": 1797514893.3767204,
+        "temperature": 31.5,
+        "humidity": 60.4,
+        "light": 56,
+        "simulated": false
+      },
+      {
+        "ts": 1797514895.7842398,
+        "temperature": 31.4,
+        "humidity": 60.3,
+        "light": 54,
+        "simulated": false
+      },
+      {
+        "ts": 1797514898.1953704,
+        "temperature": 31.5,
+        "humidity": 59.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514900.80682,
+        "temperature": 31.5,
+        "humidity": 59.4,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514903.218361,
+        "temperature": 31.5,
+        "humidity": 58.8,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514905.8293965,
+        "temperature": 31.5,
+        "humidity": 57.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514908.2412071,
+        "temperature": 31.5,
+        "humidity": 57.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514910.852985,
+        "temperature": 31.5,
+        "humidity": 56.3,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514913.2602103,
+        "temperature": 31.5,
+        "humidity": 55.9,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514915.871555,
+        "temperature": 31.5,
+        "humidity": 55.6,
+        "light": 63,
+        "simulated": false
+      },
+      {
+        "ts": 1797514918.282994,
+        "temperature": 31.5,
+        "humidity": 55.4,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514920.8944156,
+        "temperature": 31.5,
+        "humidity": 55,
+        "light": 67,
+        "simulated": false
+      },
+      {
+        "ts": 1797514923.305991,
+        "temperature": 31.5,
+        "humidity": 53.9,
+        "light": 68,
+        "simulated": false
+      },
+      {
+        "ts": 1797514925.716849,
+        "temperature": 31.5,
+        "humidity": 53.7,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514928.3331785,
+        "temperature": 31.5,
+        "humidity": 53.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514930.7438395,
+        "temperature": 31.5,
+        "humidity": 54.1,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514933.3549616,
+        "temperature": 31.5,
+        "humidity": 54.3,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514935.779059,
+        "temperature": 31.5,
+        "humidity": 54.8,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514948.3300228,
+        "temperature": 31.4,
+        "humidity": 53.9,
+        "light": 69,
+        "simulated": false
+      },
+      {
+        "ts": 1797514950.7474904,
+        "temperature": 31.4,
+        "humidity": 53.8,
+        "light": 69,
+        "simulated": false
+      }
+    ],
+    "commands": [
+      {
+        "id": "d71d153a-2b93-49a2-9f51-f8f4987bc1a9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514935.180038,
+        "updated": 1797514935.5730119,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "effabf2f-e3a4-4687-837d-01359fadfc08",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514934.7642417,
+        "updated": 1797514935.1650677,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "63cfe3d1-5131-4f4f-9aad-d7193907e6b6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514671.1972198,
+        "updated": 1797514671.5849736,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "64879925-7ae9-4cc7-befe-52bf2050687c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514662.8863075,
+        "updated": 1797514663.1409783,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e426c95a-e8f5-4636-be65-0403cdd9aaa1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514373.9428544,
+        "updated": 1797514374.2606654,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "2c0dcd40-e6af-4b20-8f66-31a8b4bdbfc5",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514372.193313,
+        "updated": 1797514372.4490626,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7e0c604a-7b6a-42c2-94fc-e7518f6bc8f8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514371.1735704,
+        "updated": 1797514371.4406579,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "84c02618-8467-4f11-9a07-233324682209",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514368.5931125,
+        "updated": 1797514368.8275356,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3d7792c1-30e3-47a4-93d5-16332f875137",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514244.8715465,
+        "updated": 1797514245.2581007,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "67e33cd4-9c90-4b73-9489-db6bd93e10fc",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514236.0468497,
+        "updated": 1797514236.8199093,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8433bea2-dd9d-4f0a-83fc-b80d4d5e5169",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512512.369098,
+        "updated": 1797512512.7608254,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "16ee59eb-7ced-4cdd-b66f-d5c48696651a",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512504.0560007,
+        "updated": 1797512504.3152761,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "1a756983-9d5c-4e24-bc3c-d349eb42e4a1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512449.069487,
+        "updated": 1797512449.4462292,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "19f7fd0f-4313-4063-af83-20a85988e2f2",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512440.7570422,
+        "updated": 1797512440.999477,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "9ae622c3-7c60-4865-a511-4be54488e888",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512393.2282271,
+        "updated": 1797512393.5953891,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "e80339c1-f278-4c11-9f34-b680725ed645",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512384.8122735,
+        "updated": 1797512385.1616604,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "c411fb22-5ace-4422-85a8-35693b1e770d",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512346.3710551,
+        "updated": 1797512346.5947175,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b2ab38d0-9650-4709-8826-b471055160e0",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512337.957954,
+        "updated": 1797512338.3525395,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "5986c7fe-cb60-4b0f-a19e-04dd6153efac",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797512260.5563428,
+        "updated": 1797512260.7889686,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "cd5cd850-b0d3-43ec-b653-95261fed1a6c",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512252.2416742,
+        "updated": 1797512252.5468926,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "edb00412-b0b0-4de1-890a-513eb07e5b37",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797512007.9581308,
+        "updated": 1797512008.3155434,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "3a6d5401-3fea-416b-b5cc-941b4e613b06",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511916.1741807,
+        "updated": 1797511916.5225532,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8b4f34e9-0633-4d04-8aa2-1c80df0d45c6",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511913.994359,
+        "updated": 1797511914.3060923,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "89111ad2-0258-4908-bcd3-70374adfd635",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511911.9873302,
+        "updated": 1797511912.29063,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "48dc7c93-b507-4c65-b9a3-fc63e148f4c8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511910.333006,
+        "updated": 1797511910.674135,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "926d7fc9-0fd8-428f-b8fc-924d190f05f9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511907.90615,
+        "updated": 1797511908.2570038,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "7f4032cb-8e2d-435e-b5f2-1fee8990f4d4",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511905.9958806,
+        "updated": 1797511906.2466109,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "b07d6448-f96b-46ce-ba12-1c7f60efeba1",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511904.5511773,
+        "updated": 1797511904.8394246,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "332e73ea-f462-4c4c-aaeb-f2da43c70ee9",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797511902.6490595,
+        "updated": 1797511903.0275848,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "0eded096-8ee1-4f46-a137-0d5ba75bb1ef",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511897.861081,
+        "updated": 1797511898.2020516,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      }
+    ],
+    "events": [
+      {
+        "id": 6,
+        "ts": 1797514948.5358956,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 5,
+        "ts": 1797514947.7197573,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      },
+      {
+        "id": 4,
+        "ts": 1797512021.123415,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 3,
+        "ts": 1797512019.5041587,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      },
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 0
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 3,
+        "ts": 1797514948.5356832,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 31.4,
+          "simulated": false
+        }
+      },
+      {
+        "id": 2,
+        "ts": 1797512021.1233354,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.9,
+          "simulated": false
+        }
+      },
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "gateway_restored": true,
+  "completed_utc": "2026-12-17T13:42:31.572050+00:00",
+  "user_confirmed_loaded_watchdog_passed": true,
+  "user_confirmation_recorded_utc": "2026-12-17T13:43:19.819898+00:00",
+  "later_activity_note": {
+    "checked_utc": "2026-12-17T13:43:45.279082+00:00",
+    "commands_after_test": [
+      {
+        "id": "1ea9f8bb-7d0e-44ab-8ef9-06c36eb4a6ef",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797515019.6289926
+      },
+      {
+        "id": "f2d1ae19-6610-4835-8692-77c9a9a0c8c6",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797515017.4510694
+      },
+      {
+        "id": "bc7a2c0f-ee29-4653-9a13-ba9b4927e0ef",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797515000.9101686
+      },
+      {
+        "id": "ceb678e6-29c0-4f60-abfd-67d09ee6e8c3",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514998.493149
+      },
+      {
+        "id": "d8b73c9b-5bee-4093-b10f-3b5e6831a410",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514984.2826338
+      },
+      {
+        "id": "2bec2c07-508b-4b0d-ac42-d90327fbbcc5",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514982.676266
+      },
+      {
+        "id": "3f9e8682-0ce3-4712-a05b-1047ec00f94c",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514975.972704
+      },
+      {
+        "id": "2e7d38c0-0062-4292-97a9-fd86285905d7",
+        "source": "dashboard",
+        "params": {
+          "channel": 1,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514973.3936443
+      },
+      {
+        "id": "8fcc95a2-55ca-4591-a7b4-f3d570e8ec29",
+        "source": "dashboard",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797514971.9636734
+      },
+      {
+        "id": "4c8ecd97-ff47-4135-b82a-aca253a43a39",
+        "source": "dashboard",
+        "params": {
+          "channel": 2,
+          "value": true
+        },
+        "status": "acknowledged",
+        "created": 1797514968.8470764
+      }
+    ],
+    "note": "Fresh dashboard-origin command IDs after the recorded restart verification are separate from the completed watchdog trial, not a replay of its ON IDs."
+  }
+}

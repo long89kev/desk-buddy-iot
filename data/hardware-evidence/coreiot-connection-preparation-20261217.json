@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-17T13:53:53.179487+00:00",
+  "mqtt_host": "app.coreiot.io",
+  "mqtt_port": 8883,
+  "tls": true,
+  "tls_probe": "TLSv1.3, default certificate validation succeeded",
+  "paho_mqtt_version": "2.1.0",
+  "local_gateway_url": "http://127.0.0.1:8766",
+  "local_hardware_nodes_online": true,
+  "cloud_connected": false,
+  "browser_state": "CoreIOT Devices URL redirected to login; local connection form expanded, TLS checked, port 8883",
+  "token_read_or_saved": false,
+  "dashboard_candidate": "coreiot/import/desk_buddy_dashboard_vi_status_fix.json",
+  "limits": "TCP/TLS reachability is not MQTT authentication or telemetry persistence."
+}

@@ -1,0 +1,155 @@
+{
+  "started_utc": "2026-12-17T12:43:27.615310+00:00",
+  "completed_utc": "2026-12-17T12:43:43.630919+00:00",
+  "port": "/dev/ttyACM0",
+  "board_mac": "14:63:93:24:28:80",
+  "target": "s3_lab_relays",
+  "user_confirmed": "Module powered, jumper H from preceding turn, all four channel LEDs OFF, no loads connected; explicitly requested 2-second pulse on each channel",
+  "serial_sequence_completed": true,
+  "channels": [
+    {
+      "channel": 1,
+      "gpio": 4,
+      "on_utc": "2026-12-17T12:43:27.621122+00:00",
+      "off_utc": "2026-12-17T12:43:29.621423+00:00",
+      "serial_on_to_off_s": 2.0,
+      "serial_off_confirmed": true
+    },
+    {
+      "channel": 2,
+      "gpio": 5,
+      "on_utc": "2026-12-17T12:43:31.623215+00:00",
+      "off_utc": "2026-12-17T12:43:33.623076+00:00",
+      "serial_on_to_off_s": 2.0,
+      "serial_off_confirmed": true
+    },
+    {
+      "channel": 3,
+      "gpio": 6,
+      "on_utc": "2026-12-17T12:43:35.625227+00:00",
+      "off_utc": "2026-12-17T12:43:37.624861+00:00",
+      "serial_on_to_off_s": 2.0,
+      "serial_off_confirmed": true
+    },
+    {
+      "channel": 4,
+      "gpio": 7,
+      "on_utc": "2026-12-17T12:43:39.627069+00:00",
+      "off_utc": "2026-12-17T12:43:41.626811+00:00",
+      "serial_on_to_off_s": 2.0,
+      "serial_off_confirmed": true
+    }
+  ],
+  "records": [
+    {
+      "utc": "2026-12-17T12:43:27.615570+00:00",
+      "monotonic_s": 5774.608818,
+      "kind": "command",
+      "value": "0"
+    },
+    {
+      "utc": "2026-12-17T12:43:27.616999+00:00",
+      "monotonic_s": 5774.610253,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:43:27.617043+00:00",
+      "monotonic_s": 5774.610288,
+      "kind": "command",
+      "value": "m"
+    },
+    {
+      "utc": "2026-12-17T12:43:27.618982+00:00",
+      "monotonic_s": 5774.612235,
+      "kind": "serial",
+      "line": "Wi-Fi STA MAC: 14:63:93:24:28:80"
+    },
+    {
+      "utc": "2026-12-17T12:43:27.619022+00:00",
+      "monotonic_s": 5774.612268,
+      "kind": "command",
+      "value": "1"
+    },
+    {
+      "utc": "2026-12-17T12:43:27.621122+00:00",
+      "monotonic_s": 5774.614395,
+      "kind": "serial",
+      "line": "OUT1 (GPIO4) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:43:29.621423+00:00",
+      "monotonic_s": 5776.614692,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:43:31.621688+00:00",
+      "monotonic_s": 5778.614969,
+      "kind": "command",
+      "value": "2"
+    },
+    {
+      "utc": "2026-12-17T12:43:31.623215+00:00",
+      "monotonic_s": 5778.616494,
+      "kind": "serial",
+      "line": "OUT2 (GPIO5) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:43:33.623076+00:00",
+      "monotonic_s": 5780.616349,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:43:35.623314+00:00",
+      "monotonic_s": 5782.616591,
+      "kind": "command",
+      "value": "3"
+    },
+    {
+      "utc": "2026-12-17T12:43:35.625227+00:00",
+      "monotonic_s": 5782.61851,
+      "kind": "serial",
+      "line": "OUT3 (GPIO6) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:43:37.624861+00:00",
+      "monotonic_s": 5784.618123,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:43:39.625245+00:00",
+      "monotonic_s": 5786.618552,
+      "kind": "command",
+      "value": "4"
+    },
+    {
+      "utc": "2026-12-17T12:43:39.627069+00:00",
+      "monotonic_s": 5786.620339,
+      "kind": "serial",
+      "line": "OUT4 (GPIO7) ON for 2 s"
+    },
+    {
+      "utc": "2026-12-17T12:43:41.626811+00:00",
+      "monotonic_s": 5788.620078,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:43:43.627078+00:00",
+      "monotonic_s": 5790.620346,
+      "kind": "command",
+      "value": "0"
+    },
+    {
+      "utc": "2026-12-17T12:43:43.628655+00:00",
+      "monotonic_s": 5790.621914,
+      "kind": "serial",
+      "line": "OUT1-OUT4 OFF"
+    }
+  ],
+  "physical_observation": "User later reported relay module was not powered during this run. Serial/GPIO command log remains valid, but this run does not validate physical relays.",
+  "final_state_requested": "all OFF"
+}

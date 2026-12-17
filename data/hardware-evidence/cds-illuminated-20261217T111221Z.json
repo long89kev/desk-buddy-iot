@@ -1,0 +1,71 @@
+{
+  "phase": "User confirmed phone flashlight illuminating CdS from 5-10 cm and held still",
+  "port": "/dev/ttyACM0",
+  "records": [
+    {
+      "utc": "2026-12-17T11:12:05.449374+00:00",
+      "line": "0 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:12:07.870888+00:00",
+      "line": "DHT22: 31.20 C, 56.90 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:12:10.371657+00:00",
+      "line": "DHT22: 31.20 C, 56.20 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:12:12.872794+00:00",
+      "line": "DHT22: 31.20 C, 56.10 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:12:15.373789+00:00",
+      "line": "DHT22: 31.30 C, 56.10 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:12:17.874951+00:00",
+      "line": "DHT22: 31.30 C, 56.10 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:12:20.375798+00:00",
+      "line": "DHT22: 31.30 C, 56.20 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    }
+  ],
+  "samples": [
+    {
+      "utc": "2026-12-17T11:12:05.449374+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:12:07.870888+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:12:10.371657+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:12:12.872794+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:12:15.373789+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:12:17.874951+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:12:20.375798+00:00",
+      "mv": 0,
+      "brightness_percent_rounded": 100
+    }
+  ]
+}

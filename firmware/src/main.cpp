@@ -6,7 +6,7 @@
 #include "relay_logic.h"
 #if ROLE_YOLO && !DEMO_TELEMETRY
 #include "environment_sensors.h"
-static EnvironmentSensors environmentSensors(Wire);
+static EnvironmentSensors environmentSensors;
 #endif
 #if __has_include("config.local.h")
 #include "config.local.h"

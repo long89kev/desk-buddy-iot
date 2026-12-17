@@ -1,0 +1,41 @@
+{
+  "checked_utc": "2026-12-17T13:25:08.487277+00:00",
+  "user_reported": "LED channel 1 wired per prior guide, USB/5V restored to boards and relay module; 12V load supply not connected",
+  "mode": "hardware",
+  "devices": [
+    {
+      "id": "desk-main",
+      "name": "ESP32-S3 · cảm biến",
+      "online": true,
+      "enabled": true,
+      "last_seen": 1797513907.9675086,
+      "simulated": false
+    },
+    {
+      "id": "relay-s3",
+      "name": "ESP32-S3 · điều khiển",
+      "online": true,
+      "enabled": true,
+      "last_seen": 1797513907.5667033,
+      "simulated": false
+    }
+  ],
+  "relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "pending_commands": [],
+  "transport": {
+    "status": "connected",
+    "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+    "invalid_frames": 0
+  },
+  "sensors": {
+    "temperature": 31.3,
+    "humidity": 56.7,
+    "light": 68
+  },
+  "limits": "API cannot inspect wiring, polarity or actual load-supply voltage."
+}

@@ -1,0 +1,656 @@
+{
+  "checked_utc": "2026-12-17T12:48:39.516378+00:00",
+  "url": "http://127.0.0.1:8766",
+  "before": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797511711.8121302,
+    "started": 1797511689.6648166,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797511711.1688132,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797511711.5695083,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 30.7,
+      "humidity": 55.4,
+      "light": 70
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797511690.8759925,
+        "temperature": 30.6,
+        "humidity": 56,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511693.2924492,
+        "temperature": 30.7,
+        "humidity": 55.9,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511695.903402,
+        "temperature": 30.7,
+        "humidity": 55.8,
+        "light": 71,
+        "simulated": false
+      },
+      {
+        "ts": 1797511698.314609,
+        "temperature": 30.7,
+        "humidity": 55.7,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511700.9225147,
+        "temperature": 30.6,
+        "humidity": 55.6,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511703.3290124,
+        "temperature": 30.7,
+        "humidity": 55.5,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511705.9399161,
+        "temperature": 30.6,
+        "humidity": 55.3,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511708.3503714,
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511710.962267,
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70,
+        "simulated": false
+      }
+    ],
+    "commands": [],
+    "events": [
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 1
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "off_commands": [
+    {
+      "id": "8f69d015-7343-45b7-8cf4-2870b1fe7ae8",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 1,
+        "value": false
+      },
+      "status": "acknowledged",
+      "created": 1797511711.8138657,
+      "updated": 1797511712.171047,
+      "source": "dashboard",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": null
+    },
+    {
+      "id": "a141bf35-cc9d-4758-bedc-41a4435a2a08",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 2,
+        "value": false
+      },
+      "status": "acknowledged",
+      "created": 1797511712.2771862,
+      "updated": 1797511712.5781274,
+      "source": "dashboard",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": null
+    },
+    {
+      "id": "ae4b3df6-db04-4f94-8208-88193cd910df",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 3,
+        "value": false
+      },
+      "status": "acknowledged",
+      "created": 1797511712.585443,
+      "updated": 1797511712.9810662,
+      "source": "dashboard",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": null
+    },
+    {
+      "id": "9b43c62d-48fc-4b09-b459-9cf2d09ca9ce",
+      "device": "relay-s3",
+      "method": "setRelay",
+      "params": {
+        "channel": 4,
+        "value": false
+      },
+      "status": "acknowledged",
+      "created": 1797511713.0449529,
+      "updated": 1797511713.3881795,
+      "source": "dashboard",
+      "message": "Bo relay đã xác nhận GPIO",
+      "cloud_id": null
+    }
+  ],
+  "samples": [
+    {
+      "ts": 1797511713.5040517,
+      "devices": [
+        {
+          "id": "desk-main",
+          "name": "ESP32-S3 · cảm biến",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511713.393801,
+          "simulated": false
+        },
+        {
+          "id": "relay-s3",
+          "name": "ESP32-S3 · điều khiển",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511713.3881795,
+          "simulated": false
+        }
+      ],
+      "sensors": {
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70
+      },
+      "relays": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "transport": {
+        "status": "connected",
+        "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+        "invalid_frames": 1
+      }
+    },
+    {
+      "ts": 1797511715.5062249,
+      "devices": [
+        {
+          "id": "desk-main",
+          "name": "ESP32-S3 · cảm biến",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511715.1995206,
+          "simulated": false
+        },
+        {
+          "id": "relay-s3",
+          "name": "ESP32-S3 · điều khiển",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511714.5981913,
+          "simulated": false
+        }
+      ],
+      "sensors": {
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70
+      },
+      "relays": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "transport": {
+        "status": "connected",
+        "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+        "invalid_frames": 1
+      }
+    },
+    {
+      "ts": 1797511717.5092192,
+      "devices": [
+        {
+          "id": "desk-main",
+          "name": "ESP32-S3 · cảm biến",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511717.2092166,
+          "simulated": false
+        },
+        {
+          "id": "relay-s3",
+          "name": "ESP32-S3 · điều khiển",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511716.608045,
+          "simulated": false
+        }
+      ],
+      "sensors": {
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70
+      },
+      "relays": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "transport": {
+        "status": "connected",
+        "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+        "invalid_frames": 1
+      }
+    },
+    {
+      "ts": 1797511719.5128872,
+      "devices": [
+        {
+          "id": "desk-main",
+          "name": "ESP32-S3 · cảm biến",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511719.2200766,
+          "simulated": false
+        },
+        {
+          "id": "relay-s3",
+          "name": "ESP32-S3 · điều khiển",
+          "online": true,
+          "enabled": true,
+          "last_seen": 1797511718.618583,
+          "simulated": false
+        }
+      ],
+      "sensors": {
+        "temperature": 30.7,
+        "humidity": 55.2,
+        "light": 70
+      },
+      "relays": {
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "transport": {
+        "status": "connected",
+        "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+        "invalid_frames": 1
+      }
+    }
+  ],
+  "after": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797511719.51521,
+    "started": 1797511689.6648166,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797511719.2200766,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797511718.618583,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 30.7,
+      "humidity": 55.2,
+      "light": 70
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797511690.8759925,
+        "temperature": 30.6,
+        "humidity": 56,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511693.2924492,
+        "temperature": 30.7,
+        "humidity": 55.9,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511695.903402,
+        "temperature": 30.7,
+        "humidity": 55.8,
+        "light": 71,
+        "simulated": false
+      },
+      {
+        "ts": 1797511698.314609,
+        "temperature": 30.7,
+        "humidity": 55.7,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511700.9225147,
+        "temperature": 30.6,
+        "humidity": 55.6,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511703.3290124,
+        "temperature": 30.7,
+        "humidity": 55.5,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511705.9399161,
+        "temperature": 30.6,
+        "humidity": 55.3,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511708.3503714,
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511710.962267,
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511713.393801,
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511715.8007169,
+        "temperature": 30.7,
+        "humidity": 55.4,
+        "light": 70,
+        "simulated": false
+      },
+      {
+        "ts": 1797511718.412319,
+        "temperature": 30.7,
+        "humidity": 55.2,
+        "light": 70,
+        "simulated": false
+      }
+    ],
+    "commands": [
+      {
+        "id": "9b43c62d-48fc-4b09-b459-9cf2d09ca9ce",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 4,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511713.0449529,
+        "updated": 1797511713.3881795,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "ae4b3df6-db04-4f94-8208-88193cd910df",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 3,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511712.585443,
+        "updated": 1797511712.9810662,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "a141bf35-cc9d-4758-bedc-41a4435a2a08",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 2,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511712.2771862,
+        "updated": 1797511712.5781274,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      },
+      {
+        "id": "8f69d015-7343-45b7-8cf4-2870b1fe7ae8",
+        "device": "relay-s3",
+        "method": "setRelay",
+        "params": {
+          "channel": 1,
+          "value": false
+        },
+        "status": "acknowledged",
+        "created": 1797511711.8138657,
+        "updated": 1797511712.171047,
+        "source": "dashboard",
+        "message": "Bo relay đã xác nhận GPIO",
+        "cloud_id": null
+      }
+    ],
+    "events": [
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 1
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "limits": "OFF commands verify gateway/USB/ESP-NOW/GPIO application ACK, not relay contact measurement. Does not validate ON through gateway or communication watchdog."
+}

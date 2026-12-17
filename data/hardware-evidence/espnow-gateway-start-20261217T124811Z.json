@@ -1,0 +1,131 @@
+{
+  "checked_utc": "2026-12-17T12:48:11.211456+00:00",
+  "gateway_pid": 135707,
+  "url": "http://127.0.0.1:8766",
+  "sensor_upload_success": true,
+  "sensor_binary_sha256": "ecbd51ae91f7a823ab8b9ce46356ff932830365c908eeb2749469d790d1e180e",
+  "sensor_upload_log": "data/hardware-evidence/sensor-main-upload-20261217T124811Z.log",
+  "state": {
+    "app": "desk-buddy",
+    "mode": "hardware",
+    "ts": 1797511691.209918,
+    "started": 1797511689.6648166,
+    "devices": [
+      {
+        "id": "desk-main",
+        "name": "ESP32-S3 · cảm biến",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797511690.8759925,
+        "simulated": false
+      },
+      {
+        "id": "relay-s3",
+        "name": "ESP32-S3 · điều khiển",
+        "online": true,
+        "enabled": true,
+        "last_seen": 1797511690.4752562,
+        "simulated": false
+      }
+    ],
+    "sensors": {
+      "temperature": 30.6,
+      "humidity": 56,
+      "light": 70
+    },
+    "relays": {
+      "1": false,
+      "2": false,
+      "3": false,
+      "4": false
+    },
+    "history": [
+      {
+        "ts": 1797511690.8759925,
+        "temperature": 30.6,
+        "humidity": 56,
+        "light": 70,
+        "simulated": false
+      }
+    ],
+    "commands": [],
+    "events": [
+      {
+        "id": 2,
+        "ts": 1797511691.082247,
+        "kind": "warning",
+        "message": "Nhiệt độ vượt 30 °C. Kiểm tra thông gió tại bàn."
+      },
+      {
+        "id": 1,
+        "ts": 1797511689.6649039,
+        "kind": "info",
+        "message": "Chế độ phần cứng: đang chờ USB Serial."
+      }
+    ],
+    "simulation": {
+      "scenario": "normal",
+      "auto_off": false
+    },
+    "pomodoro": {
+      "status": "idle",
+      "duration": 1500,
+      "remaining": 1500,
+      "deadline": null,
+      "sessions": 0
+    },
+    "cloud": {
+      "status": "disabled",
+      "message": "Chưa cấu hình",
+      "last_publish": null
+    },
+    "transport": {
+      "status": "connected",
+      "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_7C:E8:B1:B2:6C:CC-if00",
+      "invalid_frames": 1
+    },
+    "ai": {
+      "status": "disabled",
+      "source": null,
+      "replay": false,
+      "model": "opencv-hog-svm-inria-64x128",
+      "session": null,
+      "presence": null,
+      "count": null,
+      "svm_score": null,
+      "inference_ms": null,
+      "last_seen": null,
+      "frame": null,
+      "absence_s": 0,
+      "away": false,
+      "error": null,
+      "policy": {
+        "confirm_samples": 3,
+        "away_after_s": 30,
+        "auto_off": false
+      },
+      "telemetry": {
+        "ai_online": false,
+        "ai_status": "disabled",
+        "ai_model": "opencv-hog-svm-inria-64x128",
+        "ai_replay": false,
+        "ai_simulated": false,
+        "ai_source": "none",
+        "ai_away_threshold_s": 30
+      }
+    },
+    "detected_events": [
+      {
+        "id": 1,
+        "ts": 1797511691.0821543,
+        "source": "desk-main",
+        "kind": "temperature_high",
+        "data": {
+          "temperature": 30.6,
+          "simulated": false
+        }
+      }
+    ]
+  },
+  "notes": "Hardware mode, cloud configuration absent in launched process; no ON commands sent in this integration check."
+}

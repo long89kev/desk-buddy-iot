@@ -1,0 +1,50 @@
+{
+  "port": "/dev/ttyACM0",
+  "phase": "ambient baseline; user has not yet been instructed to cover or illuminate",
+  "records": [
+    {
+      "utc": "2026-12-17T11:09:54.259990+00:00",
+      "line": "IO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:09:54.260290+00:00",
+      "line": "DHT22: 31.00 C, 56.10 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:09:54.260473+00:00",
+      "line": "Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:09:54.260838+00:00",
+      "line": "DHT22 DATA=GPIO11, VCC=3V3, GND=GND; pull DATA up to 3V3 with 10k ohm if absent on module."
+    },
+    {
+      "utc": "2026-12-17T11:09:54.260970+00:00",
+      "line": "CdS AO=GPIO4, VCC=3V3, GND=GND."
+    },
+    {
+      "utc": "2026-12-17T11:09:54.261199+00:00",
+      "line": "DHT22 is NOT I2C. First read after 2 s, then every 2.5 s."
+    },
+    {
+      "utc": "2026-12-17T11:09:55.319409+00:00",
+      "line": "DHT22: 31.00 C, 56.40 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:09:57.820431+00:00",
+      "line": "DHT22: 31.00 C, 56.60 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:10:00.321432+00:00",
+      "line": "DHT22: 31.00 C, 56.50 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:10:02.822295+00:00",
+      "line": "DHT22: 31.00 C, 56.70 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    },
+    {
+      "utc": "2026-12-17T11:10:05.323095+00:00",
+      "line": "DHT22: 31.00 C, 56.70 %RH | Light AO GPIO4: 0 mV -> 100 % bright"
+    }
+  ]
+}

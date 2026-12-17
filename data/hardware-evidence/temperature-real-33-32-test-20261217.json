@@ -1,0 +1,116 @@
+{
+  "prepared_at": "2026-12-17T14:26:11.313669+00:00",
+  "user_requested_temporary_thresholds": true,
+  "source": "real DHT22 desk-main, hardware mode, simulated=false",
+  "normal_thresholds": {
+    "create_above": 30,
+    "clear_at_or_below": 29
+  },
+  "temporary_thresholds": {
+    "create_above": 33,
+    "clear_at_or_below": 32
+  },
+  "changed_nodes_only": [
+    1,
+    2
+  ],
+  "connections_preserved": true,
+  "root_changed": false,
+  "create_clear_action_nodes_changed": false,
+  "notification_template_changed": false,
+  "existing_details_and_notification_text": "Original 30/29 threshold metadata and notification text retained; do not use these fields as test threshold evidence. Effective filter scripts and saved export define 33/32 test.",
+  "baseline_ui": {
+    "temperature": 31.3,
+    "alarm_status": "Cleared Unacknowledged",
+    "alarm_created_local": "2026-12-17 20:56:38"
+  },
+  "baseline_clear_method": "automatic incoming real telemetry after changing clear filter; not manual Clear and not a physical cooldown proof",
+  "user_action": "Đang làm ấm DHT22 bằng bàn tay",
+  "physical_heat_cycle": "passed one real heat/cool cycle with temporary 33/32 thresholds",
+  "restoration": {
+    "status": "completed",
+    "create_above": 30,
+    "clear_at_or_below": 29,
+    "node_names_restored": true,
+    "saved_export_matches_original_except_null_ui_fields": true,
+    "connections_preserved": true,
+    "verified_at": "2026-12-17T14:33:20.756386+00:00",
+    "expected_new_alarm_notification_local": "2026-12-17 21:32:53",
+    "reason": "Room remains above 30C after restoring normal thresholds"
+  },
+  "alarm_new": {
+    "created_local": "2026-12-17 21:28:01",
+    "type": "DeskBuddy High Temperature",
+    "originator": "desk-main",
+    "severity": "Major",
+    "status": "Active Unacknowledged",
+    "temperature_ui": 33.4
+  },
+  "notification_new": {
+    "received_local": "2026-12-17 21:28:01",
+    "subject": "DeskBuddy: cảnh báo nhiệt độ",
+    "message": "Nhiệt độ bàn vượt 30 °C. Mở dashboard local để kiểm tra",
+    "companion_default_new_alarm": true,
+    "inbox_total_unread_before_hold": 5,
+    "agent_readback": true
+  },
+  "first_push": {
+    "sha": "6722eb47720ae77ae7d5ff694977a6b677848862",
+    "branch": "main",
+    "repository": "long89kev/desk-buddy-demo-private",
+    "private": true
+  },
+  "updated_at": "2026-12-17T14:28:36.339074+00:00",
+  "no_repeat_ui_readback": {
+    "checked_at": "2026-12-17T14:29:33.097602+00:00",
+    "new_alarm_created_local": "2026-12-17 21:28:01",
+    "inbox_unread_count": 5,
+    "deskbuddy_messages_for_this_creation": 1,
+    "default_new_alarm_messages_for_this_creation": 1,
+    "method": "Reload Inbox after >60 seconds since creation; no mark-read or deletion; count unchanged",
+    "limit": "Measured temperature had already drifted below 33 but remained above clear boundary during observation; does not prove continuous temperature >33 for 60 seconds."
+  },
+  "user_confirmed_notification_received": true,
+  "user_confirmed_hand_removed": true,
+  "user_confirmation_at": "2026-12-17T14:29:50.370088+00:00",
+  "cooldown_ui": {
+    "temperature": 31.9,
+    "alarm_created_local": "2026-12-17 21:28:01",
+    "alarm_status": "Cleared Unacknowledged",
+    "default_clear_notification_local": "2026-12-17 21:31:32",
+    "manual_clear_used": false
+  },
+  "hysteresis_ui": {
+    "temperature": 32.1,
+    "alarm_status": "Active Unacknowledged"
+  },
+  "test_limitations": [
+    "One physical cycle at temporary 33/32 thresholds, not a physical <=29C test",
+    "No claim of continuous >33C for 60 seconds; observed no repeated DeskBuddy notification during active alarm",
+    "Original notification text and alarm details mention 30/29 throughout test; effective filters exported separately"
+  ],
+  "final_sensors": {
+    "temperature": 31.6,
+    "humidity": 52,
+    "light": 71
+  },
+  "final_relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "final_cloud": {
+    "status": "connected",
+    "message": "MQTT đã kết nối",
+    "last_publish": 1797518000.026807,
+    "host": "app.coreiot.io",
+    "port": 8883,
+    "tls": true,
+    "last_broker_ack": 1797518000.700904,
+    "last_gateway_ack": 1797518000.700904,
+    "last_telemetry_ack": 1797518000.0866547,
+    "gateway_last_publish": 1797518000.6340497,
+    "ack_count": 1317
+  }
+}

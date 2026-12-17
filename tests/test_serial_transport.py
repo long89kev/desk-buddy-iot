@@ -74,8 +74,8 @@ class DecoderTests(unittest.TestCase):
         for frame in bad:
             with self.subTest(frame=frame),self.assertRaises(ValueError):validate_frame(frame)
 
-    def test_light_is_relative_percent_from_dht20_bridge_frame(self):
-        # Same shape the bridge firmware prints: DHT20 rounded to 0.1, light as integer 0-100 %.
+    def test_light_is_relative_percent_from_dht22_bridge_frame(self):
+        # Same shape the bridge firmware prints: DHT22 rounded to 0.1, light as integer 0-100 %.
         frame={'v':1,'type':'telemetry','device':'desk-main','simulated':False,
                'values':{'temperature':27.3,'humidity':58.1,'light':0}}
         validate_frame(frame)

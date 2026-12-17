@@ -1,0 +1,43 @@
+{
+  "checked_utc": "2026-12-17T12:35:02.146448+00:00",
+  "acceptance_case": "H03",
+  "functional_response_passed": true,
+  "wiring": "User reports replacement CdS module VCC 3V3, GND GND, AO GPIO4",
+  "method": "User confirmed cover/flashlight conditions; agent read real USB Serial; baseline illumination not specified",
+  "phases": {
+    "baseline": {
+      "source": "data/hardware-evidence/cds-retest-20261217T123237Z.json",
+      "source_sha256": "4109dfc118b077d69847c0dac6a2169ac316498f77550a450fda00aeab4cc454",
+      "condition": "User requested retest; current illumination and any wiring changes not specified",
+      "count": 9,
+      "min_mv": 1048,
+      "max_mv": 1249,
+      "min_brightness_percent": 62,
+      "max_brightness_percent": 68,
+      "dht_read_failures": 0
+    },
+    "covered": {
+      "source": "data/hardware-evidence/cds-covered-working-ao-20261217T123336Z.json",
+      "source_sha256": "794d6c97062e1b88b677783dbabd6daa3c6b54b236c3981215abd6d4b2ea4608",
+      "condition": "User confirms quang tro fully covered and held still; follows baseline 1048-1249 mV",
+      "count": 7,
+      "min_mv": 2451,
+      "max_mv": 2517,
+      "min_brightness_percent": 24,
+      "max_brightness_percent": 26,
+      "dht_read_failures": 0
+    },
+    "illuminated": {
+      "source": "data/hardware-evidence/cds-illuminated-working-ao-20261217T123435Z.json",
+      "source_sha256": "5cd2069f86d22f1a8ca355677a2b6376edbf8a8100ea13a9df64657d46626e26",
+      "condition": "User confirms cover removed and phone flashlight illuminating quang tro, held still; after confirmed covered capture 2451-2517 mV",
+      "count": 11,
+      "min_mv": 180,
+      "max_mv": 284,
+      "min_brightness_percent": 91,
+      "max_brightness_percent": 95,
+      "dht_read_failures": 0
+    }
+  },
+  "limits": "Relative brightness only; not lux. Not a calibration, accuracy, long-term reliability or cloud test. Earlier zero-AO failure cause remains unconfirmed."
+}

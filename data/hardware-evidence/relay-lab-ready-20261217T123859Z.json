@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-12-17T12:39:07.911503+00:00",
+  "port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_14:63:93:24:28:80-if00",
+  "target": "s3_lab_relays",
+  "binary_sha256": "abed2b3e0746e4eb0e377467b5e5e63076bd5d6d7e8644ad0fb5c64aa384271e",
+  "upload_success": true,
+  "flash_hash_verified": true,
+  "upload_log": "data/hardware-evidence/relay-lab-upload-20261217T123859Z.log",
+  "user_confirmed": "Second S3 only attached to laptop; relay module connected, jumper H, no loads",
+  "serial_commands": "0m? (all OFF, MAC, help)",
+  "on_commands_sent": false,
+  "records": [
+    {
+      "utc": "2026-12-17T12:38:59.869638+00:00",
+      "line": "OUT1-OUT4 OFF"
+    },
+    {
+      "utc": "2026-12-17T12:38:59.871741+00:00",
+      "line": "Wi-Fi STA MAC: 14:63:93:24:28:80"
+    },
+    {
+      "utc": "2026-12-17T12:38:59.874037+00:00",
+      "line": "1-4 = pulse one relay for 2 s; 0 = all OFF; m = Wi-Fi STA MAC; ? = help"
+    }
+  ],
+  "limits": "Serial OFF is firmware output intent. Physical relay OFF, supply voltage and contact state require user measurement/observation."
+}

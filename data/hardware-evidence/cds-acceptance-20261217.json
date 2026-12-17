@@ -1,0 +1,101 @@
+{
+  "checked_utc": "2026-12-17T11:12:42.585927+00:00",
+  "wiring_user_confirmed": "CdS VCC 3V3, GND GND, AO GPIO4",
+  "ambient": {
+    "count": 7,
+    "min_mv": 0,
+    "max_mv": 0,
+    "display_percent": [
+      100
+    ]
+  },
+  "covered_user_confirmed": {
+    "count": 13,
+    "min_mv": 1,
+    "max_mv": 4,
+    "display_percent": [
+      100
+    ]
+  },
+  "phone_flashlight_user_confirmed": {
+    "count": 7,
+    "min_mv": 0,
+    "max_mv": 0,
+    "display_percent": [
+      100
+    ]
+  },
+  "sources": [
+    "data/hardware-evidence/cds-baseline-20261217T111006Z.json",
+    "data/hardware-evidence/cds-transition-20261217T111019Z.jsonl",
+    "data/hardware-evidence/cds-illuminated-20261217T111221Z.json"
+  ],
+  "result": "Not accepted. AO remains near zero; no sufficiently clear light/dark response. Wiring, module and ADC path require inspection; do not change polarity to mask missing dynamic range.",
+  "covered_samples": [
+    {
+      "utc": "2026-12-17T11:10:50.340653+00:00",
+      "mv": 2,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:10:52.841740+00:00",
+      "mv": 4,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:10:55.342617+00:00",
+      "mv": 3,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:10:57.843667+00:00",
+      "mv": 2,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:00.344558+00:00",
+      "mv": 1,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:02.845284+00:00",
+      "mv": 2,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:05.346604+00:00",
+      "mv": 2,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:07.847401+00:00",
+      "mv": 1,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:10.348532+00:00",
+      "mv": 1,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:12.850435+00:00",
+      "mv": 1,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:15.350383+00:00",
+      "mv": 1,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:17.851284+00:00",
+      "mv": 1,
+      "brightness_percent_rounded": 100
+    },
+    {
+      "utc": "2026-12-17T11:11:20.352619+00:00",
+      "mv": 2,
+      "brightness_percent_rounded": 100
+    }
+  ]
+}

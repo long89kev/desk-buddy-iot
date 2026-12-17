@@ -1,0 +1,147 @@
+{
+  "checked_utc": "2026-12-17T13:02:33.927877+00:00",
+  "acceptance_case": "H05",
+  "passed": true,
+  "method": "Commands from local gateway through USB bridge/ESP-NOW; user physically measures isolated COM-NO with continuity meter; no loads connected",
+  "channels": [
+    {
+      "channel": 1,
+      "source": "data/hardware-evidence/relay-ch1-contact-test-20261217T125732Z.json",
+      "source_sha256": "babd7dda57e738475557b99960657c475eab9623187cdf6ba0bd60bb7c6377c6",
+      "hold_after_on_ack_s": 8,
+      "commands": [
+        {
+          "id": "cd5cd850-b0d3-43ec-b653-95261fed1a6c",
+          "params": {
+            "channel": 1,
+            "value": true
+          },
+          "status": "acknowledged",
+          "created": 1797512252.2416742,
+          "updated": 1797512252.5468926
+        },
+        {
+          "id": "5986c7fe-cb60-4b0f-a19e-04dd6153efac",
+          "params": {
+            "channel": 1,
+            "value": false
+          },
+          "status": "acknowledged",
+          "created": 1797512260.5563428,
+          "updated": 1797512260.7889686
+        }
+      ],
+      "user_meter_observation": "User confirmed ON: continuity beep / near 0 ohms; OFF: no beep / OL.",
+      "passed": true
+    },
+    {
+      "channel": 2,
+      "source": "data/hardware-evidence/relay-ch2-contact-repeat-20261217T125939Z.json",
+      "source_sha256": "5d756361dc98ad9d313df088c6aa34de47a7be0ce0fd5ee8a3befe41a2f598e9",
+      "hold_after_on_ack_s": 8,
+      "commands": [
+        {
+          "id": "e80339c1-f278-4c11-9f34-b680725ed645",
+          "params": {
+            "channel": 2,
+            "value": true
+          },
+          "status": "acknowledged",
+          "created": 1797512384.8122735,
+          "updated": 1797512385.1616604
+        },
+        {
+          "id": "9ae622c3-7c60-4865-a511-4be54488e888",
+          "params": {
+            "channel": 2,
+            "value": false
+          },
+          "status": "acknowledged",
+          "created": 1797512393.2282271,
+          "updated": 1797512393.5953891
+        }
+      ],
+      "user_meter_observation": "User confirmed repeat ON: beep/near 0 ohms; OFF: no beep/OL.",
+      "passed": true
+    },
+    {
+      "channel": 3,
+      "source": "data/hardware-evidence/relay-ch3-contact-test-20261217T130040Z.json",
+      "source_sha256": "b0a1735b9a259350411c7d4ccce150972402c68052ce844193969aa0e8c9c9f6",
+      "hold_after_on_ack_s": 8,
+      "commands": [
+        {
+          "id": "19f7fd0f-4313-4063-af83-20a85988e2f2",
+          "params": {
+            "channel": 3,
+            "value": true
+          },
+          "status": "acknowledged",
+          "created": 1797512440.7570422,
+          "updated": 1797512440.999477
+        },
+        {
+          "id": "1a756983-9d5c-4e24-bc3c-d349eb42e4a1",
+          "params": {
+            "channel": 3,
+            "value": false
+          },
+          "status": "acknowledged",
+          "created": 1797512449.069487,
+          "updated": 1797512449.4462292
+        }
+      ],
+      "user_meter_observation": "User confirmed ON: beep/near 0 ohms; OFF: no beep/OL.",
+      "passed": true
+    },
+    {
+      "channel": 4,
+      "source": "data/hardware-evidence/relay-ch4-contact-test-20261217T130144Z.json",
+      "source_sha256": "c2d04c5351b68d4f36756ea1a3ec7fe88b4f61ea7149a070fa55614b07d263d4",
+      "hold_after_on_ack_s": 8,
+      "commands": [
+        {
+          "id": "16ee59eb-7ced-4cdd-b66f-d5c48696651a",
+          "params": {
+            "channel": 4,
+            "value": true
+          },
+          "status": "acknowledged",
+          "created": 1797512504.0560007,
+          "updated": 1797512504.3152761
+        },
+        {
+          "id": "8433bea2-dd9d-4f0a-83fc-b80d4d5e5169",
+          "params": {
+            "channel": 4,
+            "value": false
+          },
+          "status": "acknowledged",
+          "created": 1797512512.369098,
+          "updated": 1797512512.7608254
+        }
+      ],
+      "user_meter_observation": "User confirmed ON: beep/near 0 ohms; OFF: no beep/OL.",
+      "passed": true
+    }
+  ],
+  "final_relays": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "nodes": [
+    {
+      "id": "desk-main",
+      "online": true,
+      "simulated": false
+    },
+    {
+      "id": "relay-s3",
+      "online": true,
+      "simulated": false
+    }
+  ],
+  "limits": "Continuity response only. Does not establish calibrated contact resistance, load rating, loaded performance or mains suitability."
+}

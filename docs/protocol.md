@@ -136,7 +136,7 @@ Heartbeat mỗi giây:
 
 `hello` có cùng version/device, thêm MAC và radio_ready khi boot; S3 relay hello in trên USB riêng, không phải USB Yolo. Gateway không yêu cầu bắt được hello mới nhận heartbeat. `radio_ready` chỉ mô tả khởi tạo radio, không xác nhận peer đã kết nối.
 
-Telemetry cảm biến thật (DHT20 cho nhiệt độ/độ ẩm, module quang trở CdS cho ánh sáng):
+Telemetry cảm biến thật (DHT22 cho nhiệt độ/độ ẩm, module quang trở CdS cho ánh sáng):
 
 ```json
 {"v":1,"type":"telemetry","device":"desk-main","simulated":false,"values":{"temperature":27.2,"humidity":60.1,"light":60,"presence":true}}

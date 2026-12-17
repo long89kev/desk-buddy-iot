@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-12-17T13:09:04.816309+00:00",
+  "user_reported": {
+    "led": "bare two-lead LED, described 3.3 V forward voltage",
+    "series_resistor_ohm": 2200,
+    "fan_voltage_V": 12,
+    "fan_current_A": 0.15,
+    "fan_wires": 2,
+    "supply_voltage_V": 12,
+    "supply_current_rating_A": 2,
+    "flyback_diode_available": false
+  },
+  "proposed_channels": {
+    "1": "LED with 2.2kohm series resistor",
+    "2": "12V fan"
+  },
+  "loaded_test_performed": true,
+  "gateway_relay_state_at_recording": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false
+  },
+  "loaded_tests": {
+    "led_channel_1_passed": true,
+    "fan_channel_2_passed": true,
+    "fan_tested": true,
+    "summary": "data/hardware-evidence/load-functional-acceptance-20261217.json"
+  }
+}

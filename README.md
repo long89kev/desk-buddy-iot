@@ -1,8 +1,10 @@
 # Desk Buddy - IoT Workspace
 
 Gateway Python, dashboard VI/EN, AI nhận diện người và firmware cho **hai ESP32-S3**.
-Bo cảm biến đọc DHT20 + CdS, nối USB với laptop và ESP-NOW với bo điều khiển module relay 4 kênh 5 V.
+Bo cảm biến đọc DHT22 + CdS, nối USB với laptop và ESP-NOW với bo điều khiển module relay 4 kênh 5 V.
 Không sử dụng bo ESP32-C3. Chế độ giả lập chạy được khi chưa cắm mạch.
+
+Nghiệm thu phần cứng ngày 17/12/2026 (DHT22, relay có tải, watchdog, CoreIOT): [docs/hardware-acceptance.md](docs/hardware-acceptance.md), [docs/PROGRESS-2026-12-17.md](docs/PROGRESS-2026-12-17.md). Lắp và nạp trên Linux: [docs/ASSEMBLY-LINUX.md](docs/ASSEMBLY-LINUX.md); tải DC: [docs/LOADS-DC.md](docs/LOADS-DC.md); minh chứng: `data/hardware-evidence/`.
 
 ```text
 CoreIOT <--MQTT/RPC--> Laptop: Python + SQLite + AI + Dashboard
@@ -103,10 +105,10 @@ Gateway lưu local khi mất mạng; chưa có phát lại toàn bộ lịch s�
 
 | Target | Vai trò |
 | --- | --- |
-| `yolo_uno` | S3 cảm biến/bridge: USB CDC, DHT20 I²C GPIO11/12, CdS ADC GPIO4 |
+| `yolo_uno` | S3 cảm biến/bridge: USB CDC, DHT22 DATA GPIO11, CdS ADC GPIO4 |
 | `s3_relay` | S3 điều khiển module relay 5 V, jumper H, GPIO4/5/6/7 |
 | `yolo_uno_demo` | Số đo tổng hợp có nhãn simulated |
-| `yolo_lab_sensors` | Test DHT20/CdS và lấy MAC |
+| `yolo_lab_sensors` | Test DHT22/CdS và lấy MAC |
 | `s3_lab_relays` | Test relay không tải qua Serial, xung 2 giây |
 
 Hai bo đều là YD-ESP32-S3; `yolo_uno` là tên target build của bo cảm biến.
