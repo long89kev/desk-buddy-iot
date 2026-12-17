@@ -15,7 +15,6 @@ firmware/include/config.local.h
 output/
 tmp/
 Components/
-report/build/
 firmware/releases/*.bin
 firmware/releases/manifest.json
 hardware/**/exports/

@@ -7,7 +7,7 @@ và bật/tắt đèn, quạt qua relay. Điều khiển được từ dashboard
 
 | Thành viên | MSSV | Phụ trách chính |
 | --- | --- | --- |
-| Nguyễn Tam Long | 23526944 | Gateway, Serial, MQTT, tích hợp |
+| Nguyễn Tam Long | 2352694 | Gateway, Serial, MQTT, tích hợp |
 | Trần Ngọc Bảo | 2352109 | Firmware hai bo S3, cảm biến, relay, kiểm thử bo |
 | Lê Nguyễn Gia Phúc | 2352931 | Dashboard, AI, CoreIOT, demo |
 
@@ -138,9 +138,7 @@ Lưu ý:
 | Cảnh báo nhiệt độ | Tạo và tự xóa cảnh báo, có thông báo Web (ngưỡng tạm 33/32 °C) |
 | Cảnh báo vắng người | Webcam thật: CoreIOT tạo cảnh báo 22:40:01, tự xóa 22:40:13 |
 
-Chưa thử: bật nguồn/reset bo relay, mất nguồn relay, mất sóng ESP-NOW, rút USB bo cầu nối,
-độ chính xác của AI. Chi tiết và minh chứng:
-[docs/hardware-acceptance.md](docs/hardware-acceptance.md),
+Chi tiết và minh chứng: [docs/hardware-acceptance.md](docs/hardware-acceptance.md),
 [docs/PROGRESS-2026-12-17.md](docs/PROGRESS-2026-12-17.md) và thư mục `data/hardware-evidence/`.
 
 ## Kiểm thử
@@ -168,7 +166,7 @@ coreiot/        Script sinh và file JSON import dashboard, RuleChain
 tests/          Test Python, JavaScript và C++ chạy trên PC
 tools/          Chuẩn bị video AI, kiểm tra phần cứng và CoreIOT trên hệ thống đang chạy
 docs/           Giao thức, lắp ráp, đấu tải, nghiệm thu
-report/         Nguồn LaTeX của báo cáo
+report/         Minh chứng mà báo cáo (bản Word, nộp riêng) trích dẫn
 data/           Dữ liệu chạy (gitignore), trừ data/hardware-evidence/
 ```
 
@@ -183,4 +181,3 @@ và chịu trách nhiệm giải thích phần mình làm. Commit ghi đúng ng�
 - YuNet 2023mar: `gateway/models/`, giấy phép `YuNet.LICENSE`.
 - Three.js: `gateway/static/vendor/three/LICENSE`.
 - Mẫu ThingsBoard: nguồn ghi trong `coreiot/README.md` và `coreiot/references/`.
-- Template báo cáo HCMUT của cộng đồng: `report/README.md`, `report/TEMPLATE-LICENSE`.
